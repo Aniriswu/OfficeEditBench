@@ -1,0 +1,7 @@
+__pycache__/
+.chart-data-*/
+build/node_modules
+build/.pptx-stage/
+build/.xlsx-inspect/
+build/.render_docx/
+build/.visual/

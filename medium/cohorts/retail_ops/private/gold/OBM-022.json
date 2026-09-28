@@ -1,0 +1,88 @@
+{
+  "id": "OBM-022",
+  "type": "generic",
+  "file": "arrival_delay_boundary.xlsx",
+  "targets": [
+    {
+      "sheet": "Flight_Review",
+      "cell": "E5",
+      "expected": "On time",
+      "formula_required": true
+    },
+    {
+      "sheet": "Flight_Review",
+      "cell": "E6",
+      "expected": "On time",
+      "formula_required": true
+    },
+    {
+      "sheet": "Flight_Review",
+      "cell": "E7",
+      "expected": "On time",
+      "formula_required": true
+    },
+    {
+      "sheet": "Flight_Review",
+      "cell": "E8",
+      "expected": "On time",
+      "formula_required": true
+    },
+    {
+      "sheet": "Flight_Review",
+      "cell": "E9",
+      "expected": "Late",
+      "formula_required": true
+    },
+    {
+      "sheet": "Flight_Review",
+      "cell": "E10",
+      "expected": "Late",
+      "formula_required": true
+    },
+    {
+      "sheet": "Flight_Review",
+      "cell": "E11",
+      "expected": "Late",
+      "formula_required": true
+    },
+    {
+      "sheet": "Flight_Review",
+      "cell": "E12",
+      "expected": "Late",
+      "formula_required": true
+    },
+    {
+      "sheet": "Flight_Review",
+      "cell": "E13",
+      "expected": "Cancelled",
+      "formula_required": true
+    },
+    {
+      "sheet": "Flight_Review",
+      "cell": "E14",
+      "expected": "Cancelled",
+      "formula_required": true
+    },
+    {
+      "sheet": "Flight_Review",
+      "cell": "E15",
+      "expected": "Cancelled",
+      "formula_required": true
+    },
+    {
+      "sheet": "Flight_Review",
+      "cell": "E16",
+      "expected": "Cancelled",
+      "formula_required": true
+    }
+  ],
+  "dependents": [
+    {
+      "sheet": "Weekly_Summary",
+      "cell": "B5",
+      "expected": 4,
+      "formula_required": true
+    }
+  ],
+  "source_sample_sha256": "377e18769996b7b5cdc64769db03947a99da115a65342004890428738673ae42"
+}

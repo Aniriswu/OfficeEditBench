@@ -1,0 +1,27 @@
+{
+  "id": "OBM-017",
+  "type": "generic",
+  "file": "suppressed_debt_display.xlsx",
+  "targets": [
+    {
+      "sheet": "Comparison",
+      "cell": "D5",
+      "expected": "N/A",
+      "formula_required": true
+    },
+    {
+      "sheet": "Comparison",
+      "cell": "D6",
+      "expected": "N/A",
+      "formula_required": true
+    },
+    {
+      "sheet": "Comparison",
+      "cell": "D7",
+      "expected": "N/A",
+      "formula_required": true
+    }
+  ],
+  "dependents": [],
+  "source_sample_sha256": "652df5276fa93421c3d7501971f9e99c1b1a4eed79404783a6fc6c405a3670a2"
+}

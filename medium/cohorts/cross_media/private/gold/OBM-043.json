@@ -1,0 +1,13 @@
+{
+  "id": "OBM-043",
+  "title": "图表报告期与来源备注",
+  "modality": "pptx",
+  "inputs": [
+    "filing_period.pptx"
+  ],
+  "deliverables": [
+    "filing_period.pptx"
+  ],
+  "source": "SEC_F+SYN",
+  "metrics": {}
+}

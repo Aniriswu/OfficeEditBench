@@ -1,0 +1,8 @@
+OfficeEditBench
+
+Benchmark code, task metadata, instructions, verifier logic, synthetic workflow overlays, and original narrative/layout content are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+The public source records embedded in the fixtures remain subject to their original source terms, attribution requirements, and disclaimers, as documented in hard/SOURCES.md and medium/design/SOURCES.md. In particular, UCI Online Retail II is CC BY 4.0; U.S. federal and City of Chicago public data are redistributed with source attribution and without any claim of endorsement.
+
+THE BENCHMARK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IT IS AN EVALUATION FIXTURE AND MUST NOT BE USED AS A SUBSTITUTE FOR THE AUTHORITATIVE SOURCE DATA, REGULATORY FILINGS, OR PROFESSIONAL ADVICE.

@@ -1,0 +1,6 @@
+{
+  "id": "OBM-030", "title": "月结表与经营备忘录同步", "primary": "xlsx", "difficulty": "medium",
+  "input_files": ["retail_close.xlsx", "operating_memo.docx"], "deliverables": ["retail_close.xlsx", "operating_memo.docx"],
+  "source": "UCI Online Retail II, hard-fixture-derived excerpt with pseudonymized customers; CC BY 4.0. Operating memo is benchmark-authored synthetic business overlay; hashes in source/manifest.json",
+  "scenario": "跨 Excel 与 Word 同步一项已更正月结指标", "size": "4-sheet workbook, 1,760 transaction rows plus 5-page Word memo"
+}

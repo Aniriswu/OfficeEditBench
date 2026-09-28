@@ -1,0 +1,1013 @@
+{
+  "task_count": 10,
+  "reference_passed": 10,
+  "baseline_failed": 10,
+  "tasks": [
+    {
+      "task_id": "OBM-001",
+      "reference_passed": true,
+      "baseline_failed": true,
+      "reference": {
+        "task_id": "OBM-001",
+        "passed": true,
+        "score": 1.0,
+        "semantic_score": 1.0,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "workbook_sheets",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "工作表名称和顺序保留"
+          },
+          {
+            "id": "untouched_cells",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "非目标单元格的值和公式保留"
+          },
+          {
+            "id": "typed_dates",
+            "passed": true,
+            "category": "semantic",
+            "weight": 3,
+            "message": "24/24 个日期为正确的 Excel 日期"
+          },
+          {
+            "id": "date_format",
+            "passed": true,
+            "category": "semantic",
+            "weight": 1,
+            "message": "24/24 个日期显示格式正确"
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "task_id": "OBM-001",
+        "passed": false,
+        "score": 0.4375,
+        "semantic_score": 0.25,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "workbook_sheets",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "工作表名称和顺序保留"
+          },
+          {
+            "id": "untouched_cells",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "非目标单元格的值和公式保留"
+          },
+          {
+            "id": "typed_dates",
+            "passed": false,
+            "category": "semantic",
+            "weight": 3,
+            "message": "0/24 个日期为正确的 Excel 日期"
+          },
+          {
+            "id": "date_format",
+            "passed": true,
+            "category": "semantic",
+            "weight": 1,
+            "message": "24/24 个日期显示格式正确"
+          }
+        ],
+        "warnings": []
+      }
+    },
+    {
+      "task_id": "OBM-002",
+      "reference_passed": true,
+      "baseline_failed": true,
+      "reference": {
+        "task_id": "OBM-002",
+        "passed": true,
+        "score": 1.0,
+        "semantic_score": 1.0,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "workbook_sheets",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "工作表名称和顺序保留"
+          },
+          {
+            "id": "untouched_cells",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "非目标单元格的值和公式保留"
+          },
+          {
+            "id": "status_formulas",
+            "passed": true,
+            "category": "semantic",
+            "weight": 2,
+            "message": "600/600 行仍为公式"
+          },
+          {
+            "id": "status_results",
+            "passed": true,
+            "category": "semantic",
+            "weight": 3,
+            "message": "600/600 行状态计算正确"
+          },
+          {
+            "id": "summary_counts",
+            "passed": true,
+            "category": "semantic",
+            "weight": 2,
+            "message": "状态汇总 {'Closed on time': 360, 'Closed late': 120, 'Overdue': 80, 'Open': 40}"
+          },
+          {
+            "id": "status_dynamic",
+            "passed": true,
+            "category": "semantic",
+            "weight": 2,
+            "message": "修改日期后状态公式仍随之更新"
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "task_id": "OBM-002",
+        "passed": false,
+        "score": 0.25,
+        "semantic_score": 0.0,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "workbook_sheets",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "工作表名称和顺序保留"
+          },
+          {
+            "id": "untouched_cells",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "非目标单元格的值和公式保留"
+          },
+          {
+            "id": "status_formulas",
+            "passed": false,
+            "category": "semantic",
+            "weight": 2,
+            "message": "0/600 行仍为公式"
+          }
+        ],
+        "warnings": []
+      }
+    },
+    {
+      "task_id": "OBM-003",
+      "reference_passed": true,
+      "baseline_failed": true,
+      "reference": {
+        "task_id": "OBM-003",
+        "passed": true,
+        "score": 1.0,
+        "semantic_score": 1.0,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "workbook_sheets",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "工作表名称和顺序保留"
+          },
+          {
+            "id": "untouched_cells",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "非目标单元格的值和公式保留"
+          },
+          {
+            "id": "approved_rate",
+            "passed": true,
+            "category": "semantic",
+            "weight": 3,
+            "message": "常规税率为 0.06"
+          },
+          {
+            "id": "summary_note",
+            "passed": true,
+            "category": "semantic",
+            "weight": 1,
+            "message": "税率说明同步且说明例外"
+          },
+          {
+            "id": "formula_chain",
+            "passed": true,
+            "category": "semantic",
+            "weight": 2,
+            "message": "明细税率、税额和总额保持公式"
+          },
+          {
+            "id": "exceptions_and_regular",
+            "passed": true,
+            "category": "semantic",
+            "weight": 2,
+            "message": "批准例外税率与常规税率均正确"
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "task_id": "OBM-003",
+        "passed": false,
+        "score": 0.4375,
+        "semantic_score": 0.25,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "workbook_sheets",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "工作表名称和顺序保留"
+          },
+          {
+            "id": "untouched_cells",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "非目标单元格的值和公式保留"
+          },
+          {
+            "id": "approved_rate",
+            "passed": false,
+            "category": "semantic",
+            "weight": 3,
+            "message": "常规税率为 0.07"
+          },
+          {
+            "id": "summary_note",
+            "passed": false,
+            "category": "semantic",
+            "weight": 1,
+            "message": "税率说明同步且说明例外"
+          },
+          {
+            "id": "formula_chain",
+            "passed": true,
+            "category": "semantic",
+            "weight": 2,
+            "message": "明细税率、税额和总额保持公式"
+          },
+          {
+            "id": "exceptions_and_regular",
+            "passed": false,
+            "category": "semantic",
+            "weight": 2,
+            "message": "批准例外税率与常规税率均正确"
+          }
+        ],
+        "warnings": []
+      }
+    },
+    {
+      "task_id": "OBM-004",
+      "reference_passed": true,
+      "baseline_failed": true,
+      "reference": {
+        "task_id": "OBM-004",
+        "passed": true,
+        "score": 1.0,
+        "semantic_score": 1.0,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "workbook_sheets",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "工作表名称和顺序保留"
+          },
+          {
+            "id": "untouched_cells",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "非目标单元格的值和公式保留"
+          },
+          {
+            "id": "summary_formulas",
+            "passed": true,
+            "category": "semantic",
+            "weight": 2,
+            "message": "144/144 个汇总格为公式"
+          },
+          {
+            "id": "monthly_results",
+            "passed": true,
+            "category": "semantic",
+            "weight": 3,
+            "message": "48/48 个站点月份结果正确"
+          },
+          {
+            "id": "monthly_dynamic",
+            "passed": true,
+            "category": "semantic",
+            "weight": 2,
+            "message": "更正出勤明细后汇总公式更新"
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "task_id": "OBM-004",
+        "passed": false,
+        "score": 0.25,
+        "semantic_score": 0.0,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "workbook_sheets",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "工作表名称和顺序保留"
+          },
+          {
+            "id": "untouched_cells",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "非目标单元格的值和公式保留"
+          },
+          {
+            "id": "summary_formulas",
+            "passed": false,
+            "category": "semantic",
+            "weight": 2,
+            "message": "0/144 个汇总格为公式"
+          }
+        ],
+        "warnings": []
+      }
+    },
+    {
+      "task_id": "OBM-005",
+      "reference_passed": true,
+      "baseline_failed": true,
+      "reference": {
+        "task_id": "OBM-005",
+        "passed": true,
+        "score": 1.0,
+        "semantic_score": 1.0,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "slide_structure",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "幻灯片集合和页数保留"
+          },
+          {
+            "id": "untouched_slides",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "未涉及页面文字保留"
+          },
+          {
+            "id": "speaker_notes",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "备注仍与原内容页关联"
+          },
+          {
+            "id": "metric_text",
+            "passed": true,
+            "category": "semantic",
+            "weight": 3,
+            "message": "关键服务指标页同步为 38 小时"
+          },
+          {
+            "id": "target_slide_scope",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "目标页除指定指标外的文字保留"
+          },
+          {
+            "id": "native_chart",
+            "passed": true,
+            "category": "semantic",
+            "weight": 3,
+            "message": "第三季度数据点在可编辑原生图表中为 38"
+          },
+          {
+            "id": "other_chart_data",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "其他季度图表数据保留"
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "task_id": "OBM-005",
+        "passed": false,
+        "score": 0.2046,
+        "semantic_score": 0.0,
+        "preservation_score": 0.8182,
+        "results": [
+          {
+            "id": "slide_structure",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "幻灯片集合和页数保留"
+          },
+          {
+            "id": "untouched_slides",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "未涉及页面文字保留"
+          },
+          {
+            "id": "speaker_notes",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "备注仍与原内容页关联"
+          },
+          {
+            "id": "metric_text",
+            "passed": false,
+            "category": "semantic",
+            "weight": 3,
+            "message": "关键服务指标页同步为 38 小时"
+          },
+          {
+            "id": "target_slide_scope",
+            "passed": false,
+            "category": "preservation",
+            "weight": 2,
+            "message": "目标页除指定指标外的文字保留"
+          },
+          {
+            "id": "native_chart",
+            "passed": false,
+            "category": "semantic",
+            "weight": 3,
+            "message": "第三季度数据点在可编辑原生图表中为 38"
+          },
+          {
+            "id": "other_chart_data",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "其他季度图表数据保留"
+          }
+        ],
+        "warnings": []
+      }
+    },
+    {
+      "task_id": "OBM-006",
+      "reference_passed": true,
+      "baseline_failed": true,
+      "reference": {
+        "task_id": "OBM-006",
+        "passed": true,
+        "score": 1.0,
+        "semantic_score": 1.0,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "slide_structure",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "幻灯片集合和页数保留"
+          },
+          {
+            "id": "untouched_slides",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "未涉及页面文字保留"
+          },
+          {
+            "id": "speaker_notes",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "备注仍与原内容页关联"
+          },
+          {
+            "id": "process_order",
+            "passed": true,
+            "category": "semantic",
+            "weight": 3,
+            "message": "Follow-up 位于 On-site work 与 Resolution 之间"
+          },
+          {
+            "id": "agenda_order",
+            "passed": true,
+            "category": "semantic",
+            "weight": 2,
+            "message": "Agenda 顺序同步"
+          },
+          {
+            "id": "visible_page_numbers",
+            "passed": true,
+            "category": "semantic",
+            "weight": 1,
+            "message": "12/12 页右下角页码与新顺序一致"
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "task_id": "OBM-006",
+        "passed": false,
+        "score": 0.375,
+        "semantic_score": 0.1667,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "slide_structure",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "幻灯片集合和页数保留"
+          },
+          {
+            "id": "untouched_slides",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "未涉及页面文字保留"
+          },
+          {
+            "id": "speaker_notes",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "备注仍与原内容页关联"
+          },
+          {
+            "id": "process_order",
+            "passed": false,
+            "category": "semantic",
+            "weight": 3,
+            "message": "Follow-up 位于 On-site work 与 Resolution 之间"
+          },
+          {
+            "id": "agenda_order",
+            "passed": false,
+            "category": "semantic",
+            "weight": 2,
+            "message": "Agenda 顺序同步"
+          },
+          {
+            "id": "visible_page_numbers",
+            "passed": true,
+            "category": "semantic",
+            "weight": 1,
+            "message": "12/12 页右下角页码与新顺序一致"
+          }
+        ],
+        "warnings": []
+      }
+    },
+    {
+      "task_id": "OBM-007",
+      "reference_passed": true,
+      "baseline_failed": true,
+      "reference": {
+        "task_id": "OBM-007",
+        "passed": true,
+        "score": 1.0,
+        "semantic_score": 1.0,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "slide_structure",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "幻灯片集合和页数保留"
+          },
+          {
+            "id": "untouched_slides",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "未涉及页面文字保留"
+          },
+          {
+            "id": "speaker_notes",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "备注仍与原内容页关联"
+          },
+          {
+            "id": "active_versions",
+            "passed": true,
+            "category": "semantic",
+            "weight": 3,
+            "message": "四处现行版本号均改为 2026.9"
+          },
+          {
+            "id": "target_slide_scope",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "目标页除版本号外的文字保留"
+          },
+          {
+            "id": "history_version",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "历史比较仍保留旧版号"
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "task_id": "OBM-007",
+        "passed": false,
+        "score": 0.2046,
+        "semantic_score": 0.0,
+        "preservation_score": 0.8182,
+        "results": [
+          {
+            "id": "slide_structure",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "幻灯片集合和页数保留"
+          },
+          {
+            "id": "untouched_slides",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "未涉及页面文字保留"
+          },
+          {
+            "id": "speaker_notes",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "备注仍与原内容页关联"
+          },
+          {
+            "id": "active_versions",
+            "passed": false,
+            "category": "semantic",
+            "weight": 3,
+            "message": "未正确更新：['社区设施经费申报', '预算摘要', '风险与应对', '提交清单']"
+          },
+          {
+            "id": "target_slide_scope",
+            "passed": false,
+            "category": "preservation",
+            "weight": 2,
+            "message": "目标页除版本号外的文字保留"
+          },
+          {
+            "id": "history_version",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "历史比较仍保留旧版号"
+          }
+        ],
+        "warnings": []
+      }
+    },
+    {
+      "task_id": "OBM-008",
+      "reference_passed": true,
+      "baseline_failed": true,
+      "reference": {
+        "task_id": "OBM-008",
+        "passed": true,
+        "score": 1.0,
+        "semantic_score": 1.0,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "paragraph_structure",
+            "passed": true,
+            "category": "preservation",
+            "weight": 1,
+            "message": "段落数量保留"
+          },
+          {
+            "id": "summary_count",
+            "passed": true,
+            "category": "semantic",
+            "weight": 3,
+            "message": "执行摘要人次正确，句义保留"
+          },
+          {
+            "id": "untouched_paragraphs",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "非目标段落保留"
+          },
+          {
+            "id": "table_structure",
+            "passed": true,
+            "category": "preservation",
+            "weight": 1,
+            "message": "年度统计表结构保留"
+          },
+          {
+            "id": "quarter_count",
+            "passed": true,
+            "category": "semantic",
+            "weight": 2,
+            "message": "第四季度为 317 人次"
+          },
+          {
+            "id": "annual_total",
+            "passed": true,
+            "category": "semantic",
+            "weight": 2,
+            "message": "年度合计为 1,204 人次"
+          },
+          {
+            "id": "other_table_rows",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "其他统计表行保留"
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "task_id": "OBM-008",
+        "passed": false,
+        "score": 0.25,
+        "semantic_score": 0.0,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "paragraph_structure",
+            "passed": true,
+            "category": "preservation",
+            "weight": 1,
+            "message": "段落数量保留"
+          },
+          {
+            "id": "summary_count",
+            "passed": false,
+            "category": "semantic",
+            "weight": 3,
+            "message": "执行摘要人次正确，句义保留"
+          },
+          {
+            "id": "untouched_paragraphs",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "非目标段落保留"
+          },
+          {
+            "id": "table_structure",
+            "passed": true,
+            "category": "preservation",
+            "weight": 1,
+            "message": "年度统计表结构保留"
+          },
+          {
+            "id": "quarter_count",
+            "passed": false,
+            "category": "semantic",
+            "weight": 2,
+            "message": "第四季度为 317 人次"
+          },
+          {
+            "id": "annual_total",
+            "passed": false,
+            "category": "semantic",
+            "weight": 2,
+            "message": "年度合计为 1,204 人次"
+          },
+          {
+            "id": "other_table_rows",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "其他统计表行保留"
+          }
+        ],
+        "warnings": []
+      }
+    },
+    {
+      "task_id": "OBM-009",
+      "reference_passed": true,
+      "baseline_failed": true,
+      "reference": {
+        "task_id": "OBM-009",
+        "passed": true,
+        "score": 1.0,
+        "semantic_score": 1.0,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "section_structure",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "章节标题和顺序保留"
+          },
+          {
+            "id": "active_一、现行联系渠道",
+            "passed": true,
+            "category": "semantic",
+            "weight": 2,
+            "message": "一、现行联系渠道 使用批准的新邮箱和电话"
+          },
+          {
+            "id": "active_五、升级联系",
+            "passed": true,
+            "category": "semantic",
+            "weight": 2,
+            "message": "五、升级联系 使用批准的新邮箱和电话"
+          },
+          {
+            "id": "active_section_scope",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "现行章节除联系方式外的文字保留"
+          },
+          {
+            "id": "historical_appendix",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "2025 年历史附录原文保留"
+          },
+          {
+            "id": "other_sections",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "未涉及章节保留"
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "task_id": "OBM-009",
+        "passed": false,
+        "score": 0.1945,
+        "semantic_score": 0.0,
+        "preservation_score": 0.7778,
+        "results": [
+          {
+            "id": "section_structure",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "章节标题和顺序保留"
+          },
+          {
+            "id": "active_一、现行联系渠道",
+            "passed": false,
+            "category": "semantic",
+            "weight": 2,
+            "message": "一、现行联系渠道 使用批准的新邮箱和电话"
+          },
+          {
+            "id": "active_五、升级联系",
+            "passed": false,
+            "category": "semantic",
+            "weight": 2,
+            "message": "五、升级联系 使用批准的新邮箱和电话"
+          },
+          {
+            "id": "active_section_scope",
+            "passed": false,
+            "category": "preservation",
+            "weight": 2,
+            "message": "现行章节除联系方式外的文字保留"
+          },
+          {
+            "id": "historical_appendix",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "2025 年历史附录原文保留"
+          },
+          {
+            "id": "other_sections",
+            "passed": true,
+            "category": "preservation",
+            "weight": 2,
+            "message": "未涉及章节保留"
+          }
+        ],
+        "warnings": []
+      }
+    },
+    {
+      "task_id": "OBM-010",
+      "reference_passed": true,
+      "baseline_failed": true,
+      "reference": {
+        "task_id": "OBM-010",
+        "passed": true,
+        "score": 1.0,
+        "semantic_score": 1.0,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "paragraphs_preserved",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "原正文和附录保留"
+          },
+          {
+            "id": "action_table_structure",
+            "passed": true,
+            "category": "semantic",
+            "weight": 2,
+            "message": "行动项写入原决议表且新增一行"
+          },
+          {
+            "id": "old_actions",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "原八项决议和表头保留"
+          },
+          {
+            "id": "new_action",
+            "passed": true,
+            "category": "semantic",
+            "weight": 3,
+            "message": "ACT-09 的编号、内容、责任人和期限正确"
+          },
+          {
+            "id": "continuous_ids",
+            "passed": true,
+            "category": "semantic",
+            "weight": 2,
+            "message": "行动项编号连续"
+          }
+        ],
+        "warnings": []
+      },
+      "baseline": {
+        "task_id": "OBM-010",
+        "passed": false,
+        "score": 0.25,
+        "semantic_score": 0.0,
+        "preservation_score": 1.0,
+        "results": [
+          {
+            "id": "paragraphs_preserved",
+            "passed": true,
+            "category": "preservation",
+            "weight": 3,
+            "message": "原正文和附录保留"
+          },
+          {
+            "id": "action_table_structure",
+            "passed": false,
+            "category": "semantic",
+            "weight": 2,
+            "message": "行动项写入原决议表且新增一行"
+          }
+        ],
+        "warnings": []
+      }
+    }
+  ]
+}

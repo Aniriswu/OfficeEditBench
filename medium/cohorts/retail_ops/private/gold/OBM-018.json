@@ -1,0 +1,46 @@
+{
+  "id": "OBM-018",
+  "type": "generic",
+  "file": "state_energy_conversion.xlsx",
+  "targets": [
+    {
+      "sheet": "Conversion",
+      "cell": "D5",
+      "expected": 20343953000,
+      "formula_required": true
+    },
+    {
+      "sheet": "Conversion",
+      "cell": "D6",
+      "expected": 46615282000,
+      "formula_required": true
+    },
+    {
+      "sheet": "Conversion",
+      "cell": "D7",
+      "expected": 12066787000,
+      "formula_required": true
+    }
+  ],
+  "dependents": [
+    {
+      "sheet": "Chart_Source",
+      "cell": "B5",
+      "expected": 20343953000,
+      "formula_required": true
+    },
+    {
+      "sheet": "Chart_Source",
+      "cell": "B6",
+      "expected": 46615282000,
+      "formula_required": true
+    },
+    {
+      "sheet": "Chart_Source",
+      "cell": "B7",
+      "expected": 12066787000,
+      "formula_required": true
+    }
+  ],
+  "source_sample_sha256": "9589b9b05788e53439effbb04d1aa187c0618cc6e822589e841b08ffacb35017"
+}

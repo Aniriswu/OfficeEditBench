@@ -1,0 +1,7 @@
+{
+  "id": "OBM-029", "title": "合同续期：先确认最终日期", "primary": "xlsx", "difficulty": "medium",
+  "input_files": ["renewal_review.xlsx"], "deliverables": ["renewal_review.xlsx", "first_turn.txt"],
+  "source": "SYN: 原创合成合同台账及续期审批交互，未使用 GSA 合同记录",
+  "scenario": "缺少关键审批字段时先提问，收到固定回复再编辑", "size": "4 worksheets, 800 synthetic contract records",
+  "interaction": {"first_turn": "Ask for the final approved date; do not edit", "reply_location_for_human_runner": "private/followup/OBM-029.md"}
+}

@@ -1,0 +1,22 @@
+{
+  "category": "xlsx",
+  "slug": "unit_price",
+  "title": "Update one approved unit price",
+  "instruction": "The approved unit price for order SO-101 is 105. Update only its Price, keeping the revenue formula and currency format.",
+  "edits": [
+    {
+      "sheet": "Data",
+      "address": "F2",
+      "value": 105,
+      "kind": "value"
+    }
+  ],
+  "language": "en",
+  "id": "E2-007_unit_price",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "013_xlsx_values_only",
+  "source_file": "input.xlsx",
+  "input_sha256": "f09ca450b87e73d2e5db4554e7508820ad91d7def7596184cb6b739079dfbf8a"
+}

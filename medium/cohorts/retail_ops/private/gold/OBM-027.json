@@ -1,0 +1,57 @@
+{
+  "id": "OBM-027",
+  "type": "generic",
+  "file": "air_emission_review_calendar.xlsx",
+  "targets": [
+    {
+      "sheet": "Review_Calendar",
+      "cell": "E5",
+      "expected": "2026-11-22",
+      "formula_required": true
+    },
+    {
+      "sheet": "Review_Calendar",
+      "cell": "E6",
+      "expected": "",
+      "formula_required": true
+    },
+    {
+      "sheet": "Review_Calendar",
+      "cell": "E7",
+      "expected": "",
+      "formula_required": true
+    },
+    {
+      "sheet": "Review_Calendar",
+      "cell": "E8",
+      "expected": "",
+      "formula_required": true
+    },
+    {
+      "sheet": "Review_Calendar",
+      "cell": "E9",
+      "expected": "",
+      "formula_required": true
+    },
+    {
+      "sheet": "Review_Calendar",
+      "cell": "E10",
+      "expected": "",
+      "formula_required": true
+    },
+    {
+      "sheet": "Review_Calendar",
+      "cell": "E11",
+      "expected": "2026-11-22",
+      "formula_required": true
+    },
+    {
+      "sheet": "Review_Calendar",
+      "cell": "E12",
+      "expected": "",
+      "formula_required": true
+    }
+  ],
+  "dependents": [],
+  "source_sample_sha256": "9fd08d84b8b35d3eaedc66dee1245e5842ebf0bb53b8ea0d20fc3eb8d857800d"
+}

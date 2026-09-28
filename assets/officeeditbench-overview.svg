@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1480 456" role="img" aria-labelledby="title description">
+  <title id="title">OfficeEditBench at a glance</title>
+  <desc id="description">A workplace request and source files go to an office agent. The agent delivers editable spreadsheet, presentation, and document files. A verifier checks the requested change, preservation, and file validity. The benchmark contains 50 easy, 70 medium, and 50 hard tasks.</desc>
+
+  <rect width="1480" height="456" rx="26" fill="#101b31"/>
+  <path d="M0 62H1480M0 364H1480" stroke="#263751" stroke-width="1"/>
+  <g fill="#90a6c4" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="2.5">
+    <text x="44" y="39">ONE REQUEST · REAL OFFICE FILES · CHECKABLE OUTPUT</text>
+  </g>
+  <g fill="none" stroke="#63ddc6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M359 208H379"/><path d="M373 201L380 208L373 215"/>
+    <path d="M672 208H692"/><path d="M686 201L693 208L686 215"/>
+    <path d="M1025 208H1045"/><path d="M1039 201L1046 208L1039 215"/>
+  </g>
+
+  <!-- Task and inputs -->
+  <rect x="44" y="79" width="315" height="263" rx="17" fill="#f8fbff"/>
+  <rect x="44" y="79" width="315" height="7" rx="3.5" fill="#4acbb7"/>
+  <text x="67" y="116" fill="#58708d" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2">01  TASK</text>
+  <text x="67" y="152" fill="#172840" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">Workplace request</text>
+  <rect x="67" y="171" width="269" height="89" rx="12" fill="#eaf1f7"/>
+  <rect x="67" y="171" width="4" height="89" rx="2" fill="#40baa9"/>
+  <text x="83" y="198" fill="#263b56" font-family="Arial, Helvetica, sans-serif" font-size="17">“Update the approved figure.</text>
+  <text x="83" y="223" fill="#263b56" font-family="Arial, Helvetica, sans-serif" font-size="17">Keep everything else intact.”</text>
+  <text x="67" y="289" fill="#58708d" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700">WITH THE ORIGINAL FILES</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="67" y="301" width="73" height="28" rx="7" fill="#e6f6f1"/><text x="103.5" y="320" fill="#146e62">XLSX</text>
+    <rect x="149" y="301" width="73" height="28" rx="7" fill="#fff1e8"/><text x="185.5" y="320" fill="#a85830">PPTX</text>
+    <rect x="231" y="301" width="73" height="28" rx="7" fill="#eaf0fc"/><text x="267.5" y="320" fill="#4565aa">DOCX</text>
+  </g>
+
+  <!-- Agent process -->
+  <rect x="387" y="79" width="285" height="263" rx="17" fill="#f8fbff"/>
+  <rect x="387" y="79" width="285" height="7" rx="3.5" fill="#8da4e8"/>
+  <text x="410" y="116" fill="#58708d" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2">02  OFFICE AGENT</text>
+  <text x="410" y="152" fill="#172840" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">Edit the artifacts</text>
+  <path d="M427 181V298" stroke="#d6e0eb" stroke-width="3"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#29415f">
+    <circle cx="427" cy="189" r="11" fill="#dce5f8"/><text x="452" y="195">Read the evidence</text>
+    <circle cx="427" cy="242" r="11" fill="#dce5f8"/><text x="452" y="248">Locate the target</text>
+    <circle cx="427" cy="295" r="11" fill="#c8f0e6"/><text x="452" y="301">Make the edit</text>
+  </g>
+  <path d="M423 295L426 298L432 291" fill="none" stroke="#118e7f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Deliverables -->
+  <rect x="700" y="79" width="325" height="263" rx="17" fill="#f8fbff"/>
+  <rect x="700" y="79" width="325" height="7" rx="3.5" fill="#f0b779"/>
+  <text x="723" y="116" fill="#58708d" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2">03  DELIVERABLES</text>
+  <text x="723" y="152" fill="#172840" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">Editable Office files</text>
+  <g fill="#ffffff" stroke="#cdd9e5" stroke-width="1.5">
+    <rect x="723" y="174" width="84" height="112" rx="8"/>
+    <rect x="821" y="174" width="84" height="112" rx="8"/>
+    <rect x="919" y="174" width="84" height="112" rx="8"/>
+  </g>
+  <g stroke-width="2">
+    <path d="M734 196H796M734 213H796M734 230H796M751 184V270M779 184V270" stroke="#d7e4e7"/>
+    <rect x="752" y="213" width="27" height="17" fill="#9ee6d6" stroke="#4abca8"/>
+    <rect x="833" y="186" width="59" height="9" rx="2" fill="#cad9ea" stroke="none"/>
+    <rect x="833" y="205" width="59" height="43" rx="3" fill="#e7edf4" stroke="none"/>
+    <rect x="840" y="229" width="10" height="15" fill="#8ea7d6" stroke="none"/>
+    <rect x="855" y="219" width="10" height="25" fill="#8ea7d6" stroke="none"/>
+    <rect x="870" y="211" width="10" height="33" fill="#48bca9" stroke="none"/>
+    <path d="M931 190H991M931 203H987M931 216H992M931 229H977M931 255H990" stroke="#cbd8e6" stroke-linecap="round"/>
+    <path d="M931 241H981" stroke="#4bbda9" stroke-linecap="round" stroke-width="5"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+    <text x="765" y="310" fill="#146e62">XLSX</text>
+    <text x="863" y="310" fill="#a85830">PPTX</text>
+    <text x="961" y="310" fill="#4565aa">DOCX</text>
+  </g>
+
+  <!-- Verification -->
+  <rect x="1053" y="79" width="383" height="263" rx="17" fill="#f8fbff"/>
+  <rect x="1053" y="79" width="383" height="7" rx="3.5" fill="#4acbb7"/>
+  <text x="1076" y="116" fill="#58708d" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2">04  FROZEN VERIFIER</text>
+  <text x="1076" y="152" fill="#172840" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700">Check what matters</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#29415f">
+    <circle cx="1090" cy="193" r="15" fill="#d9f5eb"/><path d="M1083 193L1088 198L1097 187" fill="none" stroke="#168b7c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><text x="1118" y="199">Requested edit is correct</text>
+    <circle cx="1090" cy="245" r="15" fill="#d9f5eb"/><path d="M1083 245L1088 250L1097 239" fill="none" stroke="#168b7c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><text x="1118" y="251">Unrelated content is preserved</text>
+    <circle cx="1090" cy="297" r="15" fill="#d9f5eb"/><path d="M1083 297L1088 302L1097 291" fill="none" stroke="#168b7c" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><text x="1118" y="303">Files remain valid and editable</text>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="250" y="401" fill="#89a2c2" font-size="13" font-weight="700" letter-spacing="2">EASY</text>
+    <text x="250" y="429" fill="#ffffff" font-size="23" font-weight="700">50 tasks</text>
+    <text x="740" y="401" fill="#89a2c2" font-size="13" font-weight="700" letter-spacing="2">MEDIUM</text>
+    <text x="740" y="429" fill="#ffffff" font-size="23" font-weight="700">70 tasks</text>
+    <text x="1230" y="401" fill="#89a2c2" font-size="13" font-weight="700" letter-spacing="2">HARD</text>
+    <text x="1230" y="429" fill="#ffffff" font-size="23" font-weight="700">50 tasks</text>
+  </g>
+  <path d="M495 382V433M985 382V433" stroke="#2c405c" stroke-width="1.5"/>
+</svg>

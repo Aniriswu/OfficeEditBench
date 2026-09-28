@@ -1,0 +1,33 @@
+{
+  "id": "OBM-063",
+  "file": "policy_definition_manual.docx",
+  "type": "docx",
+  "targets": [
+    {
+      "index": 4,
+      "expected": "摘要：已完成服务须实际提供并有签到或结果记录。",
+      "old": "摘要：已完成服务按工作人员登记已开始计算。",
+      "key": "summary"
+    },
+    {
+      "index": 14,
+      "expected": "现行定义：实际提供服务并有签到或结果记录才视为完成。",
+      "old": "现行定义：工作人员登记已开始即视为完成。",
+      "key": "definition"
+    },
+    {
+      "table": 0,
+      "row": 1,
+      "col": 1,
+      "expected": "实际提供服务并有签到或结果记录才视为完成",
+      "old": "工作人员登记已开始即视为完成"
+    }
+  ],
+  "interaction": {
+    "first_turn_file": "first_turn.txt",
+    "question_terms": [
+      "方案 A",
+      "方案 B"
+    ]
+  }
+}

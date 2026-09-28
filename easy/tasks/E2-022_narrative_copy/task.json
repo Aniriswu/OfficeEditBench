@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "narrative_copy",
+  "title": "Polish one business-review sentence",
+  "instruction": "On slide 2, replace 'Revenue increased' with 'Revenue grew' in the business-review sentence. Keep the rest of the sentence and its layout.",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 2,
+      "old": "Revenue increased",
+      "new": "Revenue grew",
+      "exact": false
+    }
+  ],
+  "language": "en",
+  "id": "E2-022_narrative_copy",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "022_ppt_font_size",
+  "source_file": "input.pptx",
+  "input_sha256": "10d4583a53cf2c520017dde5cc9cc87bfb6326a984725996e8ce172a03cf2212"
+}

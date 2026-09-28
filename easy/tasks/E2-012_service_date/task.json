@@ -1,0 +1,23 @@
+{
+  "category": "xlsx",
+  "slug": "service_date",
+  "title": "规范一条服务工单日期",
+  "instruction": "工单 SR-00001 的 Opened 是文本日期。请转成真正的 Excel 日期 2026-01-01，显示为 yyyy-mm-dd；其他工单不要改。",
+  "edits": [
+    {
+      "sheet": "Requests",
+      "address": "B2",
+      "value": "2026-01-01",
+      "kind": "date",
+      "number_format": "yyyy-mm-dd"
+    }
+  ],
+  "language": "zh",
+  "id": "E2-012_service_date",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "OBM-001",
+  "source_file": "service_requests.xlsx",
+  "input_sha256": "cd4f386d8d9037017ecb1ad64867642d9df559d31f6cd8030ccf8aa65aa5c6cb"
+}

@@ -1,0 +1,1 @@
+{"id":"OBM-002","title":"补齐设施巡检状态","primary":"xlsx","difficulty":"medium","input_files":["inspections.xlsx"],"deliverables":["inspections.xlsx"],"source":"original_synthetic","scenario":"facility_inspections","size":{"sheets":4,"detail_rows":600}}

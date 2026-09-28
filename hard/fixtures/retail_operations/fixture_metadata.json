@@ -1,0 +1,13 @@
+{
+  "id": "retail_operations",
+  "label": "Online retail operating review",
+  "source": "UCI Online Retail II, 2009–2011",
+  "source_url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+  "fact_rows": [
+    220000
+  ],
+  "slides": 128,
+  "document_pages": 92,
+  "worksheets": 16,
+  "generated_at": "2026-09-22T00:00:00Z"
+}

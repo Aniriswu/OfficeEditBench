@@ -1,0 +1,15 @@
+{
+  "id": "OBM-064",
+  "title": "现场处置手册",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "现场手册",
+  "input_files": [
+    "field_operations_manual.docx"
+  ],
+  "deliverables": [
+    "field_operations_manual.docx"
+  ],
+  "source": "原创合成现场手册和内部章节链接",
+  "size": "7 页 Word 工作材料"
+}

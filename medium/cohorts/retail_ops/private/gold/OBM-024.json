@@ -1,0 +1,51 @@
+{
+  "id": "OBM-024",
+  "type": "generic",
+  "file": "gdp_growth_review.xlsx",
+  "targets": [
+    {
+      "sheet": "Growth_Review",
+      "cell": "E5",
+      "expected": 0.16836379918515143,
+      "formula_required": true
+    },
+    {
+      "sheet": "Growth_Review",
+      "cell": "E6",
+      "expected": 0.12254976663998463,
+      "formula_required": true
+    },
+    {
+      "sheet": "Growth_Review",
+      "cell": "E7",
+      "expected": -0.002423475885148574,
+      "formula_required": true
+    },
+    {
+      "sheet": "Growth_Review",
+      "cell": "E8",
+      "expected": 0.026100664763498926,
+      "formula_required": true
+    },
+    {
+      "sheet": "Growth_Review",
+      "cell": "E9",
+      "expected": 0.07722224258952193,
+      "formula_required": true
+    },
+    {
+      "sheet": "Growth_Review",
+      "cell": "E10",
+      "expected": 0.0742400503129852,
+      "formula_required": true
+    },
+    {
+      "sheet": "Growth_Review",
+      "cell": "E11",
+      "expected": "N/A",
+      "formula_required": true
+    }
+  ],
+  "dependents": [],
+  "source_sample_sha256": "8e99adc3a3c38170c57af3eaae67527169515d9d636d88eef71bf5801af9c116"
+}

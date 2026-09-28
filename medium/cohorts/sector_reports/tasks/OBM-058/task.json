@@ -1,0 +1,15 @@
+{
+  "id": "OBM-058",
+  "title": "航空服务事件复盘",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "航空服务",
+  "input_files": [
+    "flight_incident_review.docx"
+  ],
+  "deliverables": [
+    "flight_incident_review.docx"
+  ],
+  "source": "nycflights13 2013 CC0 固定样本；复盘流程为原创",
+  "size": "7 页 Word 工作材料"
+}

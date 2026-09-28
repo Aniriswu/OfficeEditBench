@@ -1,0 +1,16 @@
+{
+  "id": "OBM-067",
+  "title": "区域用能情况报告",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "能源报告",
+  "input_files": [
+    "regional_energy_report.docx",
+    "state_electricity.xlsx"
+  ],
+  "deliverables": [
+    "regional_energy_report.docx"
+  ],
+  "source": "EIA-861M 2024 官方快照与原创项目解释",
+  "size": "7 页 Word 工作材料"
+}

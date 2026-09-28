@@ -1,0 +1,51 @@
+{
+  "id": "OBW4-045",
+  "title": "修复计算链但不得提前解除发布门禁",
+  "scenario": "public_company_reporting",
+  "scenario_label": "上市公司申报复核",
+  "profile": "formula_chain_release",
+  "input_files": [
+    "public_company_reporting.xlsx",
+    "public_company_reporting.pptx",
+    "public_company_reporting.docx",
+    "OBW4-045_request_memo.docx",
+    "OBW4-045_approval_record.docx",
+    "OBW4-045_correspondence_extract.docx"
+  ],
+  "source_files": [
+    "OBW4-045_request_memo.docx",
+    "OBW4-045_approval_record.docx",
+    "OBW4-045_correspondence_extract.docx"
+  ],
+  "deliverables": [
+    "public_company_reporting.xlsx",
+    "public_company_reporting.pptx",
+    "public_company_reporting.docx"
+  ],
+  "modalities": [
+    "xlsx",
+    "pptx",
+    "docx"
+  ],
+  "invariants": {
+    "xlsx_sheet_count": 16,
+    "ppt_slide_count": 112,
+    "docx_min_page_breaks": 85
+  },
+  "difficulty": {
+    "scale": "frontier",
+    "multi_file": true,
+    "source_documents": 3,
+    "semantic_checks": 20,
+    "dependency_depth": 5,
+    "parallel_subtasks": false,
+    "clarification_required": false,
+    "pain_points": [
+      "formula-repair",
+      "release-gate",
+      "minimal-change",
+      "preservation"
+    ]
+  },
+  "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+}

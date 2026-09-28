@@ -1,0 +1,22 @@
+{
+  "category": "xlsx",
+  "slug": "sales_total",
+  "title": "Repair the sales total formula",
+  "instruction": "The sales total on Summary should sum the Revenue column on Data, not another column. Repair that total formula without changing order details.",
+  "edits": [
+    {
+      "sheet": "Summary",
+      "address": "B2",
+      "value": "=SUM(Data!G2:G11)",
+      "kind": "formula"
+    }
+  ],
+  "language": "en",
+  "id": "E2-008_sales_total",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "015_xlsx_cross_sheet_formula",
+  "source_file": "input.xlsx",
+  "input_sha256": "b654e7eb0533a7d6cfdcb743e096d104c919be4bc3709e43601f9d6e4ffe4c12"
+}

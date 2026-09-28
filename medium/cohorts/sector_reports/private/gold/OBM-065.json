@@ -1,0 +1,27 @@
+{
+  "id": "OBM-065",
+  "file": "committee_minutes.docx",
+  "type": "docx",
+  "targets": [
+    {
+      "index": 4,
+      "expected": "跟进行动：ACT-07-042 已于 2026-09-21 关闭；ACT-08-042 继续进行中。",
+      "old": "跟进行动：ACT-07-042 与 ACT-08-042 均继续列为进行中。",
+      "key": "summary"
+    },
+    {
+      "table": 0,
+      "row": 1,
+      "col": 1,
+      "expected": "已关闭",
+      "old": "进行中"
+    },
+    {
+      "table": 0,
+      "row": 1,
+      "col": 2,
+      "expected": "2026-09-21",
+      "old": "—"
+    }
+  ]
+}

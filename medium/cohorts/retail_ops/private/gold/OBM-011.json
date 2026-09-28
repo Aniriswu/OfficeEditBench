@@ -1,0 +1,26 @@
+{
+  "id": "OBM-011",
+  "type": "monthly_net",
+  "file": "retail_monthly_close.xlsx",
+  "sheet": "Monthly_Summary",
+  "targets": [
+    {
+      "cell": "D5",
+      "value": 12289.15
+    },
+    {
+      "cell": "D6",
+      "value": 10813.28
+    },
+    {
+      "cell": "D7",
+      "value": 6340.19
+    },
+    {
+      "cell": "D8",
+      "value": 12213.04
+    }
+  ],
+  "formula_required": true,
+  "source_sample_sha256": "be68e2c248a6f126d575a7db9b90acc9a8789b83befb212bd0f2bd5d61bd688b"
+}

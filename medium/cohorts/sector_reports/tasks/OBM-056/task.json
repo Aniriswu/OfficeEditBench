@@ -1,0 +1,15 @@
+{
+  "id": "OBM-056",
+  "title": "高校项目结果说明",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "教育项目",
+  "input_files": [
+    "completion_outcomes.docx"
+  ],
+  "deliverables": [
+    "completion_outcomes.docx"
+  ],
+  "source": "College Scorecard 2025-05-19 官方快照；项目解释为原创",
+  "size": "7 页 Word 工作材料"
+}

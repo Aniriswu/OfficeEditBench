@@ -1,0 +1,21 @@
+{
+  "id": "OBM-016",
+  "type": "generic",
+  "file": "completion_rate_comparison.xlsx",
+  "targets": [
+    {
+      "sheet": "Comparison",
+      "cell": "E5",
+      "expected": 0.2874,
+      "formula_required": true
+    },
+    {
+      "sheet": "Comparison",
+      "cell": "E6",
+      "expected": 0.626,
+      "formula_required": true
+    }
+  ],
+  "dependents": [],
+  "source_sample_sha256": "652df5276fa93421c3d7501971f9e99c1b1a4eed79404783a6fc6c405a3670a2"
+}

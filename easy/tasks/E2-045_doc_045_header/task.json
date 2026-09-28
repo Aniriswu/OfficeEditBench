@@ -1,0 +1,24 @@
+{
+  "category": "docx",
+  "slug": "doc_045_header",
+  "title": "Clarify the incident-review header",
+  "instruction": "The service-quality team needs the table header to identify the review process. Change only 'Review status' to 'Incident review status'.",
+  "edits": [
+    {
+      "kind": "table",
+      "table": 0,
+      "row": 0,
+      "col": 2,
+      "old": "Review status",
+      "new": "Incident review status"
+    }
+  ],
+  "language": "en",
+  "id": "E2-045_doc_045_header",
+  "difficulty": "easy",
+  "input_file": "input.docx",
+  "output_file": "edited.docx",
+  "source_task": "fixtures",
+  "source_file": "docx_45.docx",
+  "input_sha256": "15bf92220f74b460bf2d8bf5d317eeea3146d1b44914bdefba42bbb3b0104462"
+}

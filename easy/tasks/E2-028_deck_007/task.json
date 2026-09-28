@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "deck_007",
+  "title": "更正社区设施经费申报封面",
+  "instruction": "申报封面需要点明无障碍项目范围。请把封面标题“社区设施经费申报”改为“社区设施无障碍经费申报”，其他内容不动。",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 1,
+      "old": "社区设施经费申报",
+      "new": "社区设施无障碍经费申报",
+      "exact": true
+    }
+  ],
+  "language": "zh",
+  "id": "E2-028_deck_007",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "OBM-007",
+  "source_file": "funding_request.pptx",
+  "input_sha256": "55894e7e94888d2bbfb0b44195ed86c3995655711aab17620fcf379fb54cb89e"
+}

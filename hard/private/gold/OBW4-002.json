@@ -1,0 +1,262 @@
+{
+  "task_id": "OBW4-002",
+  "operations": [
+    {
+      "type": "xlsx_cell",
+      "sheet": "Trend_Analysis",
+      "cell": "B6",
+      "value": 2585.0,
+      "description": "将 RAYONIER INC 的批准 Actual 更新为审批材料推导值"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW3-006-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "E",
+      "field": "Observation",
+      "value": "Approved trend value received from source owner",
+      "description": "记录来源更新",
+      "match": "contains_all",
+      "required_terms": [
+        "approved",
+        "trend value",
+        "source owner"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW3-006-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "H",
+      "field": "Status",
+      "value": "Closed",
+      "description": "关闭趋势问题"
+    },
+    {
+      "type": "ppt_chart_point",
+      "slide": 25,
+      "shape": "trend_chart_25",
+      "series": 0,
+      "point": 0,
+      "value": 2585.0,
+      "description": "将原生图表中 RAYONIER INC 对应数据点更新为批准值"
+    },
+    {
+      "type": "ppt_chart_title",
+      "slide": 25,
+      "shape": "trend_chart_25",
+      "text": "Approved actuals after source reconciliation",
+      "description": "更新图表标题",
+      "match": "contains_all",
+      "required_terms": [
+        "approved",
+        "source",
+        "reconciliation"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 25,
+      "shape": "slide_title",
+      "text": "上市公司申报复核: approved restatement for RAYONIER INC",
+      "description": "更新幻灯片标题",
+      "match": "contains_all",
+      "required_terms": [
+        "approved",
+        "restatement",
+        "RAYONIER INC"
+      ]
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 25,
+      "text": "Approved actual for RAYONIER INC reconciled to Trend_Analysis and confirmed by External Reporting.",
+      "description": "追加审阅备注",
+      "match": "contains_all",
+      "required_terms": [
+        "RAYONIER INC",
+        "Trend_Analysis",
+        "External Reporting"
+      ]
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 45,
+      "shape": "summary_table_45",
+      "row": 2,
+      "col": 2,
+      "text": "2,585",
+      "description": "更新第二条业务切片实际值"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 45,
+      "shape": "summary_table_45",
+      "row": 2,
+      "col": 3,
+      "text": "+3.4%",
+      "description": "更新对应差异"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 45,
+      "shape": "summary_table_45",
+      "row": 2,
+      "col": 4,
+      "text": "External Reporting",
+      "description": "更新责任人"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 45,
+      "shape": "slide_title",
+      "text": "上市公司申报复核: owner-reviewed adjustment table",
+      "description": "更新页标题",
+      "match": "contains_all",
+      "required_terms": [
+        "owner",
+        "reviewed",
+        "adjustment table"
+      ]
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 45,
+      "text": "External Reporting confirmed the adjustment table after reconciliation to the governed workbook.",
+      "description": "追加讲者备注",
+      "match": "contains_all",
+      "required_terms": [
+        "External Reporting",
+        "reconciliation",
+        "workbook"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-002-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "E",
+      "field": "Observation",
+      "value": "Approved restatement for RAYONIER INC equals 2,585 after source reconciliation",
+      "description": "在Issue_Log新增记录并填写Observation",
+      "match": "contains_all",
+      "required_terms": [
+        "RAYONIER INC",
+        "approved",
+        "source",
+        "2,585"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-002-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "F",
+      "field": "Decision",
+      "value": "Use the controlling approval; exclude superseded and unapproved adjustments",
+      "description": "在Issue_Log新增记录并填写Decision",
+      "match": "contains_all",
+      "required_terms": [
+        "controlling approval",
+        "exclude",
+        "unapproved"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-002-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "G",
+      "field": "Owner",
+      "value": "External Reporting",
+      "description": "在Issue_Log新增记录并填写Owner"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-002-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "H",
+      "field": "Status",
+      "value": "Closed",
+      "description": "在Issue_Log新增记录并填写Status"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-002-Change_Log",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "D",
+      "field": "Change summary",
+      "value": "Restated RAYONIER INC and synchronized workbook, deck and report evidence",
+      "description": "在Change_Log新增记录并填写Change summary",
+      "match": "contains_all",
+      "required_terms": [
+        "RAYONIER INC",
+        "workbook",
+        "deck",
+        "report"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-002-Change_Log",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "G",
+      "field": "Version",
+      "value": "2026.09-R1A",
+      "description": "在Change_Log新增记录并填写Version"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Source_Register",
+      "cell": "F2",
+      "value": "Primary public filing facts; transformations limited to governed reporting views",
+      "description": "更新来源用途与治理口径",
+      "match": "contains_all",
+      "required_terms": [
+        "governed",
+        "reporting"
+      ]
+    },
+    {
+      "type": "docx_replace",
+      "old": "Version 2026.09-R1",
+      "new": "Version 2026.09-R1A",
+      "count": 1,
+      "description": "更新重述版本"
+    },
+    {
+      "type": "docx_control_field",
+      "field": "Review state",
+      "old": "Working draft",
+      "value": "restatement incorporated; internal review",
+      "description": "更新报告审阅状态",
+      "match": "contains_all",
+      "required_terms": [
+        "restatement",
+        "internal review"
+      ]
+    },
+    {
+      "type": "docx_preserve_text",
+      "text": "Publication state: working draft",
+      "prefix": "Publication state:",
+      "description": "发布状态未经批准保持不变"
+    }
+  ]
+}

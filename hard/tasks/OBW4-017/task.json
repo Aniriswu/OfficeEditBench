@@ -1,0 +1,42 @@
+{
+  "id": "OBW4-017",
+  "title": "根据来源优先级完成重述并同步证据",
+  "scenario": "environmental_compliance",
+  "scenario_label": "环境排放与合规复核",
+  "profile": "restatement",
+  "input_files": [
+    "environmental_compliance.xlsx",
+    "environmental_compliance.pptx",
+    "environmental_compliance.docx",
+    "OBW4-017_request_memo.docx",
+    "OBW4-017_approval_record.docx"
+  ],
+  "source_files": [
+    "OBW4-017_request_memo.docx",
+    "OBW4-017_approval_record.docx"
+  ],
+  "deliverables": [
+    "environmental_compliance.xlsx",
+    "environmental_compliance.pptx",
+    "environmental_compliance.docx"
+  ],
+  "modalities": [
+    "xlsx",
+    "pptx",
+    "docx"
+  ],
+  "invariants": {
+    "xlsx_sheet_count": 16,
+    "ppt_slide_count": 142,
+    "docx_min_page_breaks": 103
+  },
+  "difficulty": {
+    "scale": "frontier",
+    "multi_file": true,
+    "source_documents": 2,
+    "semantic_checks": 19,
+    "dependency_depth": 4,
+    "clarification_required": false
+  },
+  "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+}

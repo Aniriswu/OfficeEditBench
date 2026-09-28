@@ -1,0 +1,11 @@
+{
+  "id": "OBM-017",
+  "title": "受抑制数据在比较页的呈现",
+  "primary": "xlsx",
+  "difficulty": "medium",
+  "input_files": ["suppressed_debt_display.xlsx"],
+  "deliverables": ["suppressed_debt_display.xlsx"],
+  "source": "U.S. Department of Education College Scorecard 2025-05-19 snapshot; CC BY 4.0; bounded sample and hash in source/manifest.json",
+  "scenario": "隐私抑制代码 PS 不应转换为债务金额零",
+  "size": "4 worksheets, 900 institution records"
+}

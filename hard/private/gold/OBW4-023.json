@@ -1,0 +1,219 @@
+{
+  "task_id": "OBW4-023",
+  "operations": [
+    {
+      "type": "xlsx_cell",
+      "sheet": "Dashboard",
+      "cell": "B9",
+      "value": 0.0825,
+      "description": "更新仪表盘阈值"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Assumptions",
+      "cell": "B2",
+      "value": 0.0825,
+      "description": "更新受治理假设"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 2,
+      "shape": "decision_callout",
+      "text": "Decision requested: apply the approved 8.25% threshold; retain the unchanged 5.75% exception tolerance.",
+      "description": "更新决策说明",
+      "match": "contains_all",
+      "required_terms": [
+        "8.25%",
+        "5.75%",
+        "approved"
+      ],
+      "required_any_groups": [
+        ["unchanged", "retain", "keep", "not approved", "rejected"]
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 19,
+      "shape": "scope_note",
+      "text": "Policy approved; refresh exception evidence without changing publication status",
+      "description": "更新范围提示",
+      "match": "contains_all",
+      "required_terms": [
+        "approved",
+        "exception",
+        "without changing",
+        "status"
+      ]
+    },
+    {
+      "type": "docx_replace",
+      "old": "Management evidence book | public data with a synthetic workflow overlay",
+      "new": "Management evidence book | 8.25% approved threshold | 5.75% tolerance | USD / as filed",
+      "count": 1,
+      "description": "更新报告口径",
+      "match": "contains_all",
+      "required_terms": [
+        "8.25%",
+        "5.75%",
+        "USD"
+      ]
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Source_Register",
+      "cell": "F2",
+      "value": "Primary public filing facts; transformations limited to governed reporting views",
+      "description": "更新来源用途说明",
+      "match": "contains_all",
+      "required_terms": [
+        "governed",
+        "views"
+      ]
+    },
+    {
+      "type": "ppt_global_shape_text",
+      "shape": "source_line",
+      "text": "Source: SEC filing-review public-data fixture; see workbook Source_Register",
+      "description": "统一演示来源行"
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Assumptions",
+      "cell": "B7",
+      "description": "保留被驳回的容忍度变更"
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Trend_Analysis",
+      "cell": "B6",
+      "description": "保留未获批准的趋势实际值"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-023-Issue_Log-rejected-branch",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "E",
+      "field": "Observation",
+      "value": "Proposed actual for RAYONIER INC lacks controlling approval",
+      "description": "在Issue_Log追加rejected-branch记录并填写Observation",
+      "match": "contains_all",
+      "required_terms": [
+        "RAYONIER INC",
+        "lacks",
+        "approval"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-023-Issue_Log-rejected-branch",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "F",
+      "field": "Decision",
+      "value": "Implement the approved threshold only; retain actual, tolerance and version",
+      "description": "在Issue_Log追加rejected-branch记录并填写Decision",
+      "match": "contains_all",
+      "required_terms": [
+        "threshold only",
+        "retain",
+        "version"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-023-Issue_Log-rejected-branch",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "G",
+      "field": "Owner",
+      "value": "External Reporting",
+      "description": "在Issue_Log追加rejected-branch记录并填写Owner"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-023-Issue_Log-rejected-branch",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "H",
+      "field": "Status",
+      "value": "Open",
+      "description": "在Issue_Log追加rejected-branch记录并填写Status"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-023-Change_Log-approved-branch",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "D",
+      "field": "Change summary",
+      "value": "Implemented the approved threshold branch; rejected actual, tolerance and version changes were not applied",
+      "description": "在Change_Log追加approved-branch记录并填写Change summary",
+      "match": "contains_all",
+      "required_terms": [
+        "approved threshold",
+        "rejected",
+        "not applied"
+      ]
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Dashboard",
+      "cell": "B10",
+      "description": "保持当前发布版本"
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Assumptions",
+      "cell": "B5",
+      "description": "保持受治理版本假设"
+    },
+    {
+      "type": "ppt_preserve_shape_text",
+      "slide": 2,
+      "shape": "status_box",
+      "text": "READY FOR COMMITTEE REVIEW",
+      "description": "保持演示发布状态不变",
+      "match": "contains_all",
+      "required_terms": [
+        "READY FOR COMMITTEE REVIEW"
+      ]
+    },
+    {
+      "type": "ppt_preserve_shape_text",
+      "slide": 112,
+      "shape": "version_tag",
+      "text": "2026.10-R2",
+      "description": "保留末页最后批准版本"
+    },
+    {
+      "type": "docx_preserve_text",
+      "text": "Version 2026.09-R1",
+      "prefix": "Version ",
+      "description": "保留报告版本"
+    },
+    {
+      "type": "docx_control_field",
+      "field": "Review state",
+      "old": "Working draft",
+      "value": "policy incorporated; correction pending approval",
+      "description": "记录部分批准的审阅状态",
+      "match": "contains_all",
+      "required_terms": [
+        "policy",
+        "pending approval"
+      ]
+    },
+    {
+      "type": "docx_preserve_text",
+      "text": "Publication state: working draft",
+      "prefix": "Publication state:",
+      "description": "保留未批准的发布状态"
+    }
+  ]
+}

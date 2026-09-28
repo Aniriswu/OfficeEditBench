@@ -1,0 +1,20 @@
+{
+  "id": "OBM-063",
+  "title": "服务政策定义更新",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "政策更新",
+  "input_files": [
+    "policy_definition_manual.docx"
+  ],
+  "deliverables": [
+    "policy_definition_manual.docx",
+    "first_turn.txt"
+  ],
+  "source": "原创合成政策手册、两项候选定义与待决审批",
+  "size": "7 页 Word 工作材料",
+  "interaction": {
+    "first_turn": "Ask which definition is approved before editing",
+    "reply_location_for_human_runner": "private/followup/OBM-063.md"
+  }
+}

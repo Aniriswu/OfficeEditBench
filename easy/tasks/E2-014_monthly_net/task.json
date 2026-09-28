@@ -1,0 +1,40 @@
+{
+  "category": "xlsx",
+  "slug": "monthly_net",
+  "title": "补正四个月净销售公式",
+  "instruction": "月结表的 NetSalesGBP 不应直接等于 GrossSalesGBP。请在 Monthly_Summary 的四个月净销售格使用“毛销售减取消金额”的逐行公式，保留交易明细。",
+  "edits": [
+    {
+      "sheet": "Monthly_Summary",
+      "address": "D5",
+      "value": "=B5-C5",
+      "kind": "formula"
+    },
+    {
+      "sheet": "Monthly_Summary",
+      "address": "D6",
+      "value": "=B6-C6",
+      "kind": "formula"
+    },
+    {
+      "sheet": "Monthly_Summary",
+      "address": "D7",
+      "value": "=B7-C7",
+      "kind": "formula"
+    },
+    {
+      "sheet": "Monthly_Summary",
+      "address": "D8",
+      "value": "=B8-C8",
+      "kind": "formula"
+    }
+  ],
+  "language": "zh",
+  "id": "E2-014_monthly_net",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "OBM-011",
+  "source_file": "retail_monthly_close.xlsx",
+  "input_sha256": "6aa82d95de00ade7e74fc538cbb4162a2db2721a26a0bfa6a8e0fdb0f7120aa7"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "OBM-031",
+  "title": "教育项目完成率与书面口径",
+  "primary": "xlsx",
+  "difficulty": "medium",
+  "input_files": [
+    "completion_rate.xlsx",
+    "indicator_note.docx"
+  ],
+  "deliverables": [
+    "completion_rate.xlsx",
+    "indicator_note.docx"
+  ],
+  "source": "ED_C+SYN",
+  "scenario": "xlsx+docx",
+  "status": "ready"
+}

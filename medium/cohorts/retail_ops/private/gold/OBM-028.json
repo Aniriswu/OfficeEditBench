@@ -1,0 +1,58 @@
+{
+  "id": "OBM-028",
+  "type": "generic",
+  "file": "retail_refund_sign_review.xlsx",
+  "targets": [
+    {
+      "sheet": "Monthly_Close",
+      "cell": "C5",
+      "expected": 325.4,
+      "formula_required": true
+    },
+    {
+      "sheet": "Monthly_Close",
+      "cell": "C6",
+      "expected": 141.83,
+      "formula_required": true
+    },
+    {
+      "sheet": "Monthly_Close",
+      "cell": "C7",
+      "expected": 973.72,
+      "formula_required": true
+    },
+    {
+      "sheet": "Monthly_Close",
+      "cell": "C8",
+      "expected": 497.57,
+      "formula_required": true
+    }
+  ],
+  "dependents": [
+    {
+      "sheet": "Monthly_Close",
+      "cell": "D5",
+      "expected": 12289.15,
+      "formula_required": true
+    },
+    {
+      "sheet": "Monthly_Close",
+      "cell": "D6",
+      "expected": 10813.28,
+      "formula_required": true
+    },
+    {
+      "sheet": "Monthly_Close",
+      "cell": "D7",
+      "expected": 6340.19,
+      "formula_required": true
+    },
+    {
+      "sheet": "Monthly_Close",
+      "cell": "D8",
+      "expected": 12213.04,
+      "formula_required": true
+    }
+  ],
+  "source_sample_sha256": "be68e2c248a6f126d575a7db9b90acc9a8789b83befb212bd0f2bd5d61bd688b"
+}

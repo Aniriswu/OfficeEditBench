@@ -1,0 +1,24 @@
+{
+  "category": "docx",
+  "slug": "doc_042_header",
+  "title": "Clarify the approval-status header",
+  "instruction": "For the procurement weekly review, change only the table header 'Current status' to 'Approval status'. Preserve the memo and data rows.",
+  "edits": [
+    {
+      "kind": "table",
+      "table": 0,
+      "row": 0,
+      "col": 1,
+      "old": "Current status",
+      "new": "Approval status"
+    }
+  ],
+  "language": "en",
+  "id": "E2-042_doc_042_header",
+  "difficulty": "easy",
+  "input_file": "input.docx",
+  "output_file": "edited.docx",
+  "source_task": "fixtures",
+  "source_file": "docx_42.docx",
+  "input_sha256": "d2793e694b03521622e2151aa2c33a847b5d2d2c1773f8d0c5ac48b810bfd2b7"
+}

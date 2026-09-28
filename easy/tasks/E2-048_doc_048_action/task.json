@@ -1,0 +1,22 @@
+{
+  "category": "docx",
+  "slug": "doc_048_action",
+  "title": "Update a data-review action",
+  "instruction": "The data editor's next step is now to verify source coverage, not publication dates. In the Action paragraph, replace 'verify publication dates' with 'verify source coverage'. Leave the data and other text unchanged.",
+  "edits": [
+    {
+      "kind": "paragraph",
+      "index": 7,
+      "old": "Owner: Data editor. Next step: verify publication dates before the appendix is finalized.",
+      "new": "Owner: Data editor. Next step: verify source coverage before the appendix is finalized."
+    }
+  ],
+  "language": "en",
+  "id": "E2-048_doc_048_action",
+  "difficulty": "easy",
+  "input_file": "input.docx",
+  "output_file": "edited.docx",
+  "source_task": "fixtures",
+  "source_file": "docx_48.docx",
+  "input_sha256": "63f4f76e4624bd4e6eb3a75d199e4d5e1f7909879953ba21da186c41c6b49532"
+}

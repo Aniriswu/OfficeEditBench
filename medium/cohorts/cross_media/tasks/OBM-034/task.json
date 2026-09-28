@@ -1,0 +1,17 @@
+{
+  "id": "OBM-034",
+  "title": "批准同伴组的区域均值",
+  "primary": "xlsx",
+  "difficulty": "medium",
+  "input_files": [
+    "peer_gdp.xlsx",
+    "peer_gdp_brief.pptx"
+  ],
+  "deliverables": [
+    "peer_gdp.xlsx",
+    "peer_gdp_brief.pptx"
+  ],
+  "source": "WB_W+SYN",
+  "scenario": "xlsx+pptx",
+  "status": "ready"
+}

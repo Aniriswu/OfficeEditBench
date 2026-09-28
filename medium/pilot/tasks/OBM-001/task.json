@@ -1,0 +1,1 @@
+{"id":"OBM-001","title":"服务工单日期修复","primary":"xlsx","difficulty":"medium","input_files":["service_requests.xlsx"],"deliverables":["service_requests.xlsx"],"source":"original_synthetic","scenario":"service_requests","size":{"sheets":4,"detail_rows":800}}

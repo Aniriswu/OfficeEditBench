@@ -1,0 +1,13 @@
+{
+  "id": "OBM-044",
+  "title": "电量单位从 MWh 转为 kWh",
+  "modality": "pptx",
+  "inputs": [
+    "electricity_units.pptx"
+  ],
+  "deliverables": [
+    "electricity_units.pptx"
+  ],
+  "source": "EIA_E+SYN",
+  "metrics": {}
+}

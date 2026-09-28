@@ -1,0 +1,21 @@
+{
+  "id": "OBM-030",
+  "type": "generic",
+  "file": "retail_close.xlsx",
+  "targets": [
+    {
+      "sheet": "Monthly_Close",
+      "cell": "D6",
+      "expected": 10813.28,
+      "formula_required": true
+    }
+  ],
+  "dependents": [],
+  "source_sample_sha256": "be68e2c248a6f126d575a7db9b90acc9a8789b83befb212bd0f2bd5d61bd688b",
+  "extra_docx": {
+    "file": "operating_memo.docx",
+    "target_prefix": "January 2010 net sales",
+    "expected_amount": "£10,813.28",
+    "old_amount": "£10,955.11"
+  }
+}

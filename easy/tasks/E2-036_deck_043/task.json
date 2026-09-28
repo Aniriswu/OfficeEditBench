@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "deck_043",
+  "title": "更正申报期核对封面",
+  "instruction": "培训封面需注明财务申报口径。请把封面标题“申报期核对”改为“财务申报期核对”，其他内容不动。",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 1,
+      "old": "申报期核对",
+      "new": "财务申报期核对",
+      "exact": true
+    }
+  ],
+  "language": "zh",
+  "id": "E2-036_deck_043",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "OBM-043",
+  "source_file": "filing_period.pptx",
+  "input_sha256": "02d7ca453d6a1a4e7030b52fbcf6ed21ecf6690fdb5ed7b217c794e8a8ca098d"
+}

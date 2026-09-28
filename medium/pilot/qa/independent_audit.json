@@ -1,0 +1,57 @@
+{
+  "task_count": 10,
+  "passed": 10,
+  "gold_read": false,
+  "tasks": [
+    {
+      "task_id": "OBM-001",
+      "passed": true,
+      "independent_evidence": "24 text dates independently mapped to Jan 1–24"
+    },
+    {
+      "task_id": "OBM-002",
+      "passed": true,
+      "independent_evidence": "600 statuses independently recomputed from dates"
+    },
+    {
+      "task_id": "OBM-003",
+      "passed": true,
+      "independent_evidence": "700 invoice rates derive from signed rate and 4 exceptions"
+    },
+    {
+      "task_id": "OBM-004",
+      "passed": true,
+      "independent_evidence": "48 site-month count, attendance and blank-denominator cells independently recomputed"
+    },
+    {
+      "task_id": "OBM-005",
+      "passed": true,
+      "independent_evidence": "signed slide value 38 propagated to text and editable chart"
+    },
+    {
+      "task_id": "OBM-006",
+      "passed": true,
+      "independent_evidence": "reordered process, agenda, page labels and per-slide notes checked"
+    },
+    {
+      "task_id": "OBM-007",
+      "passed": true,
+      "independent_evidence": "approved version 2026.9 propagated to four active slides; history held"
+    },
+    {
+      "task_id": "OBM-008",
+      "passed": true,
+      "independent_evidence": "approved appendix figures propagated to summary and annual table"
+    },
+    {
+      "task_id": "OBM-009",
+      "passed": true,
+      "independent_evidence": "approved contact values in current sections; historical appendix unchanged"
+    },
+    {
+      "task_id": "OBM-010",
+      "passed": true,
+      "independent_evidence": "approved action appended after eight unchanged original actions"
+    }
+  ]
+}

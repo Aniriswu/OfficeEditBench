@@ -1,0 +1,24 @@
+{
+  "id": "OBM-034",
+  "title": "批准同伴组的区域均值",
+  "modality": "xlsx+pptx",
+  "inputs": [
+    "peer_gdp.xlsx",
+    "peer_gdp_brief.pptx"
+  ],
+  "deliverables": [
+    "peer_gdp.xlsx",
+    "peer_gdp_brief.pptx"
+  ],
+  "source": "WB_W+SYN",
+  "metrics": {
+    "selected": [
+      "AUS",
+      "BRA",
+      "CAN"
+    ],
+    "wrong_member": "CHN",
+    "average2023": 2040.7256222292167,
+    "old_average2023": 7398.646561624477
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "tasks": [
+    {
+      "task_id": "OBM-001",
+      "overedit_rejected": true,
+      "wrong_value_rejected": null,
+      "missing_deliverable_rejected": true
+    },
+    {
+      "task_id": "OBM-002",
+      "overedit_rejected": true,
+      "wrong_value_rejected": null,
+      "missing_deliverable_rejected": true
+    },
+    {
+      "task_id": "OBM-003",
+      "overedit_rejected": true,
+      "wrong_value_rejected": true,
+      "missing_deliverable_rejected": true
+    },
+    {
+      "task_id": "OBM-004",
+      "overedit_rejected": true,
+      "wrong_value_rejected": null,
+      "missing_deliverable_rejected": true
+    },
+    {
+      "task_id": "OBM-005",
+      "overedit_rejected": true,
+      "wrong_value_rejected": true,
+      "missing_deliverable_rejected": true
+    },
+    {
+      "task_id": "OBM-006",
+      "overedit_rejected": true,
+      "wrong_value_rejected": null,
+      "missing_deliverable_rejected": true
+    },
+    {
+      "task_id": "OBM-007",
+      "overedit_rejected": true,
+      "wrong_value_rejected": null,
+      "missing_deliverable_rejected": true
+    },
+    {
+      "task_id": "OBM-008",
+      "overedit_rejected": true,
+      "wrong_value_rejected": true,
+      "missing_deliverable_rejected": true
+    },
+    {
+      "task_id": "OBM-009",
+      "overedit_rejected": true,
+      "wrong_value_rejected": null,
+      "missing_deliverable_rejected": true
+    },
+    {
+      "task_id": "OBM-010",
+      "overedit_rejected": true,
+      "wrong_value_rejected": null,
+      "missing_deliverable_rejected": true
+    }
+  ],
+  "overedit_rejected": 10,
+  "wrong_value_rejected": 3,
+  "missing_deliverable_rejected": 10
+}

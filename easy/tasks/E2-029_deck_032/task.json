@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "deck_032",
+  "title": "更正加州月度销售复核封面",
+  "instruction": "例会材料封面需要写明销售指标属于电力。请把封面标题“加州月度销售复核”改为“加州月度电力销售复核”，其他内容不动。",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 1,
+      "old": "加州月度销售复核",
+      "new": "加州月度电力销售复核",
+      "exact": true
+    }
+  ],
+  "language": "zh",
+  "id": "E2-029_deck_032",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "OBM-032",
+  "source_file": "energy_brief.pptx",
+  "input_sha256": "a012c110c11f3cb6d7084690be1b0a7d18f5cd2381161f9e53f4c9914ebc8be3"
+}

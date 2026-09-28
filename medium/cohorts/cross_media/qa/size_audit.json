@@ -1,0 +1,577 @@
+{
+  "task_count": 20,
+  "tasks": [
+    {
+      "task_id": "OBM-031",
+      "inputs": [
+        {
+          "file": "completion_rate.xlsx",
+          "bytes": 42472,
+          "sheets": [
+            {
+              "name": "Overview",
+              "rows": 4,
+              "columns": 2
+            },
+            {
+              "name": "InstitutionData",
+              "rows": 900,
+              "columns": 6
+            },
+            {
+              "name": "Review",
+              "rows": 2,
+              "columns": 4
+            },
+            {
+              "name": "Dictionary",
+              "rows": 3,
+              "columns": 3
+            }
+          ]
+        },
+        {
+          "file": "indicator_note.docx",
+          "bytes": 41088,
+          "rendered_pages": 6,
+          "paragraphs": 47,
+          "paragraph_chars": 2536,
+          "tables": 0
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-032",
+      "inputs": [
+        {
+          "file": "energy_brief.pptx",
+          "bytes": 51509,
+          "slides": 12,
+          "native_charts": 1,
+          "native_tables": 1,
+          "pictures": 0,
+          "slides_with_notes": 12,
+          "text_chars_min": 89,
+          "text_chars_median": 111.5,
+          "text_chars_max": 157
+        },
+        {
+          "file": "state_sales.xlsx",
+          "bytes": 40747,
+          "sheets": [
+            {
+              "name": "Overview",
+              "rows": 4,
+              "columns": 2
+            },
+            {
+              "name": "Sales",
+              "rows": 612,
+              "columns": 9
+            },
+            {
+              "name": "Review",
+              "rows": 2,
+              "columns": 3
+            },
+            {
+              "name": "Approval",
+              "rows": 4,
+              "columns": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-033",
+      "inputs": [
+        {
+          "file": "renewal_memo.docx",
+          "bytes": 40554,
+          "rendered_pages": 6,
+          "paragraphs": 45,
+          "paragraph_chars": 1946,
+          "tables": 1
+        },
+        {
+          "file": "renewal_register.xlsx",
+          "bytes": 34225,
+          "sheets": [
+            {
+              "name": "Overview",
+              "rows": 4,
+              "columns": 2
+            },
+            {
+              "name": "Contracts",
+              "rows": 900,
+              "columns": 6
+            },
+            {
+              "name": "Approvals",
+              "rows": 2,
+              "columns": 3
+            },
+            {
+              "name": "Archive",
+              "rows": 2,
+              "columns": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-034",
+      "inputs": [
+        {
+          "file": "peer_gdp.xlsx",
+          "bytes": 23837,
+          "sheets": [
+            {
+              "name": "Overview",
+              "rows": 4,
+              "columns": 2
+            },
+            {
+              "name": "CountryGDP",
+              "rows": 700,
+              "columns": 4
+            },
+            {
+              "name": "Members",
+              "rows": 3,
+              "columns": 2
+            },
+            {
+              "name": "RegionalSummary",
+              "rows": 2,
+              "columns": 2
+            },
+            {
+              "name": "Approval",
+              "rows": 3,
+              "columns": 2
+            }
+          ]
+        },
+        {
+          "file": "peer_gdp_brief.pptx",
+          "bytes": 51506,
+          "slides": 12,
+          "native_charts": 1,
+          "native_tables": 1,
+          "pictures": 0,
+          "slides_with_notes": 12,
+          "text_chars_min": 91,
+          "text_chars_median": 110.0,
+          "text_chars_max": 147
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-035",
+      "inputs": [
+        {
+          "file": "flight_quality.xlsx",
+          "bytes": 59884,
+          "sheets": [
+            {
+              "name": "Overview",
+              "rows": 4,
+              "columns": 2
+            },
+            {
+              "name": "Flights",
+              "rows": 1400,
+              "columns": 9
+            },
+            {
+              "name": "Review",
+              "rows": 3,
+              "columns": 2
+            },
+            {
+              "name": "Definitions",
+              "rows": 3,
+              "columns": 2
+            },
+            {
+              "name": "SourceNote",
+              "rows": 3,
+              "columns": 2
+            }
+          ]
+        },
+        {
+          "file": "flight_quality_brief.pptx",
+          "bytes": 57584,
+          "slides": 14,
+          "native_charts": 1,
+          "native_tables": 1,
+          "pictures": 0,
+          "slides_with_notes": 14,
+          "text_chars_min": 80,
+          "text_chars_median": 99.0,
+          "text_chars_max": 139
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-036",
+      "inputs": [
+        {
+          "file": "management_discussion.docx",
+          "bytes": 40931,
+          "rendered_pages": 7,
+          "paragraphs": 55,
+          "paragraph_chars": 2452,
+          "tables": 0
+        },
+        {
+          "file": "unit_review.xlsx",
+          "bytes": 45033,
+          "sheets": [
+            {
+              "name": "Overview",
+              "rows": 4,
+              "columns": 2
+            },
+            {
+              "name": "Facts",
+              "rows": 1000,
+              "columns": 9
+            },
+            {
+              "name": "Review",
+              "rows": 4,
+              "columns": 3
+            },
+            {
+              "name": "Approval",
+              "rows": 3,
+              "columns": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-037",
+      "inputs": [
+        {
+          "file": "energy_monthly.pptx",
+          "bytes": 54363,
+          "slides": 13,
+          "native_charts": 1,
+          "native_tables": 1,
+          "pictures": 0,
+          "slides_with_notes": 13,
+          "text_chars_min": 80,
+          "text_chars_median": 101,
+          "text_chars_max": 123
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-038",
+      "inputs": [
+        {
+          "file": "retail_review.pptx",
+          "bytes": 63547,
+          "slides": 15,
+          "native_charts": 2,
+          "native_tables": 1,
+          "pictures": 0,
+          "slides_with_notes": 15,
+          "text_chars_min": 79,
+          "text_chars_median": 97,
+          "text_chars_max": 158
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-039",
+      "inputs": [
+        {
+          "file": "institution_comparison.pptx",
+          "bytes": 57508,
+          "slides": 14,
+          "native_charts": 1,
+          "native_tables": 1,
+          "pictures": 0,
+          "slides_with_notes": 14,
+          "text_chars_min": 80,
+          "text_chars_median": 97.5,
+          "text_chars_max": 144
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-040",
+      "inputs": [
+        {
+          "file": "country_trends.pptx",
+          "bytes": 51394,
+          "slides": 12,
+          "native_charts": 1,
+          "native_tables": 1,
+          "pictures": 0,
+          "slides_with_notes": 12,
+          "text_chars_min": 77,
+          "text_chars_median": 100.0,
+          "text_chars_max": 128
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-041",
+      "inputs": [
+        {
+          "file": "contract_quarters.pptx",
+          "bytes": 54123,
+          "slides": 13,
+          "native_charts": 1,
+          "native_tables": 1,
+          "pictures": 0,
+          "slides_with_notes": 13,
+          "text_chars_min": 75,
+          "text_chars_median": 88,
+          "text_chars_max": 118
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-042",
+      "inputs": [
+        {
+          "file": "flight_categories.pptx",
+          "bytes": 63553,
+          "slides": 16,
+          "native_charts": 1,
+          "native_tables": 1,
+          "pictures": 0,
+          "slides_with_notes": 16,
+          "text_chars_min": 73,
+          "text_chars_median": 83.0,
+          "text_chars_max": 124
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-043",
+      "inputs": [
+        {
+          "file": "filing_period.pptx",
+          "bytes": 57242,
+          "slides": 14,
+          "native_charts": 1,
+          "native_tables": 1,
+          "pictures": 0,
+          "slides_with_notes": 14,
+          "text_chars_min": 74,
+          "text_chars_median": 86.5,
+          "text_chars_max": 152
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-044",
+      "inputs": [
+        {
+          "file": "electricity_units.pptx",
+          "bytes": 50816,
+          "slides": 12,
+          "native_charts": 1,
+          "native_tables": 1,
+          "pictures": 0,
+          "slides_with_notes": 12,
+          "text_chars_min": 75,
+          "text_chars_median": 95.5,
+          "text_chars_max": 140
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-045",
+      "inputs": [
+        {
+          "file": "missing_year_trend.pptx",
+          "bytes": 60562,
+          "slides": 15,
+          "native_charts": 1,
+          "native_tables": 1,
+          "pictures": 0,
+          "slides_with_notes": 15,
+          "text_chars_min": 76,
+          "text_chars_median": 90,
+          "text_chars_max": 149
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-046",
+      "inputs": [
+        {
+          "file": "training_accessible.pptx",
+          "bytes": 50346,
+          "slides": 12,
+          "native_charts": 0,
+          "native_tables": 1,
+          "pictures": 2,
+          "slides_with_notes": 12,
+          "text_chars_min": 76,
+          "text_chars_median": 98.0,
+          "text_chars_max": 115
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-047",
+      "inputs": [
+        {
+          "file": "milestone_plan.pptx",
+          "bytes": 55234,
+          "slides": 14,
+          "native_charts": 0,
+          "native_tables": 2,
+          "pictures": 0,
+          "slides_with_notes": 14,
+          "text_chars_min": 75,
+          "text_chars_median": 96.5,
+          "text_chars_max": 118
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-048",
+      "inputs": [
+        {
+          "file": "energy_source.xlsx",
+          "bytes": 40715,
+          "sheets": [
+            {
+              "name": "Overview",
+              "rows": 4,
+              "columns": 2
+            },
+            {
+              "name": "Sales",
+              "rows": 612,
+              "columns": 9
+            },
+            {
+              "name": "PublishedValues",
+              "rows": 2,
+              "columns": 3
+            },
+            {
+              "name": "Dictionary",
+              "rows": 2,
+              "columns": 2
+            }
+          ]
+        },
+        {
+          "file": "state_energy_brief.pptx",
+          "bytes": 57267,
+          "slides": 14,
+          "native_charts": 1,
+          "native_tables": 1,
+          "pictures": 0,
+          "slides_with_notes": 14,
+          "text_chars_min": 77,
+          "text_chars_median": 90.0,
+          "text_chars_max": 145
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-049",
+      "inputs": [
+        {
+          "file": "channel_recap.pptx",
+          "bytes": 66422,
+          "slides": 16,
+          "native_charts": 2,
+          "native_tables": 1,
+          "pictures": 0,
+          "slides_with_notes": 16,
+          "text_chars_min": 74,
+          "text_chars_median": 85.5,
+          "text_chars_max": 139
+        },
+        {
+          "file": "retail_source.xlsx",
+          "bytes": 61137,
+          "sheets": [
+            {
+              "name": "Overview",
+              "rows": 4,
+              "columns": 2
+            },
+            {
+              "name": "Transactions",
+              "rows": 1200,
+              "columns": 8
+            },
+            {
+              "name": "MonthlyNet",
+              "rows": 3,
+              "columns": 4
+            },
+            {
+              "name": "Dictionary",
+              "rows": 2,
+              "columns": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-050",
+      "inputs": [
+        {
+          "file": "institution_brief.pptx",
+          "bytes": 56796,
+          "slides": 13,
+          "native_charts": 2,
+          "native_tables": 1,
+          "pictures": 0,
+          "slides_with_notes": 13,
+          "text_chars_min": 74,
+          "text_chars_median": 97,
+          "text_chars_max": 140
+        },
+        {
+          "file": "institution_source.xlsx",
+          "bytes": 38319,
+          "sheets": [
+            {
+              "name": "Overview",
+              "rows": 4,
+              "columns": 2
+            },
+            {
+              "name": "InstitutionData",
+              "rows": 800,
+              "columns": 6
+            },
+            {
+              "name": "PublishedValues",
+              "rows": 2,
+              "columns": 4
+            },
+            {
+              "name": "Dictionary",
+              "rows": 2,
+              "columns": 2
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

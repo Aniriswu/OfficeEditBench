@@ -1,0 +1,15 @@
+{
+  "id": "OBM-059",
+  "title": "项目用电量年度报告",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "能源报告",
+  "input_files": [
+    "electricity_use_report.docx"
+  ],
+  "deliverables": [
+    "electricity_use_report.docx"
+  ],
+  "source": "EIA-861M 2024 官方快照；项目负荷与报告为原创",
+  "size": "7 页 Word 工作材料"
+}

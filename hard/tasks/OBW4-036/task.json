@@ -1,0 +1,51 @@
+{
+  "id": "OBW4-036",
+  "title": "在已签发版本上追加迟到更正并维护版本链",
+  "scenario": "capital_procurement",
+  "scenario_label": "资本项目与采购治理",
+  "profile": "late_amendment",
+  "input_files": [
+    "capital_procurement.xlsx",
+    "capital_procurement.pptx",
+    "capital_procurement.docx",
+    "OBW4-036_request_memo.docx",
+    "OBW4-036_approval_record.docx",
+    "OBW4-036_correspondence_extract.docx"
+  ],
+  "source_files": [
+    "OBW4-036_request_memo.docx",
+    "OBW4-036_approval_record.docx",
+    "OBW4-036_correspondence_extract.docx"
+  ],
+  "deliverables": [
+    "capital_procurement.xlsx",
+    "capital_procurement.pptx",
+    "capital_procurement.docx"
+  ],
+  "modalities": [
+    "xlsx",
+    "pptx",
+    "docx"
+  ],
+  "invariants": {
+    "xlsx_sheet_count": 18,
+    "ppt_slide_count": 118,
+    "docx_min_page_breaks": 89
+  },
+  "difficulty": {
+    "scale": "frontier",
+    "multi_file": true,
+    "source_documents": 3,
+    "semantic_checks": 25,
+    "dependency_depth": 5,
+    "parallel_subtasks": false,
+    "clarification_required": false,
+    "pain_points": [
+      "late-breaking-change",
+      "version-lineage",
+      "cross-file-consistency",
+      "native-chart"
+    ]
+  },
+  "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "OBM-026",
+  "type": "generic",
+  "file": "project_energy_cost.xlsx",
+  "targets": [
+    {
+      "sheet": "Assumptions",
+      "cell": "B5",
+      "expected": 33.24,
+      "formula_required": true
+    }
+  ],
+  "dependents": [
+    {
+      "sheet": "Cost_Estimate",
+      "cell": "C5",
+      "expected": 33.24,
+      "formula_required": true
+    },
+    {
+      "sheet": "Cost_Estimate",
+      "cell": "D5",
+      "expected": 79776.00000000001,
+      "formula_required": true
+    }
+  ],
+  "source_sample_sha256": "9589b9b05788e53439effbb04d1aa187c0618cc6e822589e841b08ffacb35017"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "OBM-035",
+  "title": "取消航班排除后的准点率",
+  "modality": "xlsx+pptx",
+  "inputs": [
+    "flight_quality.xlsx",
+    "flight_quality_brief.pptx"
+  ],
+  "deliverables": [
+    "flight_quality.xlsx",
+    "flight_quality_brief.pptx"
+  ],
+  "source": "BTS_B+SYN",
+  "metrics": {
+    "ontime": 989,
+    "active": 1396,
+    "total": 1400,
+    "correct": 0.7084527220630372,
+    "old": 0.7064285714285714
+  }
+}

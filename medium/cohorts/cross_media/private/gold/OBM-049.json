@@ -1,0 +1,40 @@
+{
+  "id": "OBM-049",
+  "title": "从月净销售表同步两张图",
+  "modality": "pptx+xlsx",
+  "inputs": [
+    "channel_recap.pptx",
+    "retail_source.xlsx"
+  ],
+  "deliverables": [
+    "channel_recap.pptx"
+  ],
+  "source": "UCI_R+SYN",
+  "metrics": {
+    "months": [
+      "2009-12",
+      "2010-01",
+      "2010-02"
+    ],
+    "summary": [
+      [
+        "2009-12",
+        12614.55,
+        -325.4,
+        12289.15
+      ],
+      [
+        "2010-01",
+        10955.11,
+        -141.83,
+        10813.28
+      ],
+      [
+        "2010-02",
+        5964.74,
+        -89.6,
+        5875.14
+      ]
+    ]
+  }
+}

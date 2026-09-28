@@ -1,0 +1,11 @@
+{
+  "id": "OBM-016",
+  "title": "毕业完成率比较口径更正",
+  "primary": "xlsx",
+  "difficulty": "medium",
+  "input_files": ["completion_rate_comparison.xlsx"],
+  "deliverables": ["completion_rate_comparison.xlsx"],
+  "source": "U.S. Department of Education College Scorecard 2025-05-19 snapshot; CC BY 4.0; bounded sample and hash in source/manifest.json",
+  "scenario": "区分 C150_4 与 C200_4 两个完成率口径",
+  "size": "4 worksheets, 900 institution records"
+}

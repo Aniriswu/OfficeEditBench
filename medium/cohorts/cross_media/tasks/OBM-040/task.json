@@ -1,0 +1,15 @@
+{
+  "id": "OBM-040",
+  "title": "国家趋势图的系列与图例",
+  "primary": "pptx",
+  "difficulty": "medium",
+  "input_files": [
+    "country_trends.pptx"
+  ],
+  "deliverables": [
+    "country_trends.pptx"
+  ],
+  "source": "WB_W+SYN",
+  "scenario": "pptx",
+  "status": "ready"
+}

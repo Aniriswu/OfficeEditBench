@@ -1,0 +1,13 @@
+{
+  "id": "environmental_compliance",
+  "label": "Air emissions and compliance review",
+  "source": "U.S. EPA ECHO combined air emissions data",
+  "source_url": "https://echo.epa.gov/tools/data-downloads",
+  "fact_rows": [
+    220000
+  ],
+  "slides": 142,
+  "document_pages": 104,
+  "worksheets": 16,
+  "generated_at": "2026-09-22T00:00:00Z"
+}

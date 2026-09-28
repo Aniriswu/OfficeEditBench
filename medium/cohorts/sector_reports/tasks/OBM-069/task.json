@@ -1,0 +1,15 @@
+{
+  "id": "OBM-069",
+  "title": "数字服务项目章程",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "项目治理",
+  "input_files": [
+    "project_charter.docx"
+  ],
+  "deliverables": [
+    "project_charter.docx"
+  ],
+  "source": "原创合成批准里程碑及风险登记",
+  "size": "7 页 Word 工作材料"
+}

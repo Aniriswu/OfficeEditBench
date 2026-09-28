@@ -1,0 +1,15 @@
+{
+  "id": "OBM-057",
+  "title": "现场环境巡检 SOP",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "环境巡检",
+  "input_files": [
+    "inspection_sop.docx"
+  ],
+  "deliverables": [
+    "inspection_sop.docx"
+  ],
+  "source": "原创合成现场流程及审批记录",
+  "size": "7 页 Word 工作材料"
+}

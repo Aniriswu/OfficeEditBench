@@ -1,0 +1,51 @@
+{
+  "id": "OBW4-021",
+  "title": "并行处理两个独立批准事项并保持未授权字段",
+  "scenario": "public_company_reporting",
+  "scenario_label": "上市公司申报复核",
+  "profile": "dual_independent",
+  "input_files": [
+    "public_company_reporting.xlsx",
+    "public_company_reporting.pptx",
+    "public_company_reporting.docx",
+    "OBW4-021_request_memo.docx",
+    "OBW4-021_approval_record.docx",
+    "OBW4-021_correspondence_extract.docx"
+  ],
+  "source_files": [
+    "OBW4-021_request_memo.docx",
+    "OBW4-021_approval_record.docx",
+    "OBW4-021_correspondence_extract.docx"
+  ],
+  "deliverables": [
+    "public_company_reporting.xlsx",
+    "public_company_reporting.pptx",
+    "public_company_reporting.docx"
+  ],
+  "modalities": [
+    "xlsx",
+    "pptx",
+    "docx"
+  ],
+  "invariants": {
+    "xlsx_sheet_count": 16,
+    "ppt_slide_count": 112,
+    "docx_min_page_breaks": 85
+  },
+  "difficulty": {
+    "scale": "frontier",
+    "multi_file": true,
+    "source_documents": 3,
+    "semantic_checks": 22,
+    "dependency_depth": 5,
+    "parallel_subtasks": true,
+    "clarification_required": false,
+    "pain_points": [
+      "parallel-subtasks",
+      "scope-boundary",
+      "cross-file-consistency",
+      "no-version-roll"
+    ]
+  },
+  "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+}

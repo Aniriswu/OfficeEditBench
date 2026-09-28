@@ -1,0 +1,11 @@
+{
+  "id": "OBM-020",
+  "title": "同季度研发费用同比比较",
+  "primary": "xlsx",
+  "difficulty": "medium",
+  "input_files": ["rd_expense_yoy_review.xlsx"],
+  "deliverables": ["rd_expense_yoy_review.xlsx"],
+  "source": "SEC Financial Statement Data Sets 2025 Q3, AMD filing XBRL sample; SEC public filing; bounded sample and upstream hash in source/manifest.json",
+  "scenario": "季度同比需对齐两个年度的单季度期间长度",
+  "size": "4 worksheets, 1,100 XBRL record sample"
+}

@@ -1,0 +1,22 @@
+{
+  "category": "xlsx",
+  "slug": "order_city",
+  "title": "Correct an order city",
+  "instruction": "The city recorded for order SO-104 is wrong; the correct city is Chengdu. Change only that order's city and preserve the other fields and hidden settings.",
+  "edits": [
+    {
+      "sheet": "Data",
+      "address": "C5",
+      "value": "Chengdu",
+      "kind": "value"
+    }
+  ],
+  "language": "en",
+  "id": "E2-005_order_city",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "011_xlsx_hidden_preservation",
+  "source_file": "input.xlsx",
+  "input_sha256": "fddc79a4c0fe1626db73f629e12dc8bdb72df7fec1789973b526b261d6debfe7"
+}

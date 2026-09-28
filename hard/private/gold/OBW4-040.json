@@ -1,0 +1,376 @@
+{
+  "task_id": "OBW4-040",
+  "operations": [
+    {
+      "type": "xlsx_formula",
+      "sheet": "Air_Emissions",
+      "cell": "J57",
+      "formula": "=IF(G57=\"Pounds\",F57/2204.62262,F57)",
+      "description": "按业务键 ProgramSystemID=6060WZNGCH2525A; Pollutant=Mercury; ReportingYear=2015 修复派生公式"
+    },
+    {
+      "type": "xlsx_formula",
+      "sheet": "Air_Emissions",
+      "cell": "J88",
+      "formula": "=IF(G88=\"Pounds\",F88/2204.62262,F88)",
+      "description": "按业务键 ProgramSystemID=7741WGLFMRFM357; Pollutant=Xylene; ReportingYear=2015 修复派生公式"
+    },
+    {
+      "type": "xlsx_formula",
+      "sheet": "Air_Emissions",
+      "cell": "J54322",
+      "formula": "=IF(G54322=\"Pounds\",F54322/2204.62262,F54322)",
+      "description": "按业务键 ProgramSystemID=3676WNTRNT76HIG; Pollutant=Lead compounds; ReportingYear=2017 修复派生公式"
+    },
+    {
+      "type": "xlsx_formula",
+      "sheet": "Air_Emissions",
+      "cell": "J233",
+      "formula": "=IF(G233=\"Pounds\",F233/2204.62262,F233)",
+      "description": "按业务键 ProgramSystemID=27870CHMPNNORTH; Pollutant=Dioxin and dioxin-like compounds -- TRI; ReportingYear=2015 修复长尾公式"
+    },
+    {
+      "type": "xlsx_formula",
+      "sheet": "Air_Emissions",
+      "cell": "J377",
+      "formula": "=IF(G377=\"Pounds\",F377/2204.62262,F377)",
+      "description": "按业务键 ProgramSystemID=70079SHLLL1205R; Pollutant=Cyclohexane; ReportingYear=2015 修复长尾公式"
+    },
+    {
+      "type": "xlsx_formula",
+      "sheet": "Air_Emissions",
+      "cell": "J512",
+      "formula": "=IF(G512=\"Pounds\",F512/2204.62262,F512)",
+      "description": "按业务键 ProgramSystemID=53110LCSML5656S; Pollutant=Lead; ReportingYear=2015 修复长尾公式"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "E2",
+      "value": "Formula chain repaired and recalculated",
+      "description": "记录异常现象"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "F2",
+      "value": "Validated against adjacent business rule",
+      "description": "记录处理决定"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "H2",
+      "value": "Closed",
+      "description": "关闭问题"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Control_Checks",
+      "cell": "F2",
+      "value": "Pass",
+      "description": "更新控制结果"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Control_Checks",
+      "cell": "H2",
+      "value": "Formula continuity restored; evidence retained",
+      "description": "补充控制证据"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 47,
+      "shape": "scope_note",
+      "text": "Scope confirmed after formula recalculation",
+      "description": "清理第47页范围提示",
+      "match": "contains_all",
+      "required_terms": [
+        "scope",
+        "formula",
+        "recalculation"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 47,
+      "shape": "late_addition",
+      "text": "Dependency validated; approved for the next release gate",
+      "description": "更新迟到的责任人备注"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 97,
+      "shape": "scope_note",
+      "text": "Scope confirmed after formula recalculation",
+      "description": "清理第97页范围提示",
+      "match": "contains_all",
+      "required_terms": [
+        "scope",
+        "formula",
+        "recalculation"
+      ]
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "E5",
+      "value": "Long-tail formula gaps and stale scope labels resolved",
+      "description": "记录处理结果"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "F5",
+      "value": "Recalculated before narrative update",
+      "description": "记录正确处理顺序"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "H5",
+      "value": "Closed",
+      "description": "关闭问题"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Trend_Analysis",
+      "cell": "B5",
+      "value": 191500.0,
+      "description": "将 2018 的批准 Actual 更新为审批材料推导值"
+    },
+    {
+      "type": "ppt_chart_point",
+      "slide": 25,
+      "shape": "trend_chart_25",
+      "series": 0,
+      "point": 2,
+      "value": 191500.0,
+      "description": "将原生图表中 2018 对应数据点更新为批准值"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 25,
+      "text": "Approved actual for 2018 reconciled to Trend_Analysis and confirmed by Environmental Compliance.",
+      "description": "追加审阅备注",
+      "match": "contains_all",
+      "required_terms": [
+        "2018",
+        "Trend_Analysis",
+        "Environmental Compliance"
+      ]
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 45,
+      "shape": "summary_table_45",
+      "row": 2,
+      "col": 2,
+      "text": "18,000",
+      "description": "更新第二条业务切片实际值"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 45,
+      "shape": "summary_table_45",
+      "row": 2,
+      "col": 3,
+      "text": "4,020",
+      "description": "更新对应差异"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 45,
+      "shape": "summary_table_45",
+      "row": 2,
+      "col": 4,
+      "text": "Environmental Compliance",
+      "description": "更新责任人"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 45,
+      "text": "Environmental Compliance confirmed the adjustment table after reconciliation to the governed workbook.",
+      "description": "追加讲者备注",
+      "match": "contains_all",
+      "required_terms": [
+        "Environmental Compliance",
+        "reconciliation",
+        "workbook"
+      ]
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Dashboard",
+      "cell": "B5",
+      "value": "2026-Q4",
+      "description": "同步仪表盘报告期"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Assumptions",
+      "cell": "B4",
+      "value": "2026-Q4",
+      "description": "同步受治理报告期"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Dashboard",
+      "cell": "B10",
+      "value": "2026.Q4-E3A4",
+      "description": "更新仪表盘版本"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Assumptions",
+      "cell": "B5",
+      "value": "2026.Q4-E3A4",
+      "description": "同步版本假设"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Dashboard",
+      "cell": "B11",
+      "value": "Environmental Compliance",
+      "description": "同步报告负责人"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-040-Issue_Log-cascade",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "E",
+      "field": "Observation",
+      "value": "Formula repair changed the governed Actual for 2018 to 191,500",
+      "description": "在Issue_Log追加cascade记录并填写Observation",
+      "match": "contains_all",
+      "required_terms": [
+        "Formula",
+        "2018",
+        "191,500"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-040-Issue_Log-cascade",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "F",
+      "field": "Decision",
+      "value": "Recalculate before updating downstream chart, table, narrative and release controls",
+      "description": "在Issue_Log追加cascade记录并填写Decision",
+      "match": "contains_all",
+      "required_terms": [
+        "Recalculate",
+        "chart",
+        "release"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-040-Issue_Log-cascade",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "G",
+      "field": "Owner",
+      "value": "Environmental Compliance",
+      "description": "在Issue_Log追加cascade记录并填写Owner"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-040-Issue_Log-cascade",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "H",
+      "field": "Status",
+      "value": "Closed",
+      "description": "在Issue_Log追加cascade记录并填写Status"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-040-Change_Log-dependent-release",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "D",
+      "field": "Change summary",
+      "value": "Completed formula repair, governed recalculation and dependent release for 2026.Q4-E3A4",
+      "description": "在Change_Log追加dependent-release记录并填写Change summary",
+      "match": "contains_all",
+      "required_terms": [
+        "formula",
+        "recalculation",
+        "2026.Q4-E3A4"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-040-Change_Log-dependent-release",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "G",
+      "field": "Version",
+      "value": "2026.Q4-E3A4",
+      "description": "在Change_Log追加dependent-release记录并填写Version"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 2,
+      "shape": "status_box",
+      "text": "RELEASE GATE PASSED AFTER DEPENDENCY RECONCILIATION",
+      "description": "更新演示门禁状态",
+      "match": "contains_all",
+      "required_terms": [
+        "RELEASE",
+        "GATE"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 142,
+      "shape": "version_tag",
+      "text": "2026.Q4-E3A4",
+      "description": "更新末页版本"
+    },
+    {
+      "type": "ppt_global_shape_text",
+      "shape": "footer",
+      "text": "Internal management review | 2026-Q4 | 2026.Q4-E3A4",
+      "description": "统一演示页脚"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 142,
+      "text": "Release 2026.Q4-E3A4 followed the approved dependency order and was confirmed by Environmental Compliance.",
+      "description": "记录版本滚动",
+      "match": "contains_all",
+      "required_terms": [
+        "2026.Q4-E3A4",
+        "Environmental Compliance"
+      ]
+    },
+    {
+      "type": "docx_replace",
+      "old": "Version 2026.09-R1",
+      "new": "Version 2026.Q4-E3A4",
+      "count": 1,
+      "description": "更新报告版本"
+    },
+    {
+      "type": "docx_replace",
+      "old": "working draft",
+      "new": "release gate passed after dependency reconciliation",
+      "count": 1,
+      "description": "更新报告状态",
+      "match": "contains_all",
+      "required_terms": [
+        "release gate passed after dependency reconciliation"
+      ]
+    }
+  ]
+}

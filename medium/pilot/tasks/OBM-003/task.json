@@ -1,0 +1,1 @@
+{"id":"OBM-003","title":"更新常规采购税率","primary":"xlsx","difficulty":"medium","input_files":["purchases.xlsx"],"deliverables":["purchases.xlsx"],"source":"original_synthetic","scenario":"procurement","size":{"sheets":4,"detail_rows":700}}

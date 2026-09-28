@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "deck_046",
+  "title": "完善培训材料说明文字",
+  "instruction": "第 3 页无障碍说明需要区分讲者备注与图片替代文字。请把“备注供讲者使用，不能替代替代文字。”改为“讲者备注供现场说明，不能替代图片的替代文字。”，保留原文本框和版式。",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 3,
+      "old": "备注供讲者使用，不能替代替代文字。",
+      "new": "讲者备注供现场说明，不能替代图片的替代文字。",
+      "exact": false
+    }
+  ],
+  "language": "zh",
+  "id": "E2-037_deck_046",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "OBM-046",
+  "source_file": "training_accessible.pptx",
+  "input_sha256": "58462d33994bda11b9c80a05f6806d0e8784050049cd10c7ebce8fb2cc6691ac"
+}

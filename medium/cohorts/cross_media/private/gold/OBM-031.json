@@ -1,0 +1,20 @@
+{
+  "id": "OBM-031",
+  "title": "教育项目完成率与书面口径",
+  "modality": "xlsx+docx",
+  "inputs": [
+    "completion_rate.xlsx",
+    "indicator_note.docx"
+  ],
+  "deliverables": [
+    "completion_rate.xlsx",
+    "indicator_note.docx"
+  ],
+  "source": "ED_C+SYN",
+  "metrics": {
+    "unitid": "100654",
+    "institution": "Alabama A & M University",
+    "correct": 0.2874,
+    "old": 0.2962
+  }
+}

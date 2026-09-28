@@ -1,0 +1,11 @@
+{
+  "id": "OBM-011",
+  "title": "零售月度净销售复核",
+  "primary": "xlsx",
+  "difficulty": "medium",
+  "input_files": ["retail_monthly_close.xlsx"],
+  "deliverables": ["retail_monthly_close.xlsx"],
+  "source": "UCI Online Retail II, CC BY 4.0; fixed sample in cohort/source",
+  "scenario": "retail_monthly_close",
+  "size": {"sheets": 5, "detail_rows": 1760}
+}

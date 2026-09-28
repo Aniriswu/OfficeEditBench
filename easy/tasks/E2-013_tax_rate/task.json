@@ -1,0 +1,28 @@
+{
+  "category": "xlsx",
+  "slug": "tax_rate",
+  "title": "更新常规采购税率",
+  "instruction": "Rates 已批准 2026 年 7 月起常规税率为 6%。请把当前税率改为 6%，并将 Summary 的税率说明同步为“常规采购适用税率 6%，例外单据按已批准税率结算。”；例外单据和采购明细不动。",
+  "edits": [
+    {
+      "sheet": "Rates",
+      "address": "B2",
+      "value": 0.06,
+      "kind": "value"
+    },
+    {
+      "sheet": "Summary",
+      "address": "B4",
+      "value": "常规采购适用税率 6%，例外单据按已批准税率结算。",
+      "kind": "value"
+    }
+  ],
+  "language": "zh",
+  "id": "E2-013_tax_rate",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "OBM-003",
+  "source_file": "purchases.xlsx",
+  "input_sha256": "13f1f3839ae8021fc51a33b605ce5724cf123ce1f729d7dfce2385f446c4e4c4"
+}

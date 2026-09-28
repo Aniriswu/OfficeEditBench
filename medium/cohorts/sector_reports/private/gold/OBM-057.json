@@ -1,0 +1,20 @@
+{
+  "id": "OBM-057",
+  "file": "inspection_sop.docx",
+  "type": "docx",
+  "targets": [
+    {
+      "index": 14,
+      "expected": "现行规则：PM2.5 高于 35 µg/m³ 时启动异常复核。",
+      "old": "现行规则：PM2.5 高于 45 µg/m³ 时启动异常复核。",
+      "key": "rule"
+    },
+    {
+      "table": 0,
+      "row": 1,
+      "col": 1,
+      "expected": "35 µg/m³",
+      "old": "45 µg/m³"
+    }
+  ]
+}

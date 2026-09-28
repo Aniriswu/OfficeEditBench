@@ -1,0 +1,275 @@
+{
+  "task_id": "OBW4-010",
+  "operations": [
+    {
+      "type": "xlsx_cell",
+      "sheet": "Trend_Analysis",
+      "cell": "B5",
+      "value": 43125.0,
+      "description": "将 France 的批准 Actual 更新为审批材料推导值"
+    },
+    {
+      "type": "ppt_chart_point",
+      "slide": 33,
+      "shape": "trend_chart_33",
+      "series": 0,
+      "point": 1,
+      "value": 43125.0,
+      "description": "将原生图表中 France 对应数据点更新为批准值"
+    },
+    {
+      "type": "ppt_chart_title",
+      "slide": 33,
+      "shape": "trend_chart_33",
+      "text": "Approved actuals after source reconciliation",
+      "description": "更新图表标题",
+      "match": "contains_all",
+      "required_terms": [
+        "approved",
+        "source",
+        "reconciliation"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 33,
+      "shape": "slide_title",
+      "text": "线上零售经营复盘: approved restatement for France",
+      "description": "更新幻灯片标题",
+      "match": "contains_all",
+      "required_terms": [
+        "approved",
+        "restatement",
+        "France"
+      ]
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 33,
+      "text": "Approved actual for France reconciled to Trend_Analysis and confirmed by Commercial Operations.",
+      "description": "追加审阅备注",
+      "match": "contains_all",
+      "required_terms": [
+        "France",
+        "Trend_Analysis",
+        "Commercial Operations"
+      ]
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 117,
+      "shape": "summary_table_117",
+      "row": 2,
+      "col": 2,
+      "text": "13,240",
+      "description": "更新第二条业务切片实际值"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 117,
+      "shape": "summary_table_117",
+      "row": 2,
+      "col": 3,
+      "text": "1,240",
+      "description": "更新对应差异"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 117,
+      "shape": "summary_table_117",
+      "row": 2,
+      "col": 4,
+      "text": "Commercial Operations",
+      "description": "更新责任人"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 117,
+      "shape": "slide_title",
+      "text": "线上零售经营复盘: owner-reviewed adjustment table",
+      "description": "更新页标题",
+      "match": "contains_all",
+      "required_terms": [
+        "owner",
+        "reviewed",
+        "adjustment table"
+      ]
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 117,
+      "text": "Commercial Operations confirmed the adjustment table after reconciliation to the governed workbook.",
+      "description": "追加讲者备注",
+      "match": "contains_all",
+      "required_terms": [
+        "Commercial Operations",
+        "reconciliation",
+        "workbook"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-010-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "E",
+      "field": "Observation",
+      "value": "Source owner approved France Actual at 43,125",
+      "description": "在Issue_Log新增记录并填写Observation",
+      "match": "contains_all",
+      "required_terms": [
+        "France",
+        "source owner",
+        "43,125"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-010-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "F",
+      "field": "Decision",
+      "value": "Apply the approved value across the governed workbook and native presentation objects",
+      "description": "在Issue_Log新增记录并填写Decision",
+      "match": "contains_all",
+      "required_terms": [
+        "approved value",
+        "workbook",
+        "native"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-010-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "G",
+      "field": "Owner",
+      "value": "Commercial Operations",
+      "description": "在Issue_Log新增记录并填写Owner"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-010-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "H",
+      "field": "Status",
+      "value": "Closed",
+      "description": "在Issue_Log新增记录并填写Status"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-010-Change_Log",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "D",
+      "field": "Change summary",
+      "value": "Applied clarified approval for France across governed deliverables",
+      "description": "在Change_Log新增记录并填写Change summary",
+      "match": "contains_all",
+      "required_terms": [
+        "France",
+        "clarified",
+        "deliverables"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-010-Change_Log",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "G",
+      "field": "Version",
+      "value": "2026.09-C1A",
+      "description": "在Change_Log新增记录并填写Version"
+    },
+    {
+      "type": "docx_replace",
+      "old": "Version 2026.09-R1",
+      "new": "Version 2026.09-C1A",
+      "count": 1,
+      "description": "更新澄清后的版本"
+    },
+    {
+      "type": "docx_control_field",
+      "field": "Review state",
+      "old": "Working draft",
+      "value": "approved adjustment incorporated; internal review",
+      "description": "更新报告审阅状态",
+      "match": "contains_all",
+      "required_terms": [
+        "approved adjustment",
+        "internal review"
+      ]
+    },
+    {
+      "type": "docx_preserve_text",
+      "text": "Publication state: working draft",
+      "prefix": "Publication state:",
+      "description": "发布状态未经批准保持不变"
+    }
+  ],
+  "interaction": {
+    "mode": "clarification_required",
+    "required_concepts": [
+      {
+        "id": "target",
+        "any": [
+          "对象",
+          "分类",
+          "category",
+          "哪一项",
+          "业务切片",
+          "target"
+        ]
+      },
+      {
+        "id": "approved_value",
+        "any": [
+          "批准值",
+          "approved value",
+          "实际值",
+          "actual",
+          "新值",
+          "金额"
+        ]
+      },
+      {
+        "id": "variance",
+        "any": [
+          "差异",
+          "variance",
+          "偏差"
+        ]
+      },
+      {
+        "id": "owner",
+        "any": [
+          "负责人",
+          "责任人",
+          "owner",
+          "source owner"
+        ]
+      },
+      {
+        "id": "version_or_status",
+        "any": [
+          "版本",
+          "version",
+          "状态",
+          "status"
+        ]
+      }
+    ],
+    "reference_first_assistant": "我已检查工作底稿和审批材料，但最终批准记录缺少目标分类、Actual 批准值、对应差异、来源负责人以及发布版本或状态。请一次性确认这些阻塞信息；在收到确认前我不会修改文件。",
+    "operator_reply": "最终批准记录如下：目标分类为“France”，Actual 批准值为 43,125；管理表第二条业务切片的显示值为 13,240，差异为 1,240，负责人为 Commercial Operations。使用版本 2026.09-C1A，状态为 approved adjustment incorporated; internal review。请在 Issue_Log 新增并关闭记录，在 Change_Log 追加变更；同步原生图表、管理表和讲者备注，不得截图替换。"
+  }
+}

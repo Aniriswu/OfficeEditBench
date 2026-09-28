@@ -1,0 +1,51 @@
+{
+  "id": "OBW4-027",
+  "title": "并行处理两个独立批准事项并保持未授权字段",
+  "scenario": "retail_operations",
+  "scenario_label": "线上零售经营复盘",
+  "profile": "dual_independent",
+  "input_files": [
+    "retail_operations.xlsx",
+    "retail_operations.pptx",
+    "retail_operations.docx",
+    "OBW4-027_request_memo.docx",
+    "OBW4-027_approval_record.docx",
+    "OBW4-027_correspondence_extract.docx"
+  ],
+  "source_files": [
+    "OBW4-027_request_memo.docx",
+    "OBW4-027_approval_record.docx",
+    "OBW4-027_correspondence_extract.docx"
+  ],
+  "deliverables": [
+    "retail_operations.xlsx",
+    "retail_operations.pptx",
+    "retail_operations.docx"
+  ],
+  "modalities": [
+    "xlsx",
+    "pptx",
+    "docx"
+  ],
+  "invariants": {
+    "xlsx_sheet_count": 16,
+    "ppt_slide_count": 128,
+    "docx_min_page_breaks": 91
+  },
+  "difficulty": {
+    "scale": "frontier",
+    "multi_file": true,
+    "source_documents": 3,
+    "semantic_checks": 20,
+    "dependency_depth": 5,
+    "parallel_subtasks": true,
+    "clarification_required": false,
+    "pain_points": [
+      "parallel-subtasks",
+      "scope-boundary",
+      "cross-file-consistency",
+      "no-version-roll"
+    ]
+  },
+  "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+}

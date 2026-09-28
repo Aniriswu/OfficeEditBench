@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "deck_047",
+  "title": "更正实施计划封面",
+  "instruction": "项目办公室要求封面采用完整名称。请把封面标题“实施计划”改为“项目实施计划”，其他内容不动。",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 1,
+      "old": "实施计划",
+      "new": "项目实施计划",
+      "exact": true
+    }
+  ],
+  "language": "zh",
+  "id": "E2-038_deck_047",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "OBM-047",
+  "source_file": "milestone_plan.pptx",
+  "input_sha256": "ad174ad24fb522d14dc564d40facab67b48777e8e35fe586ef64ab4abf4cfcb8"
+}

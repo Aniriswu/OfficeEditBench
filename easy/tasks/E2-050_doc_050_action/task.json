@@ -1,0 +1,22 @@
+{
+  "category": "docx",
+  "slug": "doc_050_action",
+  "title": "Update the policy circulation action",
+  "instruction": "In the Action paragraph, replace 'circulate the draft' with 'circulate the revised definitions'. Leave the approved definitions and other text unchanged.",
+  "edits": [
+    {
+      "kind": "paragraph",
+      "index": 7,
+      "old": "Owner: Policy editor. Next step: circulate the draft to service leads for comments.",
+      "new": "Owner: Policy editor. Next step: circulate the revised definitions to service leads for comments."
+    }
+  ],
+  "language": "en",
+  "id": "E2-050_doc_050_action",
+  "difficulty": "easy",
+  "input_file": "input.docx",
+  "output_file": "edited.docx",
+  "source_task": "fixtures",
+  "source_file": "docx_50.docx",
+  "input_sha256": "2f693d62100d4734db028b528a6662b7e38e87ab41cfce6ac98cdd81478ecfac"
+}

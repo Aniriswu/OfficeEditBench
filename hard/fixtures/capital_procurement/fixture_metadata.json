@@ -1,0 +1,14 @@
+{
+  "id": "capital_procurement",
+  "label": "Municipal capital and procurement oversight",
+  "source": "City of Chicago Contracts and Building Permits",
+  "source_url": "https://data.cityofchicago.org/Administration-Finance/Contracts/rsxa-ify5",
+  "fact_rows": [
+    140000,
+    80000
+  ],
+  "slides": 118,
+  "document_pages": 90,
+  "worksheets": 18,
+  "generated_at": "2026-09-22T00:00:00Z"
+}

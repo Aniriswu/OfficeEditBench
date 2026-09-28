@@ -1,0 +1,42 @@
+{
+  "id": "OBW4-012",
+  "title": "根据来源优先级完成重述并同步证据",
+  "scenario": "capital_procurement",
+  "scenario_label": "资本项目与采购治理",
+  "profile": "restatement",
+  "input_files": [
+    "capital_procurement.xlsx",
+    "capital_procurement.pptx",
+    "capital_procurement.docx",
+    "OBW4-012_request_memo.docx",
+    "OBW4-012_approval_record.docx"
+  ],
+  "source_files": [
+    "OBW4-012_request_memo.docx",
+    "OBW4-012_approval_record.docx"
+  ],
+  "deliverables": [
+    "capital_procurement.xlsx",
+    "capital_procurement.pptx",
+    "capital_procurement.docx"
+  ],
+  "modalities": [
+    "xlsx",
+    "pptx",
+    "docx"
+  ],
+  "invariants": {
+    "xlsx_sheet_count": 18,
+    "ppt_slide_count": 118,
+    "docx_min_page_breaks": 89
+  },
+  "difficulty": {
+    "scale": "frontier",
+    "multi_file": true,
+    "source_documents": 2,
+    "semantic_checks": 19,
+    "dependency_depth": 4,
+    "clarification_required": false
+  },
+  "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+}

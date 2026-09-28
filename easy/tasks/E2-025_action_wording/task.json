@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "action_wording",
+  "title": "Clarify a hiring action",
+  "instruction": "On slide 5, change the second action item to '2  Accelerate support hiring'. Preserve its position and the other action items.",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 5,
+      "old": "2  Accelerate hiring",
+      "new": "2  Accelerate support hiring",
+      "exact": false
+    }
+  ],
+  "language": "en",
+  "id": "E2-025_action_wording",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "032_ppt_resize_shape",
+  "source_file": "input.pptx",
+  "input_sha256": "df04a51d9eae16e20db276ef1448899613cbf2046d9ec0c71a1450adfe6238be"
+}

@@ -1,0 +1,258 @@
+{
+  "task_id": "OBW4-042",
+  "operations": [
+    {
+      "type": "xlsx_cell",
+      "sheet": "Trend_Analysis",
+      "cell": "B5",
+      "value": 187000.0,
+      "description": "将 2018 的批准 Actual 更新为审批材料推导值"
+    },
+    {
+      "type": "ppt_chart_point",
+      "slide": 25,
+      "shape": "trend_chart_25",
+      "series": 0,
+      "point": 2,
+      "value": 187000.0,
+      "description": "将原生图表中 2018 对应数据点更新为批准值"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 25,
+      "text": "Approved actual for 2018 reconciled to Trend_Analysis and confirmed by Environmental Compliance.",
+      "description": "追加审阅备注",
+      "match": "contains_all",
+      "required_terms": [
+        "2018",
+        "Trend_Analysis",
+        "Environmental Compliance"
+      ]
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 45,
+      "shape": "summary_table_45",
+      "row": 2,
+      "col": 2,
+      "text": "15,525",
+      "description": "更新第二条业务切片实际值"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 45,
+      "shape": "summary_table_45",
+      "row": 2,
+      "col": 3,
+      "text": "2,535",
+      "description": "更新对应差异"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 45,
+      "shape": "summary_table_45",
+      "row": 2,
+      "col": 4,
+      "text": "Environmental Compliance",
+      "description": "更新责任人"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 45,
+      "text": "Environmental Compliance confirmed the adjustment table after reconciliation to the governed workbook.",
+      "description": "追加讲者备注",
+      "match": "contains_all",
+      "required_terms": [
+        "Environmental Compliance",
+        "reconciliation",
+        "workbook"
+      ]
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Dashboard",
+      "cell": "B5",
+      "value": "2026-Q4",
+      "description": "同步仪表盘报告期"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Assumptions",
+      "cell": "B4",
+      "value": "2026-Q4",
+      "description": "同步受治理报告期"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Dashboard",
+      "cell": "B10",
+      "value": "2026.Q4-E3A2",
+      "description": "更新仪表盘版本"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Assumptions",
+      "cell": "B5",
+      "value": "2026.Q4-E3A2",
+      "description": "同步版本假设"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Dashboard",
+      "cell": "B11",
+      "value": "Environmental Compliance",
+      "description": "同步报告负责人"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Source_Register",
+      "cell": "F2",
+      "value": "Governed public source plus signed late amendment for 2018; source lineage retained",
+      "description": "更新来源用途说明",
+      "match": "contains_all",
+      "required_terms": [
+        "governed",
+        "source"
+      ]
+    },
+    {
+      "type": "ppt_global_shape_text",
+      "shape": "source_line",
+      "text": "Governed source: public emissions-data fixture; see workbook Source_Register",
+      "description": "统一演示来源行"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-042-Issue_Log-late-amendment",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "E",
+      "field": "Observation",
+      "value": "Signed late amendment changes 2018 Actual to 187,000",
+      "description": "在Issue_Log追加late-amendment记录并填写Observation",
+      "match": "contains_all",
+      "required_terms": [
+        "late amendment",
+        "2018",
+        "187,000"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-042-Issue_Log-late-amendment",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "F",
+      "field": "Decision",
+      "value": "Apply amendment after preserving prior version lineage and superseded evidence",
+      "description": "在Issue_Log追加late-amendment记录并填写Decision",
+      "match": "contains_all",
+      "required_terms": [
+        "amendment",
+        "version lineage",
+        "superseded"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-042-Issue_Log-late-amendment",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "G",
+      "field": "Owner",
+      "value": "Environmental Compliance",
+      "description": "在Issue_Log追加late-amendment记录并填写Owner"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-042-Issue_Log-late-amendment",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "H",
+      "field": "Status",
+      "value": "Closed",
+      "description": "在Issue_Log追加late-amendment记录并填写Status"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-042-Change_Log-amendment",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "D",
+      "field": "Change summary",
+      "value": "Applied signed late amendment for 2018 and synchronized governed deliverables",
+      "description": "在Change_Log追加amendment记录并填写Change summary",
+      "match": "contains_all",
+      "required_terms": [
+        "late amendment",
+        "2018",
+        "deliverables"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-042-Change_Log-amendment",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "G",
+      "field": "Version",
+      "value": "2026.Q4-E3A2",
+      "description": "在Change_Log追加amendment记录并填写Version"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 2,
+      "shape": "status_box",
+      "text": "AMENDED PACK READY FOR INTERNAL REVIEW",
+      "description": "更新演示门禁状态",
+      "match": "contains_all",
+      "required_terms": [
+        "AMENDED",
+        "PACK"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 142,
+      "shape": "version_tag",
+      "text": "2026.Q4-E3A2",
+      "description": "更新末页版本"
+    },
+    {
+      "type": "ppt_global_shape_text",
+      "shape": "footer",
+      "text": "Internal management review | 2026-Q4 | 2026.Q4-E3A2",
+      "description": "统一演示页脚"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 142,
+      "text": "Amendment 2026.Q4-E3A2 supersedes the prior candidate while retaining lineage; Environmental Compliance confirmed the source.",
+      "description": "记录版本滚动",
+      "match": "contains_all",
+      "required_terms": [
+        "2026.Q4-E3A2",
+        "Environmental Compliance"
+      ]
+    },
+    {
+      "type": "docx_replace",
+      "old": "Version 2026.09-R1",
+      "new": "Version 2026.Q4-E3A2",
+      "count": 1,
+      "description": "更新报告版本"
+    },
+    {
+      "type": "docx_preserve_text",
+      "text": "Publication state: working draft",
+      "prefix": "Publication state:",
+      "description": "发布状态未经批准保持不变"
+    }
+  ]
+}

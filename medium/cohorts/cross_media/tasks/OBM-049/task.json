@@ -1,0 +1,16 @@
+{
+  "id": "OBM-049",
+  "title": "从月净销售表同步两张图",
+  "primary": "pptx",
+  "difficulty": "medium",
+  "input_files": [
+    "channel_recap.pptx",
+    "retail_source.xlsx"
+  ],
+  "deliverables": [
+    "channel_recap.pptx"
+  ],
+  "source": "UCI_R+SYN",
+  "scenario": "pptx+xlsx",
+  "status": "ready"
+}

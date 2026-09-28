@@ -1,0 +1,11 @@
+{
+  "id": "OBM-013",
+  "title": "复购客户口径修复",
+  "primary": "xlsx",
+  "difficulty": "medium",
+  "input_files": ["customer_retention_review.xlsx"],
+  "deliverables": ["customer_retention_review.xlsx"],
+  "source": "UCI Online Retail II, CC BY 4.0; customer keys pseudonymized",
+  "scenario": "retail_customer_retention",
+  "size": {"sheets": 5, "detail_rows": 1760}
+}

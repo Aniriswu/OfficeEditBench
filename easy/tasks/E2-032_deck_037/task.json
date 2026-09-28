@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "deck_037",
+  "title": "更正月度能源汇报封面",
+  "instruction": "封面标题需与本稿的电力销售主题一致。请把封面标题“月度能源汇报”改为“月度电力销售汇报”，其他内容不动。",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 1,
+      "old": "月度能源汇报",
+      "new": "月度电力销售汇报",
+      "exact": true
+    }
+  ],
+  "language": "zh",
+  "id": "E2-032_deck_037",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "OBM-037",
+  "source_file": "energy_monthly.pptx",
+  "input_sha256": "1ec7dae50181462cd0923994b83f919a0901142d426e0c7e9107b69d495cf544"
+}

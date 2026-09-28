@@ -1,0 +1,20 @@
+{
+  "id": "OBM-050",
+  "title": "机构完成率与被抑制值",
+  "modality": "pptx+xlsx",
+  "inputs": [
+    "institution_brief.pptx",
+    "institution_source.xlsx"
+  ],
+  "deliverables": [
+    "institution_brief.pptx"
+  ],
+  "source": "ED_C+SYN",
+  "metrics": {
+    "unitid": "100654",
+    "institution": "Alabama A & M University",
+    "rate": 0.2874,
+    "suppressed_unitid": "101240",
+    "suppressed_name": "Gadsden State Community College"
+  }
+}

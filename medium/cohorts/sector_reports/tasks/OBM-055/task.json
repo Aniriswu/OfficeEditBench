@@ -1,0 +1,15 @@
+{
+  "id": "OBM-055",
+  "title": "采购续约周报",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "采购合同",
+  "input_files": [
+    "procurement_weekly.docx"
+  ],
+  "deliverables": [
+    "procurement_weekly.docx"
+  ],
+  "source": "原创合成合同台账与审批记录；没有复用 GSA 记录",
+  "size": "7 页 Word 工作材料"
+}

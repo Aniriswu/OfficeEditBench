@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "deck_034",
+  "title": "完善同伴国家比较说明文字",
+  "instruction": "第 3 页均值口径的第二句需改得更清楚，数值和图表不动。请把“不同年份分别计算，不能混入地区聚合。”改为“各年份应分别计算，不应混入地区聚合值。”，保留原文本框和版式。",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 3,
+      "old": "不同年份分别计算，不能混入地区聚合。",
+      "new": "各年份应分别计算，不应混入地区聚合值。",
+      "exact": false
+    }
+  ],
+  "language": "zh",
+  "id": "E2-030_deck_034",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "OBM-034",
+  "source_file": "peer_gdp_brief.pptx",
+  "input_sha256": "c7fe21a64e1d335b866f8005ccec3c661e32c2811c430c064735979f15696909"
+}

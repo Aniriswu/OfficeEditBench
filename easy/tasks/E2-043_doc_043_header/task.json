@@ -1,0 +1,24 @@
+{
+  "category": "docx",
+  "slug": "doc_043_header",
+  "title": "Add the completion-rate unit",
+  "instruction": "The evaluation team wants the table header to show the unit. Change only 'Completion rate' to 'Completion rate (%)', leaving the figures and text unchanged.",
+  "edits": [
+    {
+      "kind": "table",
+      "table": 0,
+      "row": 0,
+      "col": 2,
+      "old": "Completion rate",
+      "new": "Completion rate (%)"
+    }
+  ],
+  "language": "en",
+  "id": "E2-043_doc_043_header",
+  "difficulty": "easy",
+  "input_file": "input.docx",
+  "output_file": "edited.docx",
+  "source_task": "fixtures",
+  "source_file": "docx_43.docx",
+  "input_sha256": "263d435d13e7fe81d51e2b504fb8360a12fa3ad5d38d298f82482d957fdf8a5a"
+}

@@ -1,0 +1,356 @@
+{
+  "passed": true,
+  "expected": "every unmodified task has semantic 0, preservation 100, score 20, strict fail",
+  "tasks": [
+    {
+      "task_id": "OBW4-001",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-002",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-003",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-004",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-005",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-006",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-007",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-008",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-009",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-010",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-011",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-012",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-013",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-014",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-015",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-016",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-017",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-018",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-019",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-020",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-021",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-022",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-023",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-024",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-025",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-026",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-027",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-028",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-029",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-030",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-031",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-032",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-033",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-034",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-035",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-036",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-037",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-038",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-039",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-040",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-041",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-042",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-043",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-044",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-045",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-046",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-047",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-048",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-049",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    },
+    {
+      "task_id": "OBW4-050",
+      "score": 20.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "file_passed": false
+    }
+  ]
+}

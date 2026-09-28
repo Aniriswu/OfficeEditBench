@@ -1,0 +1,15 @@
+{
+  "id": "OBM-062",
+  "title": "合同付款条件备忘录",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "合同治理",
+  "input_files": [
+    "payment_terms_memo.docx"
+  ],
+  "deliverables": [
+    "payment_terms_memo.docx"
+  ],
+  "source": "原创合成核准记录与未批准草案",
+  "size": "7 页 Word 工作材料"
+}

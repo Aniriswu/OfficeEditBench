@@ -1,0 +1,33 @@
+{
+  "id": "OBM-019",
+  "type": "generic",
+  "file": "rolling_sales_repair.xlsx",
+  "targets": [
+    {
+      "sheet": "California_Rolling",
+      "cell": "B10",
+      "expected": 20343953,
+      "formula_required": true
+    },
+    {
+      "sheet": "California_Rolling",
+      "cell": "C10",
+      "expected": 55760688,
+      "formula_required": true
+    },
+    {
+      "sheet": "California_Rolling",
+      "cell": "C11",
+      "expected": 63767533,
+      "formula_required": true
+    },
+    {
+      "sheet": "California_Rolling",
+      "cell": "C12",
+      "expected": 71451631,
+      "formula_required": true
+    }
+  ],
+  "dependents": [],
+  "source_sample_sha256": "9589b9b05788e53439effbb04d1aa187c0618cc6e822589e841b08ffacb35017"
+}

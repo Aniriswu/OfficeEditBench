@@ -1,0 +1,22 @@
+{
+  "category": "xlsx",
+  "slug": "chinese_sum",
+  "title": "修复中文工作表汇总",
+  "instruction": "“汇总”页的收入总额应求和“明细”页 G2:G11。请修复公式，保持原工作表名称。",
+  "edits": [
+    {
+      "sheet": "汇总",
+      "address": "B2",
+      "value": "=SUM('明细'!G2:G11)",
+      "kind": "formula"
+    }
+  ],
+  "language": "zh",
+  "id": "E2-011_chinese_sum",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "018_xlsx_chinese_sheet_formula",
+  "source_file": "input.xlsx",
+  "input_sha256": "d1e358a01061859cecaa749bfab847fabd1f98b3fc49c482a56401387e701aa9"
+}

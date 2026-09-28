@@ -1,0 +1,11 @@
+{
+  "id": "OBM-012",
+  "title": "采购商品价格审批更新",
+  "primary": "xlsx",
+  "difficulty": "medium",
+  "input_files": ["price_exception_review.xlsx"],
+  "deliverables": ["price_exception_review.xlsx"],
+  "source": "UCI Online Retail II, CC BY 4.0; internal approval is benchmark-original",
+  "scenario": "retail_price_review",
+  "size": {"sheets": 5, "detail_rows": 1760}
+}

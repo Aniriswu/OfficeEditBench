@@ -1,0 +1,37 @@
+{
+  "id": "OBM-029",
+  "type": "generic",
+  "file": "renewal_review.xlsx",
+  "targets": [
+    {
+      "sheet": "Contracts",
+      "cell": "D43",
+      "expected": "2027-06-30"
+    },
+    {
+      "sheet": "Renewal_Draft",
+      "cell": "B7",
+      "expected": "2027-06-30"
+    }
+  ],
+  "dependents": [
+    {
+      "sheet": "Alerts",
+      "cell": "B5",
+      "expected": "2027-06-30",
+      "formula_required": true
+    },
+    {
+      "sheet": "Alerts",
+      "cell": "C5",
+      "expected": "No immediate action",
+      "formula_required": true
+    }
+  ],
+  "source_sample_sha256": null,
+  "interaction": {
+    "first_turn_file": "first_turn.txt",
+    "target_id": "C-0042",
+    "forbidden_date": "2027-06-30"
+  }
+}

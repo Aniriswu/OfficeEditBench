@@ -1,0 +1,22 @@
+{
+  "id": "OBM-021",
+  "type": "generic",
+  "file": "current_assets_unit_review.xlsx",
+  "targets": [
+    {
+      "sheet": "Financial_Summary",
+      "cell": "B5",
+      "expected": 27000000,
+      "formula_required": true
+    }
+  ],
+  "dependents": [
+    {
+      "sheet": "Financial_Summary",
+      "cell": "B7",
+      "expected": 0.22966666666666666,
+      "formula_required": true
+    }
+  ],
+  "source_sample_sha256": "11156af614509d138d1bcb5077c09338cf92420315dcd4410a5e050d6d5603e0"
+}

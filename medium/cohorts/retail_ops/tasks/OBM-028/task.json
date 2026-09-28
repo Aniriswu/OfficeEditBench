@@ -1,0 +1,6 @@
+{
+  "id": "OBM-028", "title": "退款符号与净销售修复", "primary": "xlsx", "difficulty": "medium",
+  "input_files": ["retail_refund_sign_review.xlsx"], "deliverables": ["retail_refund_sign_review.xlsx"],
+  "source": "UCI Online Retail II, hard-fixture-derived excerpt with pseudonymized customers; CC BY 4.0; frozen hashes in source/manifest.json",
+  "scenario": "负向取消交易的退款显示与净销售符号一致性", "size": "4 worksheets, 1,760 transaction rows plus refund subset"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "OBM-023",
+  "type": "generic",
+  "file": "carrier_alias_summary.xlsx",
+  "targets": [
+    {
+      "sheet": "Service_Summary",
+      "cell": "B5",
+      "expected": 290,
+      "formula_required": true
+    },
+    {
+      "sheet": "Service_Summary",
+      "cell": "C5",
+      "expected": 72,
+      "formula_required": true
+    }
+  ],
+  "dependents": [],
+  "source_sample_sha256": "377e18769996b7b5cdc64769db03947a99da115a65342004890428738673ae42"
+}

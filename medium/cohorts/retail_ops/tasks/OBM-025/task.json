@@ -1,0 +1,6 @@
+{
+  "id": "OBM-025", "title": "各国最新可用年份取数", "primary": "xlsx", "difficulty": "medium",
+  "input_files": ["latest_available_gdp.xlsx"], "deliverables": ["latest_available_gdp.xlsx"],
+  "source": "World Bank Indicators API, NY.GDP.MKTP.CD, 2015–2024 snapshot downloaded 2026-09-23; CC BY 4.0; frozen hashes in source/manifest.json",
+  "scenario": "按国家选择最新已发布指标年份并保留来源年份", "size": "4 worksheets, 1,000 country-year records"
+}

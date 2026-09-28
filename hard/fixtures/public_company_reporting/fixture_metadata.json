@@ -1,0 +1,13 @@
+{
+  "id": "public_company_reporting",
+  "label": "Public-company filing review",
+  "source": "U.S. SEC Financial Statement Data Sets, 2025 Q4",
+  "source_url": "https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets",
+  "fact_rows": [
+    160000
+  ],
+  "slides": 112,
+  "document_pages": 86,
+  "worksheets": 16,
+  "generated_at": "2026-09-22T00:00:00Z"
+}

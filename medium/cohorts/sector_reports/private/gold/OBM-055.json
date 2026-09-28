@@ -1,0 +1,34 @@
+{
+  "id": "OBM-055",
+  "file": "procurement_weekly.docx",
+  "type": "docx",
+  "targets": [
+    {
+      "index": 4,
+      "expected": "本周摘要：C-0042 已续约至 2027-06-30；C-0108 不续约，按原期到期。",
+      "old": "本周摘要：C-0042 和 C-0108 均待最终续约结论。",
+      "key": "summary"
+    },
+    {
+      "table": 0,
+      "row": 1,
+      "col": 1,
+      "expected": "已续约",
+      "old": "待批"
+    },
+    {
+      "table": 0,
+      "row": 1,
+      "col": 2,
+      "expected": "2027-06-30",
+      "old": "2026-12-31"
+    },
+    {
+      "table": 0,
+      "row": 2,
+      "col": 1,
+      "expected": "不续约",
+      "old": "讨论中"
+    }
+  ]
+}

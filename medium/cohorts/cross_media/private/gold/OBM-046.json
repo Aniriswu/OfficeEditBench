@@ -1,0 +1,13 @@
+{
+  "id": "OBM-046",
+  "title": "两张培训流程图的替代文字",
+  "modality": "pptx",
+  "inputs": [
+    "training_accessible.pptx"
+  ],
+  "deliverables": [
+    "training_accessible.pptx"
+  ],
+  "source": "SYN",
+  "metrics": {}
+}

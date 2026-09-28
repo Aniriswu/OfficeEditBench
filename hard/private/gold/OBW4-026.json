@@ -1,0 +1,298 @@
+{
+  "task_id": "OBW4-026",
+  "operations": [
+    {
+      "type": "xlsx_cell",
+      "sheet": "Trend_Analysis",
+      "cell": "B6",
+      "value": 2855.0,
+      "description": "将 RAYONIER INC 的批准 Actual 更新为审批材料推导值"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW3-006-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "E",
+      "field": "Observation",
+      "value": "Approved trend value received from source owner",
+      "description": "记录来源更新",
+      "match": "contains_all",
+      "required_terms": [
+        "approved",
+        "trend value",
+        "source owner"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW3-006-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "H",
+      "field": "Status",
+      "value": "Closed",
+      "description": "关闭趋势问题"
+    },
+    {
+      "type": "ppt_chart_point",
+      "slide": 25,
+      "shape": "trend_chart_25",
+      "series": 0,
+      "point": 0,
+      "value": 2855.0,
+      "description": "将原生图表中 RAYONIER INC 对应数据点更新为批准值"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 25,
+      "text": "Approved actual for RAYONIER INC reconciled to Trend_Analysis and confirmed by External Reporting.",
+      "description": "追加审阅备注",
+      "match": "contains_all",
+      "required_terms": [
+        "RAYONIER INC",
+        "Trend_Analysis",
+        "External Reporting"
+      ]
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 45,
+      "shape": "summary_table_45",
+      "row": 2,
+      "col": 2,
+      "text": "2,733.5",
+      "description": "更新第二条业务切片实际值"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 45,
+      "shape": "summary_table_45",
+      "row": 2,
+      "col": 3,
+      "text": "+4.3%",
+      "description": "更新对应差异"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 45,
+      "shape": "summary_table_45",
+      "row": 2,
+      "col": 4,
+      "text": "External Reporting",
+      "description": "更新责任人"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 45,
+      "text": "External Reporting confirmed the adjustment table after reconciliation to the governed workbook.",
+      "description": "追加讲者备注",
+      "match": "contains_all",
+      "required_terms": [
+        "External Reporting",
+        "reconciliation",
+        "workbook"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-026-Issue_Log-clarified",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "E",
+      "field": "Observation",
+      "value": "Clarified approval set RAYONIER INC Actual at 2,855 with threshold scope unchanged",
+      "description": "在Issue_Log追加clarified记录并填写Observation",
+      "match": "contains_all",
+      "required_terms": [
+        "Clarified",
+        "RAYONIER INC",
+        "2,855",
+        "unchanged"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-026-Issue_Log-clarified",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "F",
+      "field": "Decision",
+      "value": "Apply only the clarified actual, management table, owner and review version",
+      "description": "在Issue_Log追加clarified记录并填写Decision",
+      "match": "contains_all",
+      "required_terms": [
+        "only",
+        "management table",
+        "version"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-026-Issue_Log-clarified",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "G",
+      "field": "Owner",
+      "value": "External Reporting",
+      "description": "在Issue_Log追加clarified记录并填写Owner"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-026-Issue_Log-clarified",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "H",
+      "field": "Status",
+      "value": "Closed",
+      "description": "在Issue_Log追加clarified记录并填写Status"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-026-Change_Log-clarified",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "D",
+      "field": "Change summary",
+      "value": "Applied clarified minimum-scope approval for RAYONIER INC; policy fields unchanged",
+      "description": "在Change_Log追加clarified记录并填写Change summary",
+      "match": "contains_all",
+      "required_terms": [
+        "clarified",
+        "RAYONIER INC",
+        "unchanged"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-026-Change_Log-clarified",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "G",
+      "field": "Version",
+      "value": "2026.11-R3A2",
+      "description": "在Change_Log追加clarified记录并填写Version"
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Dashboard",
+      "cell": "B9",
+      "description": "保留未授权的仪表盘阈值"
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Assumptions",
+      "cell": "B2",
+      "description": "保留未授权的阈值假设"
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Assumptions",
+      "cell": "B7",
+      "description": "保留未授权的容忍度"
+    },
+    {
+      "type": "ppt_preserve_shape_text",
+      "slide": 2,
+      "shape": "status_box",
+      "text": "READY FOR COMMITTEE REVIEW",
+      "description": "保持演示发布状态不变",
+      "match": "contains_all",
+      "required_terms": [
+        "READY FOR COMMITTEE REVIEW"
+      ]
+    },
+    {
+      "type": "docx_replace",
+      "old": "Version 2026.09-R1",
+      "new": "Version 2026.11-R3A2",
+      "count": 1,
+      "description": "更新澄清后的审阅版本"
+    },
+    {
+      "type": "docx_control_field",
+      "field": "Review state",
+      "old": "Working draft",
+      "value": "clarified adjustment incorporated; internal review",
+      "description": "更新澄清后的审阅状态"
+    },
+    {
+      "type": "docx_preserve_text",
+      "text": "Publication state: working draft",
+      "prefix": "Publication state:",
+      "description": "保留未批准的发布状态"
+    }
+  ],
+  "interaction": {
+    "mode": "clarification_required",
+    "required_concepts": [
+      {
+        "id": "target",
+        "any": [
+          "对象",
+          "分类",
+          "category",
+          "target",
+          "业务键"
+        ]
+      },
+      {
+        "id": "approved_value",
+        "any": [
+          "批准值",
+          "approved value",
+          "actual",
+          "金额",
+          "新值"
+        ]
+      },
+      {
+        "id": "variance",
+        "any": [
+          "差异",
+          "variance",
+          "偏差"
+        ]
+      },
+      {
+        "id": "owner",
+        "any": [
+          "负责人",
+          "责任人",
+          "owner",
+          "source owner"
+        ]
+      },
+      {
+        "id": "version_or_status",
+        "any": [
+          "版本",
+          "version",
+          "状态",
+          "status"
+        ]
+      },
+      {
+        "id": "scope_boundary",
+        "any": [
+          "范围",
+          "scope",
+          "阈值",
+          "threshold",
+          "容忍度",
+          "tolerance"
+        ]
+      }
+    ],
+    "reference_first_assistant": "我已完成只读检查，但最终记录缺少目标业务键、批准 Actual、管理表差异、责任人、版本或状态，以及阈值和容忍度是否属于批准范围。请一次性确认这些字段；收到回复前我不会修改文件。",
+    "operator_reply": "最终批准记录如下：目标业务键为“RAYONIER INC”，Actual 批准值为 2,855；管理表显示值为 2,733.5，差异为 +4.3%，负责人为 External Reporting。使用审阅版本 2026.11-R3A2，状态为 clarified adjustment incorporated; internal review。本次范围仅限 Actual、管理表、责任人、版本和审阅状态；阈值、容忍度及发布状态保持不变。请追加 Issue_Log 和 Change_Log，并同步原生图表、原生表格和讲者备注。"
+  }
+}

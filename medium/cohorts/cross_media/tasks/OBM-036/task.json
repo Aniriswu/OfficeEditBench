@@ -1,0 +1,17 @@
+{
+  "id": "OBM-036",
+  "title": "财务金额单位及同比解释",
+  "primary": "xlsx",
+  "difficulty": "medium",
+  "input_files": [
+    "management_discussion.docx",
+    "unit_review.xlsx"
+  ],
+  "deliverables": [
+    "unit_review.xlsx",
+    "management_discussion.docx"
+  ],
+  "source": "SEC_F+SYN",
+  "scenario": "xlsx+docx",
+  "status": "ready"
+}

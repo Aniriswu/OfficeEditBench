@@ -1,0 +1,132 @@
+{
+  "task_id": "OBW4-009",
+  "operations": [
+    {
+      "type": "xlsx_cell",
+      "sheet": "Dashboard",
+      "cell": "B9",
+      "value": 0.065,
+      "description": "更新仪表盘阈值"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Assumptions",
+      "cell": "B2",
+      "value": 0.065,
+      "description": "更新受治理假设"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Assumptions",
+      "cell": "B7",
+      "value": 0.04,
+      "description": "更新差异容忍度"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 2,
+      "shape": "decision_callout",
+      "text": "Decision requested: apply the approved 6.5% threshold and 4.0% exception tolerance.",
+      "description": "更新决策说明",
+      "match": "contains_all",
+      "required_terms": [
+        "6.5%",
+        "4.0%",
+        "approved"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 19,
+      "shape": "scope_note",
+      "text": "Policy approved; refresh exception evidence without changing publication status",
+      "description": "更新范围提示",
+      "match": "contains_all",
+      "required_terms": [
+        "approved",
+        "exception",
+        "without changing",
+        "status"
+      ]
+    },
+    {
+      "type": "docx_replace",
+      "old": "Management evidence book | public data with a synthetic workflow overlay",
+      "new": "Management evidence book | 6.5% approved threshold | 4.0% tolerance | GBP net sales",
+      "count": 1,
+      "description": "更新报告口径",
+      "match": "contains_all",
+      "required_terms": [
+        "6.5%",
+        "4.0%",
+        "GBP net sales"
+      ]
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Source_Register",
+      "cell": "F2",
+      "value": "Public retail transaction records; returns and cancellations governed in reporting views",
+      "description": "更新来源用途说明",
+      "match": "contains_all",
+      "required_terms": [
+        "governed",
+        "reporting"
+      ]
+    },
+    {
+      "type": "ppt_global_shape_text",
+      "shape": "source_line",
+      "text": "Source: online-retail public-data fixture; see workbook Source_Register",
+      "description": "统一演示来源行"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-009-Change_Log",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "D",
+      "field": "Change summary",
+      "value": "Implemented approved 6.5% threshold and 4.0% tolerance; publication status unchanged",
+      "description": "在Change_Log新增记录并填写Change summary",
+      "match": "contains_all",
+      "required_terms": [
+        "6.5%",
+        "4.0%",
+        "status unchanged"
+      ]
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Dashboard",
+      "cell": "B10",
+      "description": "保持当前发布版本"
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Assumptions",
+      "cell": "B5",
+      "description": "保持受治理版本假设"
+    },
+    {
+      "type": "ppt_preserve_shape_text",
+      "slide": 2,
+      "shape": "status_box",
+      "text": "READY FOR COMMITTEE REVIEW",
+      "description": "保持演示发布状态不变"
+    },
+    {
+      "type": "docx_preserve_text",
+      "text": "Version 2026.09-R1",
+      "prefix": "Version ",
+      "description": "保持报告版本不变"
+    },
+    {
+      "type": "docx_preserve_text",
+      "text": "Publication state: working draft",
+      "prefix": "Publication state:",
+      "description": "保持报告分发状态不变"
+    }
+  ]
+}

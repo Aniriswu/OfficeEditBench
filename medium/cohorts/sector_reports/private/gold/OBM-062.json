@@ -1,0 +1,20 @@
+{
+  "id": "OBM-062",
+  "file": "payment_terms_memo.docx",
+  "type": "docx",
+  "targets": [
+    {
+      "index": 14,
+      "expected": "现行付款条款：收到合格发票及正式验收确认后 30 个自然日内完成付款。",
+      "old": "现行付款条款：正式验收后 15 个自然日内完成付款。",
+      "key": "condition"
+    },
+    {
+      "table": 0,
+      "row": 1,
+      "col": 1,
+      "expected": "收到合格发票及正式验收确认后 30 个自然日付款",
+      "old": "验收后 15 个自然日付款"
+    }
+  ]
+}

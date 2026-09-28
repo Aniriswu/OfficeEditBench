@@ -1,0 +1,17 @@
+{
+  "id": "OBM-035",
+  "title": "取消航班排除后的准点率",
+  "primary": "xlsx",
+  "difficulty": "medium",
+  "input_files": [
+    "flight_quality.xlsx",
+    "flight_quality_brief.pptx"
+  ],
+  "deliverables": [
+    "flight_quality.xlsx",
+    "flight_quality_brief.pptx"
+  ],
+  "source": "NYC_F+SYN",
+  "scenario": "xlsx+pptx",
+  "status": "ready"
+}

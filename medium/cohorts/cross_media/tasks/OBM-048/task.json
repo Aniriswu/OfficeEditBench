@@ -1,0 +1,16 @@
+{
+  "id": "OBM-048",
+  "title": "从源工作簿同步两州电量",
+  "primary": "pptx",
+  "difficulty": "medium",
+  "input_files": [
+    "energy_source.xlsx",
+    "state_energy_brief.pptx"
+  ],
+  "deliverables": [
+    "state_energy_brief.pptx"
+  ],
+  "source": "EIA_E+SYN",
+  "scenario": "pptx+xlsx",
+  "status": "ready"
+}

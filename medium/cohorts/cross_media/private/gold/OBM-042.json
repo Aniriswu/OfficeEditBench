@@ -1,0 +1,13 @@
+{
+  "id": "OBM-042",
+  "title": "晚点与取消航班分类",
+  "modality": "pptx",
+  "inputs": [
+    "flight_categories.pptx"
+  ],
+  "deliverables": [
+    "flight_categories.pptx"
+  ],
+  "source": "BTS_B+SYN",
+  "metrics": {}
+}

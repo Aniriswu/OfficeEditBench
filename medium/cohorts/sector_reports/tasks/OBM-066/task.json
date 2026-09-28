@@ -1,0 +1,16 @@
+{
+  "id": "OBM-066",
+  "title": "院校项目年度报告",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "教育项目",
+  "input_files": [
+    "college_program_report.docx",
+    "completion_source.xlsx"
+  ],
+  "deliverables": [
+    "college_program_report.docx"
+  ],
+  "source": "College Scorecard 2025-05-19 官方快照与原创项目报告",
+  "size": "7 页 Word 工作材料"
+}

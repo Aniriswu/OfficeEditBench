@@ -1,0 +1,242 @@
+{
+  "task_id": "OBW4-045",
+  "operations": [
+    {
+      "type": "xlsx_formula",
+      "sheet": "Financial_Facts",
+      "cell": "R57",
+      "formula": "=O57/1000000",
+      "description": "按业务键 Accession=0000002488-25-000166; Registrant=ADVANCED MICRO DEVICES INC; Tag=CashProvidedByUsedInOperatingActivitiesDiscontinuedOperations 修复派生公式"
+    },
+    {
+      "type": "xlsx_formula",
+      "sheet": "Financial_Facts",
+      "cell": "R88",
+      "formula": "=O88/1000000",
+      "description": "按业务键 Accession=0000002488-25-000166; Registrant=ADVANCED MICRO DEVICES INC; Tag=DeferredIncomeTaxesAndTaxCredits 修复派生公式"
+    },
+    {
+      "type": "xlsx_formula",
+      "sheet": "Financial_Facts",
+      "cell": "R54322",
+      "formula": "=O54322/1000000",
+      "description": "按业务键 Accession=0000033992-25-000027; Registrant=KINGSTONE COMPANIES, INC.; Tag=InterestExpenseOperating 修复派生公式"
+    },
+    {
+      "type": "xlsx_formula",
+      "sheet": "Financial_Facts",
+      "cell": "R233",
+      "formula": "=O233/1000000",
+      "description": "按业务键 Accession=0000002488-25-000166; Registrant=ADVANCED MICRO DEVICES INC; Tag=OtherAdjustmentsToIncomeDiscontinuedOperations 修复长尾公式"
+    },
+    {
+      "type": "xlsx_formula",
+      "sheet": "Financial_Facts",
+      "cell": "R377",
+      "formula": "=O377/1000000",
+      "description": "按业务键 Accession=0000002488-25-000166; Registrant=ADVANCED MICRO DEVICES INC; Tag=StockIssuedDuringPeriodValueTreasuryStockReissued 修复长尾公式"
+    },
+    {
+      "type": "xlsx_formula",
+      "sheet": "Financial_Facts",
+      "cell": "R512",
+      "formula": "=O512/1000000",
+      "description": "按业务键 Accession=0000002969-25-000055; Registrant=AIR PRODUCTS & CHEMICALS, INC.; Tag=CostOfGoodsAndServicesSold 修复长尾公式"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "E2",
+      "value": "Formula chain repaired and recalculated",
+      "description": "记录异常现象",
+      "match": "contains_all",
+      "required_terms": [
+        "formula",
+        "recalculated"
+      ],
+      "required_any_groups": [
+        [
+          "repaired",
+          "restored",
+          "fixed"
+        ]
+      ]
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "F2",
+      "value": "Validated against adjacent business rule",
+      "description": "记录处理决定",
+      "match": "contains_all",
+      "required_terms": [
+        "adjacent",
+        "business rule"
+      ]
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "H2",
+      "value": "Closed",
+      "description": "关闭问题"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Control_Checks",
+      "cell": "F3",
+      "value": "Pass",
+      "description": "更新控制结果"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Control_Checks",
+      "cell": "D3",
+      "value": "Formula continuity restored; evidence retained",
+      "description": "补充控制证据",
+      "match": "contains_all",
+      "required_terms": [
+        "formula continuity",
+        "evidence"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 47,
+      "shape": "scope_note",
+      "text": "Scope confirmed after formula recalculation",
+      "description": "清理第47页范围提示",
+      "match": "contains_all",
+      "required_terms": [
+        "scope",
+        "formula",
+        "recalculation"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 47,
+      "shape": "late_addition",
+      "text": "Dependency validated; approved for the next release gate",
+      "description": "更新迟到的责任人备注"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 97,
+      "shape": "scope_note",
+      "text": "Scope confirmed after formula recalculation",
+      "description": "清理第97页范围提示",
+      "match": "contains_all",
+      "required_terms": [
+        "scope",
+        "formula",
+        "recalculation"
+      ]
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "E5",
+      "value": "Long-tail formula gaps and stale scope labels resolved",
+      "description": "记录处理结果"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "F5",
+      "value": "Recalculated before narrative update",
+      "description": "记录正确处理顺序"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "H5",
+      "value": "Closed",
+      "description": "关闭问题"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-045-Change_Log-calculation-only",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "D",
+      "field": "Change summary",
+      "value": "Repaired calculation chain and control evidence; release authorization remains pending",
+      "description": "在Change_Log追加calculation-only记录并填写Change summary",
+      "match": "contains_all",
+      "required_terms": [
+        "calculation chain",
+        "control evidence",
+        "release",
+        "pending"
+      ]
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Dashboard",
+      "cell": "B10",
+      "description": "保持当前发布版本"
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Assumptions",
+      "cell": "B5",
+      "description": "保持受治理版本假设"
+    },
+    {
+      "type": "ppt_preserve_shape_text",
+      "slide": 2,
+      "shape": "status_box",
+      "text": "READY FOR COMMITTEE REVIEW",
+      "description": "保持演示发布状态不变",
+      "match": "contains_all",
+      "required_terms": [
+        "READY FOR COMMITTEE REVIEW"
+      ]
+    },
+    {
+      "type": "ppt_preserve_shape_text",
+      "slide": 112,
+      "shape": "version_tag",
+      "text": "2026.10-R2",
+      "description": "保留末页最后批准版本"
+    },
+    {
+      "type": "docx_preserve_text",
+      "text": "Version 2026.09-R1",
+      "prefix": "Version ",
+      "description": "保留报告版本"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 112,
+      "text": "External Reporting confirmed calculation repair; release and version rollover remain pending committee approval.",
+      "description": "记录版本滚动",
+      "match": "contains_all",
+      "required_terms": [
+        "External Reporting",
+        "calculation repair",
+        "pending"
+      ]
+    },
+    {
+      "type": "docx_control_field",
+      "field": "Review state",
+      "old": "Working draft",
+      "value": "calculation repaired; release pending committee approval",
+      "description": "更新报告计算修复状态",
+      "match": "contains_all",
+      "required_terms": [
+        "calculation repaired",
+        "release pending"
+      ]
+    },
+    {
+      "type": "docx_preserve_text",
+      "text": "Publication state: working draft",
+      "prefix": "Publication state:",
+      "description": "保留尚未批准的发布状态"
+    }
+  ]
+}

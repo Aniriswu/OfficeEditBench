@@ -1,0 +1,22 @@
+{
+  "category": "pptx",
+  "slug": "kpi_fill",
+  "title": "Update the margin card color",
+  "instruction": "The design specification calls for the Margin card on slide 2 to use pale green #DFF3E4. Change only that card's fill color.",
+  "edits": [
+    {
+      "kind": "fill",
+      "slide": 2,
+      "shape": "kpi_margin",
+      "color": "DFF3E4"
+    }
+  ],
+  "language": "en",
+  "id": "E2-023_kpi_fill",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "024_ppt_recolor_shape",
+  "source_file": "input.pptx",
+  "input_sha256": "8c37fc69f94eb0207ef2889bca0f1dc0c1ff0f7c4cbd04d87a3d6272ecf8ad1a"
+}

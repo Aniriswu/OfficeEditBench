@@ -1,0 +1,15 @@
+{
+  "id": "OBM-065",
+  "title": "委员会会议纪要",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "会议治理",
+  "input_files": [
+    "committee_minutes.docx"
+  ],
+  "deliverables": [
+    "committee_minutes.docx"
+  ],
+  "source": "原创合成出席、行动台账与批准记录",
+  "size": "7 页 Word 工作材料"
+}

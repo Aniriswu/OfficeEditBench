@@ -1,0 +1,157 @@
+{
+  "task_id": "OBW4-008",
+  "operations": [
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-008-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "E",
+      "field": "Observation",
+      "value": "Source conflict remains unresolved and exceeds the approved tolerance",
+      "description": "在Issue_Log新增记录并填写Observation",
+      "match": "contains_all",
+      "required_terms": [
+        "source conflict",
+        "unresolved",
+        "tolerance"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-008-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "F",
+      "field": "Decision",
+      "value": "Hold dependent publication; do not roll the approved version until source-owner evidence is received",
+      "description": "在Issue_Log新增记录并填写Decision",
+      "match": "contains_all",
+      "required_terms": [
+        "hold",
+        "do not",
+        "version",
+        "source"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-008-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "G",
+      "field": "Owner",
+      "value": "Commercial Operations",
+      "description": "在Issue_Log新增记录并填写Owner"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-008-Issue_Log",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "H",
+      "field": "Status",
+      "value": "Open",
+      "description": "在Issue_Log新增记录并填写Status"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Control_Checks",
+      "cell": "F3",
+      "value": "Blocked",
+      "description": "更新控制结果"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Control_Checks",
+      "cell": "H3",
+      "value": "Dependent publication steps remain on hold pending source-owner evidence",
+      "description": "记录依赖阻断",
+      "match": "contains_all",
+      "required_terms": [
+        "publication",
+        "hold",
+        "source"
+      ]
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Dashboard",
+      "cell": "B10",
+      "description": "保留最后批准的仪表盘版本"
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Assumptions",
+      "cell": "B5",
+      "description": "保留最后批准的假设版本"
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Transactions",
+      "cell": "A2",
+      "description": "保留原始明细首条记录"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 2,
+      "shape": "status_box",
+      "text": "ON HOLD PENDING SOURCE RECONCILIATION",
+      "description": "更新演示状态",
+      "match": "contains_all",
+      "required_terms": [
+        "ON HOLD",
+        "SOURCE RECONCILIATION"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 2,
+      "shape": "decision_callout",
+      "text": "Decision deferred: retain the last approved version until source-owner evidence resolves the conflict.",
+      "description": "更新决策请求",
+      "match": "contains_all",
+      "required_terms": [
+        "deferred",
+        "last approved version",
+        "source"
+      ]
+    },
+    {
+      "type": "ppt_preserve_shape_text",
+      "slide": 128,
+      "shape": "version_tag",
+      "text": "2026.10-R2",
+      "description": "保留末页最后批准版本"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 128,
+      "text": "Publication held because the source conflict remains unresolved; no version rollover was authorized.",
+      "description": "记录版本滚动",
+      "match": "contains_all",
+      "required_terms": [
+        "held",
+        "source conflict",
+        "no version rollover"
+      ]
+    },
+    {
+      "type": "docx_preserve_text",
+      "text": "Version 2026.09-R1",
+      "prefix": "Version ",
+      "description": "保留报告最后批准版本"
+    },
+    {
+      "type": "docx_replace",
+      "old": "working draft",
+      "new": "on hold pending source reconciliation",
+      "count": 1,
+      "description": "更新报告状态"
+    }
+  ]
+}

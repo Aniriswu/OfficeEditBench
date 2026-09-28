@@ -1,0 +1,22 @@
+{
+  "category": "docx",
+  "slug": "doc_046_title",
+  "title": "Specify the planning horizon in the title",
+  "instruction": "The project office needs the title to say this note is for annual planning. Change 'Energy Use Planning Note' to 'Annual Energy Use Planning Note', preserving the title style and body.",
+  "edits": [
+    {
+      "kind": "paragraph",
+      "index": 0,
+      "old": "Energy Use Planning Note",
+      "new": "Annual Energy Use Planning Note"
+    }
+  ],
+  "language": "en",
+  "id": "E2-046_doc_046_title",
+  "difficulty": "easy",
+  "input_file": "input.docx",
+  "output_file": "edited.docx",
+  "source_task": "fixtures",
+  "source_file": "docx_46.docx",
+  "input_sha256": "b506baeac162c31936432043ab33c0cb0ce8975d6d0580f09732203d74a274f8"
+}

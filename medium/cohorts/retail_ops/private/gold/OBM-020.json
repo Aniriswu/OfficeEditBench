@@ -1,0 +1,22 @@
+{
+  "id": "OBM-020",
+  "type": "generic",
+  "file": "rd_expense_yoy_review.xlsx",
+  "targets": [
+    {
+      "sheet": "Comparison",
+      "cell": "C5",
+      "expected": 1636000000,
+      "formula_required": true
+    }
+  ],
+  "dependents": [
+    {
+      "sheet": "Comparison",
+      "cell": "D5",
+      "expected": 0.30745721271393633,
+      "formula_required": true
+    }
+  ],
+  "source_sample_sha256": "11156af614509d138d1bcb5077c09338cf92420315dcd4410a5e050d6d5603e0"
+}

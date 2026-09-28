@@ -1,0 +1,15 @@
+{
+  "id": "OBM-045",
+  "title": "缺失年份不应画成零",
+  "primary": "pptx",
+  "difficulty": "medium",
+  "input_files": [
+    "missing_year_trend.pptx"
+  ],
+  "deliverables": [
+    "missing_year_trend.pptx"
+  ],
+  "source": "WB_W+SYN",
+  "scenario": "pptx",
+  "status": "ready"
+}

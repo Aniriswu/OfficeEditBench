@@ -1,0 +1,20 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+runs/
+work/
+submissions/
+transcripts/
+scores.json
+*_recheck.json
+
+# Medium-tier rendered previews and mutation corpora are reproducible but not participant inputs.
+medium/**/build/.*
+medium/**/build/node_modules/
+medium/**/qa/baseline/
+medium/**/qa/adversarial/
+medium/**/qa/wrong_target/
+medium/**/qa/previews/
+*.inspect.ndjson

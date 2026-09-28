@@ -1,0 +1,22 @@
+{
+  "category": "xlsx",
+  "slug": "dashboard_title",
+  "title": "Correct a dashboard title",
+  "instruction": "The approved name of this sales dashboard is FY2025 Sales Dashboard. Correct the top title and keep its merged cell and formatting.",
+  "edits": [
+    {
+      "sheet": "Summary",
+      "address": "A1",
+      "value": "FY2025 Sales Dashboard",
+      "kind": "value"
+    }
+  ],
+  "language": "en",
+  "id": "E2-006_dashboard_title",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "012_xlsx_merged_title",
+  "source_file": "input.xlsx",
+  "input_sha256": "6d84856eb6d56f1cbf757cde34ce770b2c7ad66432e718c3b415321ff5148c15"
+}

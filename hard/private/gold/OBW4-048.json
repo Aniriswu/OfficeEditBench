@@ -1,0 +1,332 @@
+{
+  "task_id": "OBW4-048",
+  "operations": [
+    {
+      "type": "xlsx_cell",
+      "sheet": "Trend_Analysis",
+      "cell": "B5",
+      "value": 28800.0,
+      "description": "将 CHICAGO DEPARTMENT OF PUBLIC HEALTH 的批准 Actual 更新为审批材料推导值"
+    },
+    {
+      "type": "ppt_chart_point",
+      "slide": 44,
+      "shape": "trend_chart_44",
+      "series": 0,
+      "point": 0,
+      "value": 28800.0,
+      "description": "将原生图表中 CHICAGO DEPARTMENT OF PUBLIC HEALTH 对应数据点更新为批准值"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 44,
+      "text": "Approved actual for CHICAGO DEPARTMENT OF PUBLIC HEALTH reconciled to Trend_Analysis and confirmed by Capital Delivery PMO.",
+      "description": "追加审阅备注",
+      "match": "contains_all",
+      "required_terms": [
+        "CHICAGO DEPARTMENT OF PUBLIC HEALTH",
+        "Trend_Analysis",
+        "Capital Delivery PMO"
+      ]
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 54,
+      "shape": "summary_table_54",
+      "row": 2,
+      "col": 2,
+      "text": "7,284",
+      "description": "更新第二条业务切片实际值"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 54,
+      "shape": "summary_table_54",
+      "row": 2,
+      "col": 3,
+      "text": "4,304",
+      "description": "更新对应差异"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 54,
+      "shape": "summary_table_54",
+      "row": 2,
+      "col": 4,
+      "text": "Capital Delivery PMO",
+      "description": "更新责任人"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 54,
+      "text": "Capital Delivery PMO confirmed the adjustment table after reconciliation to the governed workbook.",
+      "description": "追加讲者备注",
+      "match": "contains_all",
+      "required_terms": [
+        "Capital Delivery PMO",
+        "reconciliation",
+        "workbook"
+      ]
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Dashboard",
+      "cell": "B10",
+      "value": "2026.Q4-P3A4",
+      "description": "更新部分发布版本"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Assumptions",
+      "cell": "B5",
+      "value": "2026.Q4-P3A4",
+      "description": "同步部分发布版本"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Control_Checks",
+      "cell": "F3",
+      "value": "Partial hold",
+      "description": "标记并行部分冻结"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Control_Checks",
+      "cell": "H3",
+      "value": "Approved slice may proceed; unresolved slice remains blocked by source conflict",
+      "description": "记录拆分发布控制",
+      "match": "contains_all",
+      "required_terms": [
+        "Approved slice",
+        "unresolved slice",
+        "blocked"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-048-Issue_Log-approved-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "E",
+      "field": "Observation",
+      "value": "Approved slice CHICAGO DEPARTMENT OF PUBLIC HEALTH reconciles to 28,800",
+      "description": "在Issue_Log追加approved-slice记录并填写Observation",
+      "match": "contains_all",
+      "required_terms": [
+        "CHICAGO DEPARTMENT OF PUBLIC HEALTH",
+        "28,800",
+        "Approved slice"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-048-Issue_Log-approved-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "F",
+      "field": "Decision",
+      "value": "Release the approved slice with native chart and table updates",
+      "description": "在Issue_Log追加approved-slice记录并填写Decision",
+      "match": "contains_all",
+      "required_terms": [
+        "Release",
+        "approved slice",
+        "chart"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-048-Issue_Log-approved-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "G",
+      "field": "Owner",
+      "value": "Capital Delivery PMO",
+      "description": "在Issue_Log追加approved-slice记录并填写Owner"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-048-Issue_Log-approved-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "H",
+      "field": "Status",
+      "value": "Closed",
+      "description": "在Issue_Log追加approved-slice记录并填写Status"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-048-Issue_Log-blocked-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "E",
+      "field": "Observation",
+      "value": "Adjacent business slice has an unresolved source conflict above tolerance",
+      "description": "在Issue_Log追加blocked-slice记录并填写Observation",
+      "match": "contains_all",
+      "required_terms": [
+        "Adjacent",
+        "unresolved",
+        "source conflict"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-048-Issue_Log-blocked-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "F",
+      "field": "Decision",
+      "value": "Keep the adjacent slice on hold and exclude it from released commentary",
+      "description": "在Issue_Log追加blocked-slice记录并填写Decision",
+      "match": "contains_all",
+      "required_terms": [
+        "on hold",
+        "exclude",
+        "commentary"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-048-Issue_Log-blocked-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "G",
+      "field": "Owner",
+      "value": "Capital Delivery PMO",
+      "description": "在Issue_Log追加blocked-slice记录并填写Owner"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-048-Issue_Log-blocked-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "H",
+      "field": "Status",
+      "value": "Open",
+      "description": "在Issue_Log追加blocked-slice记录并填写Status"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-048-Change_Log-partial-release",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "D",
+      "field": "Change summary",
+      "value": "Released approved CHICAGO DEPARTMENT OF PUBLIC HEALTH slice and retained the adjacent slice on hold",
+      "description": "在Change_Log追加partial-release记录并填写Change summary",
+      "match": "contains_all",
+      "required_terms": [
+        "CHICAGO DEPARTMENT OF PUBLIC HEALTH",
+        "released",
+        "on hold"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-048-Change_Log-partial-release",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "G",
+      "field": "Version",
+      "value": "2026.Q4-P3A4",
+      "description": "在Change_Log追加partial-release记录并填写Version"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 2,
+      "shape": "status_box",
+      "text": "PARTIAL RELEASE; ADJACENT SLICE ON HOLD",
+      "description": "更新演示状态",
+      "match": "contains_all",
+      "required_terms": [
+        "PARTIAL RELEASE",
+        "ON HOLD"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 2,
+      "shape": "decision_callout",
+      "text": "Release CHICAGO DEPARTMENT OF PUBLIC HEALTH; retain the adjacent slice on hold pending source-owner evidence.",
+      "description": "更新决策请求",
+      "match": "contains_all",
+      "required_terms": [
+        "CHICAGO DEPARTMENT OF PUBLIC HEALTH",
+        "on hold",
+        "source"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 118,
+      "shape": "version_tag",
+      "text": "2026.Q4-P3A4",
+      "description": "更新末页版本"
+    },
+    {
+      "type": "ppt_global_shape_text",
+      "shape": "footer",
+      "text": "Internal management review | 2026-Q4 | 2026.Q4-P3A4",
+      "description": "统一演示页脚"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 118,
+      "text": "Partial release 2026.Q4-P3A4: CHICAGO DEPARTMENT OF PUBLIC HEALTH approved; adjacent slice remains on hold under Capital Delivery PMO.",
+      "description": "记录版本滚动",
+      "match": "contains_all",
+      "required_terms": [
+        "2026.Q4-P3A4",
+        "Capital Delivery PMO"
+      ]
+    },
+    {
+      "type": "docx_replace",
+      "old": "Version 2026.09-R1",
+      "new": "Version 2026.Q4-P3A4",
+      "count": 1,
+      "description": "更新报告版本"
+    },
+    {
+      "type": "docx_replace",
+      "old": "working draft",
+      "new": "partial release; adjacent slice on hold",
+      "count": 1,
+      "description": "更新报告状态",
+      "match": "contains_all",
+      "required_terms": [
+        "partial",
+        "release;"
+      ]
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Source_Register",
+      "cell": "F2",
+      "value": "Governed public source with split release control; CHICAGO DEPARTMENT OF PUBLIC HEALTH approved and adjacent slice unresolved",
+      "description": "更新来源用途说明",
+      "match": "contains_all",
+      "required_terms": [
+        "governed",
+        "source"
+      ]
+    },
+    {
+      "type": "ppt_global_shape_text",
+      "shape": "source_line",
+      "text": "Governed source: municipal procurement public-data fixture; see workbook Source_Register",
+      "description": "统一演示来源行"
+    }
+  ]
+}

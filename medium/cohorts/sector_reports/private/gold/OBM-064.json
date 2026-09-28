@@ -1,0 +1,26 @@
+{
+  "id": "OBM-064",
+  "file": "field_operations_manual.docx",
+  "type": "docx",
+  "targets": [
+    {
+      "index": 4,
+      "expected": "现行引用：应急转办请见第 4.1 节。",
+      "old": "现行引用：应急转办请见第 3.2 节。",
+      "key": "summary"
+    },
+    {
+      "table": 0,
+      "row": 1,
+      "col": 1,
+      "expected": "4.1",
+      "old": "3.2"
+    },
+    {
+      "index": 22,
+      "old": "点击查看第 3.2 节应急转办流程",
+      "expected": "点击查看第 4.1 节应急转办流程",
+      "hyperlink_anchor": "sec_4_1"
+    }
+  ]
+}

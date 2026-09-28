@@ -1,0 +1,7 @@
+/.chart-data-*/
+/build/.pptx-stage/
+/build/.visual/
+/build/.inspect-*.ndjson
+/build/node_modules
+/__pycache__/
+/qa/__pycache__/

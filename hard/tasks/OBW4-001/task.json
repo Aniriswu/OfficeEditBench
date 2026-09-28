@@ -1,0 +1,42 @@
+{
+  "id": "OBW4-001",
+  "title": "从异常修复到发布门禁的完整闭环",
+  "scenario": "public_company_reporting",
+  "scenario_label": "上市公司申报复核",
+  "profile": "full_close",
+  "input_files": [
+    "public_company_reporting.xlsx",
+    "public_company_reporting.pptx",
+    "public_company_reporting.docx",
+    "OBW4-001_request_memo.docx",
+    "OBW4-001_approval_record.docx"
+  ],
+  "source_files": [
+    "OBW4-001_request_memo.docx",
+    "OBW4-001_approval_record.docx"
+  ],
+  "deliverables": [
+    "public_company_reporting.xlsx",
+    "public_company_reporting.pptx",
+    "public_company_reporting.docx"
+  ],
+  "modalities": [
+    "xlsx",
+    "pptx",
+    "docx"
+  ],
+  "invariants": {
+    "xlsx_sheet_count": 16,
+    "ppt_slide_count": 112,
+    "docx_min_page_breaks": 85
+  },
+  "difficulty": {
+    "scale": "frontier",
+    "multi_file": true,
+    "source_documents": 2,
+    "semantic_checks": 30,
+    "dependency_depth": 5,
+    "clarification_required": false
+  },
+  "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+}

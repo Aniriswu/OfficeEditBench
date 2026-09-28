@@ -1,0 +1,17 @@
+{
+  "id": "OBM-033",
+  "title": "两份采购续期的台账与备忘录",
+  "primary": "xlsx",
+  "difficulty": "medium",
+  "input_files": [
+    "renewal_memo.docx",
+    "renewal_register.xlsx"
+  ],
+  "deliverables": [
+    "renewal_register.xlsx",
+    "renewal_memo.docx"
+  ],
+  "source": "SYN",
+  "scenario": "xlsx+docx",
+  "status": "ready"
+}

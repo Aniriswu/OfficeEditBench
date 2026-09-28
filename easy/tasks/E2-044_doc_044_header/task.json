@@ -1,0 +1,24 @@
+{
+  "category": "docx",
+  "slug": "doc_044_header",
+  "title": "Clarify the initial-response header",
+  "instruction": "In the inspection procedure table, change only the third column header from 'First step' to 'Initial response'. Keep the response rows intact.",
+  "edits": [
+    {
+      "kind": "table",
+      "table": 0,
+      "row": 0,
+      "col": 2,
+      "old": "First step",
+      "new": "Initial response"
+    }
+  ],
+  "language": "en",
+  "id": "E2-044_doc_044_header",
+  "difficulty": "easy",
+  "input_file": "input.docx",
+  "output_file": "edited.docx",
+  "source_task": "fixtures",
+  "source_file": "docx_44.docx",
+  "input_sha256": "e0eee6719e000547c75b3ccd9fe6f6bfa3cf1c309ffecc476dfc7a0ab33bc5b5"
+}

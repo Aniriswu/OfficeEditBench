@@ -1,0 +1,1 @@
+{"id":"OBM-003","type":"xlsx_rate","file":"purchases.xlsx","rate_sheet":"Rates","rate_cell":"B2","approved_rate_cell":"B3","summary_sheet":"Summary","summary_cell":"B4","rate":0.06,"exception_ids":["INV-0012","INV-0144","INV-0299","INV-0670"],"exception_rate":0.03}

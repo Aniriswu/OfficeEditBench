@@ -1,0 +1,22 @@
+{
+  "category": "xlsx",
+  "slug": "published_power_price",
+  "title": "更新住宅电价假设",
+  "instruction": "项目位于加州，采用 2024 年 6 月已发布的住宅电价 33.24 美分/kWh。请更新 Assumptions 中这一项，保留成本估算公式和原始州数据。",
+  "edits": [
+    {
+      "sheet": "Assumptions",
+      "address": "B5",
+      "value": 33.24,
+      "kind": "value"
+    }
+  ],
+  "language": "zh",
+  "id": "E2-020_published_power_price",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "OBM-026",
+  "source_file": "project_energy_cost.xlsx",
+  "input_sha256": "140430b73c5222051ed8bd24b9b9bf0494c23da01f5e80455a5c42a3f966c8d1"
+}

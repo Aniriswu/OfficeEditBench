@@ -1,0 +1,26 @@
+{
+  "id": "OBM-059",
+  "file": "electricity_use_report.docx",
+  "type": "docx",
+  "targets": [
+    {
+      "index": 14,
+      "expected": "单位词汇表：本表 1 MWh = 1,000 kWh。",
+      "old": "单位词汇表：本表 1 MWh = 1 kWh。",
+      "key": "definition"
+    },
+    {
+      "table": 0,
+      "row": 1,
+      "col": 2,
+      "expected": "6,665,154,500",
+      "old": "6,665,154.50"
+    },
+    {
+      "index": 20,
+      "expected": "表下注：目标行由来源 MWh 乘以 1,000，列单位为 kWh。",
+      "old": "表下注：目标行直接采用来源 MWh 数值，列单位为 kWh。",
+      "key": "note"
+    }
+  ]
+}

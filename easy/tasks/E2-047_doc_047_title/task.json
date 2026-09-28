@@ -1,0 +1,22 @@
+{
+  "category": "docx",
+  "slug": "doc_047_title",
+  "title": "Mark the finance review as a draft",
+  "instruction": "Finance needs the document title to identify this as a review draft. Change 'Quarterly Finance Review' to 'Quarterly Finance Review Draft', keeping the title style and rest of the document.",
+  "edits": [
+    {
+      "kind": "paragraph",
+      "index": 0,
+      "old": "Quarterly Finance Review",
+      "new": "Quarterly Finance Review Draft"
+    }
+  ],
+  "language": "en",
+  "id": "E2-047_doc_047_title",
+  "difficulty": "easy",
+  "input_file": "input.docx",
+  "output_file": "edited.docx",
+  "source_task": "fixtures",
+  "source_file": "docx_47.docx",
+  "input_sha256": "183ed931c6d18cc5032840652f7915f1d5820b67019bb1465249948b2efbf0a8"
+}

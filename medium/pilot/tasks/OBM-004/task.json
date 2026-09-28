@@ -1,0 +1,1 @@
+{"id":"OBM-004","title":"完成社区项目月度汇总","primary":"xlsx","difficulty":"medium","input_files":["attendance.xlsx"],"deliverables":["attendance.xlsx"],"source":"original_synthetic","scenario":"community_program","size":{"sheets":4,"detail_rows":500}}

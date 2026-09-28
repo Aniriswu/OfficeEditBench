@@ -1,0 +1,163 @@
+{
+  "task_count": 10,
+  "tasks": [
+    {
+      "task_id": "OBM-001",
+      "input_bytes": 39710,
+      "sheets": [
+        {
+          "name": "Requests",
+          "data_rows": 800,
+          "columns": 9
+        },
+        {
+          "name": "Dashboard",
+          "data_rows": 8,
+          "columns": 2
+        },
+        {
+          "name": "CategoryCodes",
+          "data_rows": 6,
+          "columns": 3
+        },
+        {
+          "name": "Readme",
+          "data_rows": 5,
+          "columns": 2
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-002",
+      "input_bytes": 28872,
+      "sheets": [
+        {
+          "name": "Inspections",
+          "data_rows": 600,
+          "columns": 9
+        },
+        {
+          "name": "Settings",
+          "data_rows": 4,
+          "columns": 2
+        },
+        {
+          "name": "Summary",
+          "data_rows": 6,
+          "columns": 2
+        },
+        {
+          "name": "AssetRegister",
+          "data_rows": 20,
+          "columns": 3
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-003",
+      "input_bytes": 54640,
+      "sheets": [
+        {
+          "name": "Purchases",
+          "data_rows": 700,
+          "columns": 9
+        },
+        {
+          "name": "Rates",
+          "data_rows": 4,
+          "columns": 3
+        },
+        {
+          "name": "Exceptions",
+          "data_rows": 5,
+          "columns": 3
+        },
+        {
+          "name": "Summary",
+          "data_rows": 6,
+          "columns": 2
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-004",
+      "input_bytes": 23024,
+      "sheets": [
+        {
+          "name": "Attendance",
+          "data_rows": 500,
+          "columns": 7
+        },
+        {
+          "name": "MonthlySummary",
+          "data_rows": 48,
+          "columns": 5
+        },
+        {
+          "name": "Sites",
+          "data_rows": 4,
+          "columns": 3
+        },
+        {
+          "name": "Notes",
+          "data_rows": 4,
+          "columns": 2
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-005",
+      "input_bytes": 51717,
+      "slides": 12,
+      "native_charts": 1,
+      "slides_with_notes": 12,
+      "visible_text_chars_min": 98,
+      "visible_text_chars_median": 130.0,
+      "visible_text_chars_max": 157
+    },
+    {
+      "task_id": "OBM-006",
+      "input_bytes": 49469,
+      "slides": 12,
+      "native_charts": 0,
+      "slides_with_notes": 12,
+      "visible_text_chars_min": 121,
+      "visible_text_chars_median": 128.5,
+      "visible_text_chars_max": 199
+    },
+    {
+      "task_id": "OBM-007",
+      "input_bytes": 49156,
+      "slides": 12,
+      "native_charts": 0,
+      "slides_with_notes": 12,
+      "visible_text_chars_min": 122,
+      "visible_text_chars_median": 126.5,
+      "visible_text_chars_max": 144
+    },
+    {
+      "task_id": "OBM-008",
+      "input_bytes": 41093,
+      "rendered_pages": 7,
+      "paragraphs": 47,
+      "paragraph_chars": 2186,
+      "tables": 1
+    },
+    {
+      "task_id": "OBM-009",
+      "input_bytes": 40803,
+      "rendered_pages": 8,
+      "paragraphs": 56,
+      "paragraph_chars": 2392,
+      "tables": 0
+    },
+    {
+      "task_id": "OBM-010",
+      "input_bytes": 40097,
+      "rendered_pages": 6,
+      "paragraphs": 38,
+      "paragraph_chars": 1399,
+      "tables": 1
+    }
+  ]
+}

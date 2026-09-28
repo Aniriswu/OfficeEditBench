@@ -1,0 +1,24 @@
+{
+  "id": "OBM-013",
+  "type": "repeat_customers",
+  "file": "customer_retention_review.xlsx",
+  "sheet": "Customer_Summary",
+  "targets": [
+    {
+      "key": "C00001",
+      "count_cell": "C5",
+      "segment_cell": "D5",
+      "count": 2,
+      "segment": "Repeat"
+    },
+    {
+      "key": "C00017",
+      "count_cell": "C6",
+      "segment_cell": "D6",
+      "count": 2,
+      "segment": "Repeat"
+    }
+  ],
+  "formula_required": true,
+  "source_sample_sha256": "be68e2c248a6f126d575a7db9b90acc9a8789b83befb212bd0f2bd5d61bd688b"
+}

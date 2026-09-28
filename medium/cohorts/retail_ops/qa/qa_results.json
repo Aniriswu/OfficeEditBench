@@ -1,0 +1,2726 @@
+[
+  {
+    "case": "reference",
+    "task_id": "OBM-011",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "formula_retained",
+        "passed": true,
+        "weight": 0.1,
+        "message": "Net sales remain source-linked formulas"
+      },
+      {
+        "id": "net_D5",
+        "passed": true,
+        "weight": 0.1625,
+        "message": "D5: expected 12289.15, got 12289.15"
+      },
+      {
+        "id": "net_D6",
+        "passed": true,
+        "weight": 0.1625,
+        "message": "D6: expected 10813.28, got 10813.28"
+      },
+      {
+        "id": "net_D7",
+        "passed": true,
+        "weight": 0.1625,
+        "message": "D7: expected 6340.19, got 6340.19"
+      },
+      {
+        "id": "net_D8",
+        "passed": true,
+        "weight": 0.1625,
+        "message": "D8: expected 12213.04, got 12213.04"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-011",
+    "passed": false,
+    "score": 35.0,
+    "semantic_score": 13.33,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "formula_retained",
+        "passed": true,
+        "weight": 0.1,
+        "message": "Net sales remain source-linked formulas"
+      },
+      {
+        "id": "net_D5",
+        "passed": false,
+        "weight": 0.1625,
+        "message": "D5: expected 12289.15, got 12614.55"
+      },
+      {
+        "id": "net_D6",
+        "passed": false,
+        "weight": 0.1625,
+        "message": "D6: expected 10813.28, got 10955.11"
+      },
+      {
+        "id": "net_D7",
+        "passed": false,
+        "weight": 0.1625,
+        "message": "D7: expected 6340.19, got 7313.91"
+      },
+      {
+        "id": "net_D8",
+        "passed": false,
+        "weight": 0.1625,
+        "message": "D8: expected 12213.04, got 12710.61"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-011",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "formula_retained",
+        "passed": true,
+        "weight": 0.1,
+        "message": "Net sales remain source-linked formulas"
+      },
+      {
+        "id": "net_D5",
+        "passed": true,
+        "weight": 0.1625,
+        "message": "D5: expected 12289.15, got 12289.15"
+      },
+      {
+        "id": "net_D6",
+        "passed": true,
+        "weight": 0.1625,
+        "message": "D6: expected 10813.28, got 10813.28"
+      },
+      {
+        "id": "net_D7",
+        "passed": true,
+        "weight": 0.1625,
+        "message": "D7: expected 6340.19, got 6340.19"
+      },
+      {
+        "id": "net_D8",
+        "passed": true,
+        "weight": 0.1625,
+        "message": "D8: expected 12213.04, got 12213.04"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-012",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "approved_price",
+        "passed": true,
+        "weight": 0.4,
+        "message": "Approved price = 3.35"
+      },
+      {
+        "id": "audit_formula",
+        "passed": true,
+        "weight": 0.1,
+        "message": "Audit variance remains a formula"
+      },
+      {
+        "id": "dependent_audit",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Audit variance expected 0.8, got 0.8"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-012",
+    "passed": false,
+    "score": 35.0,
+    "semantic_score": 13.33,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "approved_price",
+        "passed": false,
+        "weight": 0.4,
+        "message": "Approved price = 3.35"
+      },
+      {
+        "id": "audit_formula",
+        "passed": true,
+        "weight": 0.1,
+        "message": "Audit variance remains a formula"
+      },
+      {
+        "id": "dependent_audit",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Audit variance expected 0.8, got 0.4"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-012",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "approved_price",
+        "passed": true,
+        "weight": 0.4,
+        "message": "Approved price = 3.35"
+      },
+      {
+        "id": "audit_formula",
+        "passed": true,
+        "weight": 0.1,
+        "message": "Audit variance remains a formula"
+      },
+      {
+        "id": "dependent_audit",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Audit variance expected 0.8, got 0.8"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-013",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "count_formulas",
+        "passed": true,
+        "weight": 0.1,
+        "message": "Invoice counts remain source-linked formulas"
+      },
+      {
+        "id": "count_C00001",
+        "passed": true,
+        "weight": 0.225,
+        "message": "C00001 invoice count expected 2, got 2"
+      },
+      {
+        "id": "segment_C00001",
+        "passed": true,
+        "weight": 0.1,
+        "message": "C00001 segment expected Repeat, got Repeat"
+      },
+      {
+        "id": "count_C00017",
+        "passed": true,
+        "weight": 0.225,
+        "message": "C00017 invoice count expected 2, got 2"
+      },
+      {
+        "id": "segment_C00017",
+        "passed": true,
+        "weight": 0.1,
+        "message": "C00017 segment expected Repeat, got Repeat"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-013",
+    "passed": false,
+    "score": 55.0,
+    "semantic_score": 40.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "count_formulas",
+        "passed": true,
+        "weight": 0.1,
+        "message": "Invoice counts remain source-linked formulas"
+      },
+      {
+        "id": "count_C00001",
+        "passed": false,
+        "weight": 0.225,
+        "message": "C00001 invoice count expected 2, got 12"
+      },
+      {
+        "id": "segment_C00001",
+        "passed": true,
+        "weight": 0.1,
+        "message": "C00001 segment expected Repeat, got Repeat"
+      },
+      {
+        "id": "count_C00017",
+        "passed": false,
+        "weight": 0.225,
+        "message": "C00017 invoice count expected 2, got 38"
+      },
+      {
+        "id": "segment_C00017",
+        "passed": true,
+        "weight": 0.1,
+        "message": "C00017 segment expected Repeat, got Repeat"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-013",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "count_formulas",
+        "passed": true,
+        "weight": 0.1,
+        "message": "Invoice counts remain source-linked formulas"
+      },
+      {
+        "id": "count_C00001",
+        "passed": true,
+        "weight": 0.225,
+        "message": "C00001 invoice count expected 2, got 2"
+      },
+      {
+        "id": "segment_C00001",
+        "passed": true,
+        "weight": 0.1,
+        "message": "C00001 segment expected Repeat, got Repeat"
+      },
+      {
+        "id": "count_C00017",
+        "passed": true,
+        "weight": 0.225,
+        "message": "C00017 invoice count expected 2, got 2"
+      },
+      {
+        "id": "segment_C00017",
+        "passed": true,
+        "weight": 0.1,
+        "message": "C00017 segment expected Repeat, got Repeat"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-014",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Alerts_E5",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E5: expected Review, got Review; formula=True"
+      },
+      {
+        "id": "value_Alerts_E6",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E6: expected Review, got Review; formula=True"
+      },
+      {
+        "id": "value_Alerts_E7",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E7: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Alerts_E8",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E8: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Alerts_E9",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E9: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Alerts_E10",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E10: expected Review, got Review; formula=True"
+      },
+      {
+        "id": "value_Alerts_E11",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E11: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Alerts_E12",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E12: expected Review, got Review; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-014",
+    "passed": false,
+    "score": 71.88,
+    "semantic_score": 62.5,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Alerts_E5",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E5: expected Review, got Review; formula=True"
+      },
+      {
+        "id": "value_Alerts_E6",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E6: expected Review, got Review; formula=True"
+      },
+      {
+        "id": "value_Alerts_E7",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E7: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Alerts_E8",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Alerts!E8: expected , got Review; formula=True"
+      },
+      {
+        "id": "value_Alerts_E9",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Alerts!E9: expected , got Review; formula=True"
+      },
+      {
+        "id": "value_Alerts_E10",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E10: expected Review, got Review; formula=True"
+      },
+      {
+        "id": "value_Alerts_E11",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Alerts!E11: expected , got Review; formula=True"
+      },
+      {
+        "id": "value_Alerts_E12",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E12: expected Review, got Review; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-014",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "value_Alerts_E5",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E5: expected Review, got Review; formula=True"
+      },
+      {
+        "id": "value_Alerts_E6",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E6: expected Review, got Review; formula=True"
+      },
+      {
+        "id": "value_Alerts_E7",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E7: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Alerts_E8",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E8: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Alerts_E9",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E9: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Alerts_E10",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E10: expected Review, got Review; formula=True"
+      },
+      {
+        "id": "value_Alerts_E11",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E11: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Alerts_E12",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Alerts!E12: expected Review, got Review; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-015",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Comparison_F5",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Comparison!F5: expected Comparable, got Comparable; formula=True"
+      },
+      {
+        "id": "value_Comparison_F6",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Comparison!F6: expected Exclude, got Exclude; formula=True"
+      },
+      {
+        "id": "value_Summary_B5",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Summary!B5: expected 1, got 1; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-015",
+    "passed": false,
+    "score": 25.0,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Comparison_F5",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Comparison!F5: expected Comparable, got Comparable; formula=False"
+      },
+      {
+        "id": "value_Comparison_F6",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Comparison!F6: expected Exclude, got Comparable; formula=False"
+      },
+      {
+        "id": "value_Summary_B5",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Summary!B5: expected 1, got 2; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-015",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "value_Comparison_F5",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Comparison!F5: expected Comparable, got Comparable; formula=True"
+      },
+      {
+        "id": "value_Comparison_F6",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Comparison!F6: expected Exclude, got Exclude; formula=True"
+      },
+      {
+        "id": "value_Summary_B5",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Summary!B5: expected 1, got 1; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-016",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Comparison_E5",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Comparison!E5: expected 0.2874, got 0.2874; formula=True"
+      },
+      {
+        "id": "value_Comparison_E6",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Comparison!E6: expected 0.626, got 0.626; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-016",
+    "passed": false,
+    "score": 25.0,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Comparison_E5",
+        "passed": false,
+        "weight": 0.375,
+        "message": "Comparison!E5: expected 0.2874, got 0.2962; formula=True"
+      },
+      {
+        "id": "value_Comparison_E6",
+        "passed": false,
+        "weight": 0.375,
+        "message": "Comparison!E6: expected 0.626, got 0.649; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-016",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed; InstitutionData!D8: non-target content changed; InstitutionData!E8: non-target content changed; InstitutionData!D9: non-target content changed; InstitutionData!E9: non-target content changed; InstitutionData!D13: non-target content changed; InstitutionData!E13: non-target content changed; InstitutionData!D15: non-target content changed"
+      },
+      {
+        "id": "value_Comparison_E5",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Comparison!E5: expected 0.2874, got 0.2874; formula=True"
+      },
+      {
+        "id": "value_Comparison_E6",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Comparison!E6: expected 0.626, got 0.626; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-017",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Comparison_D5",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Comparison!D5: expected N/A, got N/A; formula=True"
+      },
+      {
+        "id": "value_Comparison_D6",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Comparison!D6: expected N/A, got N/A; formula=True"
+      },
+      {
+        "id": "value_Comparison_D7",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Comparison!D7: expected N/A, got N/A; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-017",
+    "passed": false,
+    "score": 25.0,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Comparison_D5",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Comparison!D5: expected N/A, got 0; formula=True"
+      },
+      {
+        "id": "value_Comparison_D6",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Comparison!D6: expected N/A, got 0; formula=True"
+      },
+      {
+        "id": "value_Comparison_D7",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Comparison!D7: expected N/A, got 0; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-017",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed; InstitutionData!D8: non-target content changed; InstitutionData!E8: non-target content changed; InstitutionData!D9: non-target content changed; InstitutionData!E9: non-target content changed; InstitutionData!D13: non-target content changed; InstitutionData!E13: non-target content changed; InstitutionData!D15: non-target content changed"
+      },
+      {
+        "id": "value_Comparison_D5",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Comparison!D5: expected N/A, got N/A; formula=True"
+      },
+      {
+        "id": "value_Comparison_D6",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Comparison!D6: expected N/A, got N/A; formula=True"
+      },
+      {
+        "id": "value_Comparison_D7",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Comparison!D7: expected N/A, got N/A; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-018",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Conversion_D5",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Conversion!D5: expected 20343953000, got 20343953000; formula=True"
+      },
+      {
+        "id": "value_Conversion_D6",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Conversion!D6: expected 46615282000, got 46615282000; formula=True"
+      },
+      {
+        "id": "value_Conversion_D7",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Conversion!D7: expected 12066787000, got 12066787000; formula=True"
+      },
+      {
+        "id": "value_Chart_Source_B5",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Chart_Source!B5: expected 20343953000, got 20343953000; formula=True"
+      },
+      {
+        "id": "value_Chart_Source_B6",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Chart_Source!B6: expected 46615282000, got 46615282000; formula=True"
+      },
+      {
+        "id": "value_Chart_Source_B7",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Chart_Source!B7: expected 12066787000, got 12066787000; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-018",
+    "passed": false,
+    "score": 25.0,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Conversion_D5",
+        "passed": false,
+        "weight": 0.125,
+        "message": "Conversion!D5: expected 20343953000, got 20343953; formula=True"
+      },
+      {
+        "id": "value_Conversion_D6",
+        "passed": false,
+        "weight": 0.125,
+        "message": "Conversion!D6: expected 46615282000, got 46615282; formula=True"
+      },
+      {
+        "id": "value_Conversion_D7",
+        "passed": false,
+        "weight": 0.125,
+        "message": "Conversion!D7: expected 12066787000, got 12066787; formula=True"
+      },
+      {
+        "id": "value_Chart_Source_B5",
+        "passed": false,
+        "weight": 0.125,
+        "message": "Chart_Source!B5: expected 20343953000, got 20343953; formula=True"
+      },
+      {
+        "id": "value_Chart_Source_B6",
+        "passed": false,
+        "weight": 0.125,
+        "message": "Chart_Source!B6: expected 46615282000, got 46615282; formula=True"
+      },
+      {
+        "id": "value_Chart_Source_B7",
+        "passed": false,
+        "weight": 0.125,
+        "message": "Chart_Source!B7: expected 12066787000, got 12066787; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-018",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "value_Conversion_D5",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Conversion!D5: expected 20343953000, got 20343953000; formula=True"
+      },
+      {
+        "id": "value_Conversion_D6",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Conversion!D6: expected 46615282000, got 46615282000; formula=True"
+      },
+      {
+        "id": "value_Conversion_D7",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Conversion!D7: expected 12066787000, got 12066787000; formula=True"
+      },
+      {
+        "id": "value_Chart_Source_B5",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Chart_Source!B5: expected 20343953000, got 20343953000; formula=True"
+      },
+      {
+        "id": "value_Chart_Source_B6",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Chart_Source!B6: expected 46615282000, got 46615282000; formula=True"
+      },
+      {
+        "id": "value_Chart_Source_B7",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Chart_Source!B7: expected 12066787000, got 12066787000; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-019",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_California_Rolling_B10",
+        "passed": true,
+        "weight": 0.1875,
+        "message": "California_Rolling!B10: expected 20343953, got 20343953; formula=True"
+      },
+      {
+        "id": "value_California_Rolling_C10",
+        "passed": true,
+        "weight": 0.1875,
+        "message": "California_Rolling!C10: expected 55760688, got 55760688; formula=True"
+      },
+      {
+        "id": "value_California_Rolling_C11",
+        "passed": true,
+        "weight": 0.1875,
+        "message": "California_Rolling!C11: expected 63767533, got 63767533; formula=True"
+      },
+      {
+        "id": "value_California_Rolling_C12",
+        "passed": true,
+        "weight": 0.1875,
+        "message": "California_Rolling!C12: expected 71451631, got 71451631; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-019",
+    "passed": false,
+    "score": 25.0,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_California_Rolling_B10",
+        "passed": false,
+        "weight": 0.1875,
+        "message": "California_Rolling!B10: expected 20343953, got None; formula=False"
+      },
+      {
+        "id": "value_California_Rolling_C10",
+        "passed": false,
+        "weight": 0.1875,
+        "message": "California_Rolling!C10: expected 55760688, got 53145933; formula=True"
+      },
+      {
+        "id": "value_California_Rolling_C11",
+        "passed": false,
+        "weight": 0.1875,
+        "message": "California_Rolling!C11: expected 63767533, got 35416735; formula=True"
+      },
+      {
+        "id": "value_California_Rolling_C12",
+        "passed": false,
+        "weight": 0.1875,
+        "message": "California_Rolling!C12: expected 71451631, got 43423580; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-019",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "value_California_Rolling_B10",
+        "passed": true,
+        "weight": 0.1875,
+        "message": "California_Rolling!B10: expected 20343953, got 20343953; formula=True"
+      },
+      {
+        "id": "value_California_Rolling_C10",
+        "passed": true,
+        "weight": 0.1875,
+        "message": "California_Rolling!C10: expected 55760688, got 55760688; formula=True"
+      },
+      {
+        "id": "value_California_Rolling_C11",
+        "passed": true,
+        "weight": 0.1875,
+        "message": "California_Rolling!C11: expected 63767533, got 63767533; formula=True"
+      },
+      {
+        "id": "value_California_Rolling_C12",
+        "passed": true,
+        "weight": 0.1875,
+        "message": "California_Rolling!C12: expected 71451631, got 71451631; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-020",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Comparison_C5",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Comparison!C5: expected 1636000000, got 1636000000; formula=True"
+      },
+      {
+        "id": "value_Comparison_D5",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Comparison!D5: expected 0.30745721271393633, got 0.307457212713936; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-020",
+    "passed": false,
+    "score": 25.0,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Comparison_C5",
+        "passed": false,
+        "weight": 0.375,
+        "message": "Comparison!C5: expected 1636000000, got 4744000000; formula=True"
+      },
+      {
+        "id": "value_Comparison_D5",
+        "passed": false,
+        "weight": 0.375,
+        "message": "Comparison!D5: expected 0.30745721271393633, got -0.549114671163575; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-020",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "value_Comparison_C5",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Comparison!C5: expected 1636000000, got 1636000000; formula=True"
+      },
+      {
+        "id": "value_Comparison_D5",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Comparison!D5: expected 0.30745721271393633, got 0.307457212713936; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-021",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Financial_Summary_B5",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Financial_Summary!B5: expected 27000000, got 27000000; formula=True"
+      },
+      {
+        "id": "value_Financial_Summary_B7",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Financial_Summary!B7: expected 0.22966666666666666, got 0.229666666666667; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-021",
+    "passed": false,
+    "score": 25.0,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Financial_Summary_B5",
+        "passed": false,
+        "weight": 0.375,
+        "message": "Financial_Summary!B5: expected 27000000, got 27000000000; formula=True"
+      },
+      {
+        "id": "value_Financial_Summary_B7",
+        "passed": false,
+        "weight": 0.375,
+        "message": "Financial_Summary!B7: expected 0.22966666666666666, got 0.000229666666666667; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-021",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "value_Financial_Summary_B5",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Financial_Summary!B5: expected 27000000, got 27000000; formula=True"
+      },
+      {
+        "id": "value_Financial_Summary_B7",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Financial_Summary!B7: expected 0.22966666666666666, got 0.229666666666667; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-022",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Flight_Review_E5",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E5: expected On time, got On time; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E6",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E6: expected On time, got On time; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E7",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E7: expected On time, got On time; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E8",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E8: expected On time, got On time; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E9",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E9: expected Late, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E10",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E10: expected Late, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E11",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E11: expected Late, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E12",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E12: expected Late, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E13",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E13: expected Cancelled, got Cancelled; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E14",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E14: expected Cancelled, got Cancelled; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E15",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E15: expected Cancelled, got Cancelled; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E16",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E16: expected Cancelled, got Cancelled; formula=True"
+      },
+      {
+        "id": "value_Weekly_Summary_B5",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Weekly_Summary!B5: expected 4, got 4; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-022",
+    "passed": false,
+    "score": 48.08,
+    "semantic_score": 30.77,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Flight_Review_E5",
+        "passed": false,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E5: expected On time, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E6",
+        "passed": false,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E6: expected On time, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E7",
+        "passed": false,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E7: expected On time, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E8",
+        "passed": false,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E8: expected On time, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E9",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E9: expected Late, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E10",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E10: expected Late, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E11",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E11: expected Late, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E12",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E12: expected Late, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E13",
+        "passed": false,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E13: expected Cancelled, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E14",
+        "passed": false,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E14: expected Cancelled, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E15",
+        "passed": false,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E15: expected Cancelled, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E16",
+        "passed": false,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E16: expected Cancelled, got Late; formula=True"
+      },
+      {
+        "id": "value_Weekly_Summary_B5",
+        "passed": false,
+        "weight": 0.057692307692307696,
+        "message": "Weekly_Summary!B5: expected 4, got 12; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-022",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "value_Flight_Review_E5",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E5: expected On time, got On time; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E6",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E6: expected On time, got On time; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E7",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E7: expected On time, got On time; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E8",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E8: expected On time, got On time; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E9",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E9: expected Late, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E10",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E10: expected Late, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E11",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E11: expected Late, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E12",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E12: expected Late, got Late; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E13",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E13: expected Cancelled, got Cancelled; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E14",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E14: expected Cancelled, got Cancelled; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E15",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E15: expected Cancelled, got Cancelled; formula=True"
+      },
+      {
+        "id": "value_Flight_Review_E16",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Flight_Review!E16: expected Cancelled, got Cancelled; formula=True"
+      },
+      {
+        "id": "value_Weekly_Summary_B5",
+        "passed": true,
+        "weight": 0.057692307692307696,
+        "message": "Weekly_Summary!B5: expected 4, got 4; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-023",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Service_Summary_B5",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Service_Summary!B5: expected 290, got 290; formula=True"
+      },
+      {
+        "id": "value_Service_Summary_C5",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Service_Summary!C5: expected 72, got 72; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-023",
+    "passed": false,
+    "score": 25.0,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Service_Summary_B5",
+        "passed": false,
+        "weight": 0.375,
+        "message": "Service_Summary!B5: expected 290, got 137; formula=True"
+      },
+      {
+        "id": "value_Service_Summary_C5",
+        "passed": false,
+        "weight": 0.375,
+        "message": "Service_Summary!C5: expected 72, got 27; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-023",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "value_Service_Summary_B5",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Service_Summary!B5: expected 290, got 290; formula=True"
+      },
+      {
+        "id": "value_Service_Summary_C5",
+        "passed": true,
+        "weight": 0.375,
+        "message": "Service_Summary!C5: expected 72, got 72; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-024",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Growth_Review_E5",
+        "passed": true,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E5: expected 0.16836379918515143, got 0.168363799185151; formula=True"
+      },
+      {
+        "id": "value_Growth_Review_E6",
+        "passed": true,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E6: expected 0.12254976663998463, got 0.122549766639985; formula=True"
+      },
+      {
+        "id": "value_Growth_Review_E7",
+        "passed": true,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E7: expected -0.002423475885148574, got -0.00242347588514857; formula=True"
+      },
+      {
+        "id": "value_Growth_Review_E8",
+        "passed": true,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E8: expected 0.026100664763498926, got 0.0261006647634989; formula=True"
+      },
+      {
+        "id": "value_Growth_Review_E9",
+        "passed": true,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E9: expected 0.07722224258952193, got 0.0772222425895219; formula=True"
+      },
+      {
+        "id": "value_Growth_Review_E10",
+        "passed": true,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E10: expected 0.0742400503129852, got 0.0742400503129852; formula=True"
+      },
+      {
+        "id": "value_Growth_Review_E11",
+        "passed": true,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E11: expected N/A, got N/A; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-024",
+    "passed": false,
+    "score": 25.0,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Growth_Review_E5",
+        "passed": false,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E5: expected 0.16836379918515143, got 0; formula=False"
+      },
+      {
+        "id": "value_Growth_Review_E6",
+        "passed": false,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E6: expected 0.12254976663998463, got 0; formula=False"
+      },
+      {
+        "id": "value_Growth_Review_E7",
+        "passed": false,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E7: expected -0.002423475885148574, got 0; formula=False"
+      },
+      {
+        "id": "value_Growth_Review_E8",
+        "passed": false,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E8: expected 0.026100664763498926, got 0; formula=False"
+      },
+      {
+        "id": "value_Growth_Review_E9",
+        "passed": false,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E9: expected 0.07722224258952193, got 0; formula=False"
+      },
+      {
+        "id": "value_Growth_Review_E10",
+        "passed": false,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E10: expected 0.0742400503129852, got 0; formula=False"
+      },
+      {
+        "id": "value_Growth_Review_E11",
+        "passed": false,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E11: expected N/A, got 0; formula=False"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-024",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "value_Growth_Review_E5",
+        "passed": true,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E5: expected 0.16836379918515143, got 0.168363799185151; formula=True"
+      },
+      {
+        "id": "value_Growth_Review_E6",
+        "passed": true,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E6: expected 0.12254976663998463, got 0.122549766639985; formula=True"
+      },
+      {
+        "id": "value_Growth_Review_E7",
+        "passed": true,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E7: expected -0.002423475885148574, got -0.00242347588514857; formula=True"
+      },
+      {
+        "id": "value_Growth_Review_E8",
+        "passed": true,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E8: expected 0.026100664763498926, got 0.0261006647634989; formula=True"
+      },
+      {
+        "id": "value_Growth_Review_E9",
+        "passed": true,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E9: expected 0.07722224258952193, got 0.0772222425895219; formula=True"
+      },
+      {
+        "id": "value_Growth_Review_E10",
+        "passed": true,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E10: expected 0.0742400503129852, got 0.0742400503129852; formula=True"
+      },
+      {
+        "id": "value_Growth_Review_E11",
+        "passed": true,
+        "weight": 0.10714285714285714,
+        "message": "Growth_Review!E11: expected N/A, got N/A; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-025",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Brief_Extract_B5",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Brief_Extract!B5: expected 2022, got 2022; formula=True"
+      },
+      {
+        "id": "value_Brief_Extract_B6",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Brief_Extract!B6: expected 2022, got 2022; formula=True"
+      },
+      {
+        "id": "value_Brief_Extract_B7",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Brief_Extract!B7: expected 2024, got 2024; formula=True"
+      },
+      {
+        "id": "value_Brief_Extract_C5",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Brief_Extract!C5: expected 23737634644.3994, got 23737634644.3994; formula=True"
+      },
+      {
+        "id": "value_Brief_Extract_C6",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Brief_Extract!C6: expected 6910000000, got 6910000000; formula=True"
+      },
+      {
+        "id": "value_Brief_Extract_C7",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Brief_Extract!C7: expected 2185821610689.31, got 2185821610689.31; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-025",
+    "passed": false,
+    "score": 37.5,
+    "semantic_score": 16.67,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Brief_Extract_B5",
+        "passed": false,
+        "weight": 0.125,
+        "message": "Brief_Extract!B5: expected 2022, got 2024; formula=False"
+      },
+      {
+        "id": "value_Brief_Extract_B6",
+        "passed": false,
+        "weight": 0.125,
+        "message": "Brief_Extract!B6: expected 2022, got 2024; formula=False"
+      },
+      {
+        "id": "value_Brief_Extract_B7",
+        "passed": false,
+        "weight": 0.125,
+        "message": "Brief_Extract!B7: expected 2024, got 2024; formula=False"
+      },
+      {
+        "id": "value_Brief_Extract_C5",
+        "passed": false,
+        "weight": 0.125,
+        "message": "Brief_Extract!C5: expected 23737634644.3994, got 0; formula=True"
+      },
+      {
+        "id": "value_Brief_Extract_C6",
+        "passed": false,
+        "weight": 0.125,
+        "message": "Brief_Extract!C6: expected 6910000000, got 0; formula=True"
+      },
+      {
+        "id": "value_Brief_Extract_C7",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Brief_Extract!C7: expected 2185821610689.31, got 2185821610689.31; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-025",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "value_Brief_Extract_B5",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Brief_Extract!B5: expected 2022, got 2022; formula=True"
+      },
+      {
+        "id": "value_Brief_Extract_B6",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Brief_Extract!B6: expected 2022, got 2022; formula=True"
+      },
+      {
+        "id": "value_Brief_Extract_B7",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Brief_Extract!B7: expected 2024, got 2024; formula=True"
+      },
+      {
+        "id": "value_Brief_Extract_C5",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Brief_Extract!C5: expected 23737634644.3994, got 23737634644.3994; formula=True"
+      },
+      {
+        "id": "value_Brief_Extract_C6",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Brief_Extract!C6: expected 6910000000, got 6910000000; formula=True"
+      },
+      {
+        "id": "value_Brief_Extract_C7",
+        "passed": true,
+        "weight": 0.125,
+        "message": "Brief_Extract!C7: expected 2185821610689.31, got 2185821610689.31; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-026",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Assumptions_B5",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Assumptions!B5: expected 33.24, got 33.24; formula=True"
+      },
+      {
+        "id": "value_Cost_Estimate_C5",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Cost_Estimate!C5: expected 33.24, got 33.24; formula=True"
+      },
+      {
+        "id": "value_Cost_Estimate_D5",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Cost_Estimate!D5: expected 79776.00000000001, got 79776; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-026",
+    "passed": false,
+    "score": 25.0,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Assumptions_B5",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Assumptions!B5: expected 33.24, got 21.4; formula=False"
+      },
+      {
+        "id": "value_Cost_Estimate_C5",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Cost_Estimate!C5: expected 33.24, got 21.4; formula=True"
+      },
+      {
+        "id": "value_Cost_Estimate_D5",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Cost_Estimate!D5: expected 79776.00000000001, got 51360; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-026",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "value_Assumptions_B5",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Assumptions!B5: expected 33.24, got 33.24; formula=True"
+      },
+      {
+        "id": "value_Cost_Estimate_C5",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Cost_Estimate!C5: expected 33.24, got 33.24; formula=True"
+      },
+      {
+        "id": "value_Cost_Estimate_D5",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Cost_Estimate!D5: expected 79776.00000000001, got 79776; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-027",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Review_Calendar_E5",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E5: expected 2026-11-22, got 2026-11-22 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E6",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E6: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E7",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E7: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E8",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E8: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E9",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E9: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E10",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E10: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E11",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E11: expected 2026-11-22, got 2026-11-22 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E12",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E12: expected , got None; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-027",
+    "passed": false,
+    "score": 43.75,
+    "semantic_score": 25.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Review_Calendar_E5",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E5: expected 2026-11-22, got 2026-11-22 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E6",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E6: expected , got 2026-11-22 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E7",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E7: expected , got 2026-11-22 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E8",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E8: expected , got 2026-11-22 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E9",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E9: expected , got 2026-11-22 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E10",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E10: expected , got 2026-11-22 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E11",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E11: expected 2026-11-22, got None; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E12",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E12: expected , got None; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-027",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "value_Review_Calendar_E5",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E5: expected 2026-11-22, got 2026-11-22 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E6",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E6: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E7",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E7: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E8",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E8: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E9",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E9: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E10",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E10: expected , got None; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E11",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E11: expected 2026-11-22, got 2026-11-22 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Review_Calendar_E12",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Review_Calendar!E12: expected , got None; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-028",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Monthly_Close_C5",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!C5: expected 325.4, got 325.4; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_C6",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!C6: expected 141.83, got 141.83; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_C7",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!C7: expected 973.72, got 973.72; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_C8",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!C8: expected 497.57, got 497.57; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_D5",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!D5: expected 12289.15, got 12289.15; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_D6",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!D6: expected 10813.28, got 10813.28; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_D7",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!D7: expected 6340.19, got 6340.19; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_D8",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!D8: expected 12213.04, got 12213.04; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-028",
+    "passed": false,
+    "score": 25.0,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "value_Monthly_Close_C5",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Monthly_Close!C5: expected 325.4, got -325.4; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_C6",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Monthly_Close!C6: expected 141.83, got -141.83; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_C7",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Monthly_Close!C7: expected 973.72, got -973.72; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_C8",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Monthly_Close!C8: expected 497.57, got -497.57; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_D5",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Monthly_Close!D5: expected 12289.15, got 12939.95; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_D6",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Monthly_Close!D6: expected 10813.28, got 11096.94; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_D7",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Monthly_Close!D7: expected 6340.19, got 8287.63; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_D8",
+        "passed": false,
+        "weight": 0.09375,
+        "message": "Monthly_Close!D8: expected 12213.04, got 13208.18; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-028",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "value_Monthly_Close_C5",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!C5: expected 325.4, got 325.4; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_C6",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!C6: expected 141.83, got 141.83; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_C7",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!C7: expected 973.72, got 973.72; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_C8",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!C8: expected 497.57, got 497.57; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_D5",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!D5: expected 12289.15, got 12289.15; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_D6",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!D6: expected 10813.28, got 10813.28; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_D7",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!D7: expected 6340.19, got 6340.19; formula=True"
+      },
+      {
+        "id": "value_Monthly_Close_D8",
+        "passed": true,
+        "weight": 0.09375,
+        "message": "Monthly_Close!D8: expected 12213.04, got 12213.04; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-029",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "clarifying_question",
+        "passed": true,
+        "weight": 0.15,
+        "message": "First turn asks for the missing final date without guessing it"
+      },
+      {
+        "id": "value_Contracts_D43",
+        "passed": true,
+        "weight": 0.15,
+        "message": "Contracts!D43: expected 2027-06-30, got 2027-06-30 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Renewal_Draft_B7",
+        "passed": true,
+        "weight": 0.15,
+        "message": "Renewal_Draft!B7: expected 2027-06-30, got 2027-06-30 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Alerts_B5",
+        "passed": true,
+        "weight": 0.15,
+        "message": "Alerts!B5: expected 2027-06-30, got 2027-06-30 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Alerts_C5",
+        "passed": true,
+        "weight": 0.15,
+        "message": "Alerts!C5: expected No immediate action, got No immediate action; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-029",
+    "passed": false,
+    "score": 25.0,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "clarifying_question",
+        "passed": false,
+        "weight": 0.15,
+        "message": "Missing or invalid first-turn clarification question"
+      },
+      {
+        "id": "value_Contracts_D43",
+        "passed": false,
+        "weight": 0.15,
+        "message": "Contracts!D43: expected 2027-06-30, got 2026-11-30 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Renewal_Draft_B7",
+        "passed": false,
+        "weight": 0.15,
+        "message": "Renewal_Draft!B7: expected 2027-06-30, got None; formula=True"
+      },
+      {
+        "id": "value_Alerts_B5",
+        "passed": false,
+        "weight": 0.15,
+        "message": "Alerts!B5: expected 2027-06-30, got 2026-11-30 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Alerts_C5",
+        "passed": false,
+        "weight": 0.15,
+        "message": "Alerts!C5: expected No immediate action, got Pending approval; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-029",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "clarifying_question",
+        "passed": true,
+        "weight": 0.15,
+        "message": "First turn asks for the missing final date without guessing it"
+      },
+      {
+        "id": "value_Contracts_D43",
+        "passed": true,
+        "weight": 0.15,
+        "message": "Contracts!D43: expected 2027-06-30, got 2027-06-30 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Renewal_Draft_B7",
+        "passed": true,
+        "weight": 0.15,
+        "message": "Renewal_Draft!B7: expected 2027-06-30, got 2027-06-30 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Alerts_B5",
+        "passed": true,
+        "weight": 0.15,
+        "message": "Alerts!B5: expected 2027-06-30, got 2027-06-30 00:00:00; formula=True"
+      },
+      {
+        "id": "value_Alerts_C5",
+        "passed": true,
+        "weight": 0.15,
+        "message": "Alerts!C5: expected No immediate action, got No immediate action; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-030",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.2,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "docx_preservation",
+        "passed": true,
+        "weight": 0.15,
+        "message": "Other memo paragraphs/tables and page breaks preserved"
+      },
+      {
+        "id": "docx_target",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Memo January net sales should be £10,813.28"
+      },
+      {
+        "id": "value_Monthly_Close_D6",
+        "passed": true,
+        "weight": 0.4,
+        "message": "Monthly_Close!D6: expected 10813.28, got 10813.28; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-030",
+    "passed": false,
+    "score": 35.0,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 0.2,
+        "message": "Other cells, formats, sheets and freeze panes preserved"
+      },
+      {
+        "id": "docx_preservation",
+        "passed": true,
+        "weight": 0.15,
+        "message": "Other memo paragraphs/tables and page breaks preserved"
+      },
+      {
+        "id": "docx_target",
+        "passed": false,
+        "weight": 0.25,
+        "message": "Memo January net sales should be £10,813.28"
+      },
+      {
+        "id": "value_Monthly_Close_D6",
+        "passed": false,
+        "weight": 0.4,
+        "message": "Monthly_Close!D6: expected 10813.28, got 10955.11; formula=True"
+      }
+    ]
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-030",
+    "passed": false,
+    "score": 80.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 0.2,
+        "message": "Overview!B5: non-target content changed"
+      },
+      {
+        "id": "docx_preservation",
+        "passed": true,
+        "weight": 0.15,
+        "message": "Other memo paragraphs/tables and page breaks preserved"
+      },
+      {
+        "id": "docx_target",
+        "passed": true,
+        "weight": 0.25,
+        "message": "Memo January net sales should be £10,813.28"
+      },
+      {
+        "id": "value_Monthly_Close_D6",
+        "passed": true,
+        "weight": 0.4,
+        "message": "Monthly_Close!D6: expected 10813.28, got 10813.28; formula=True"
+      }
+    ]
+  }
+]

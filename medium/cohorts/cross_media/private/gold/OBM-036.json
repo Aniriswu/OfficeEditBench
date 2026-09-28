@@ -1,0 +1,23 @@
+{
+  "id": "OBM-036",
+  "title": "财务金额单位及同比解释",
+  "modality": "xlsx+docx",
+  "inputs": [
+    "management_discussion.docx",
+    "unit_review.xlsx"
+  ],
+  "deliverables": [
+    "unit_review.xlsx",
+    "management_discussion.docx"
+  ],
+  "source": "SEC_F+SYN",
+  "metrics": {
+    "usd": 2466000000,
+    "prior": 2300000000,
+    "correct": 2466,
+    "old": 2466000,
+    "yoy": 0.0721739130434782,
+    "registrant": "ADVANCED MICRO DEVICES INC",
+    "tag": "AccountsPayableCurrent"
+  }
+}

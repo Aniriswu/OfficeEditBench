@@ -1,0 +1,22 @@
+{
+  "category": "xlsx",
+  "slug": "risk_status",
+  "title": "Update an order risk status",
+  "instruction": "The latest follow-up shows order SO-104 is now At Risk. Update only this order's status, leaving other occurrences of that status unchanged.",
+  "edits": [
+    {
+      "sheet": "Data",
+      "address": "H5",
+      "value": "At Risk",
+      "kind": "value"
+    }
+  ],
+  "language": "en",
+  "id": "E2-010_risk_status",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "017_xlsx_status_only",
+  "source_file": "input.xlsx",
+  "input_sha256": "df825424a33bfe5ba3b9a0a9da67650a8bf6832bb73c3d1a83a2fe89850df47d"
+}

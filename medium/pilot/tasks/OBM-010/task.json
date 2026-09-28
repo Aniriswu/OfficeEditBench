@@ -1,0 +1,1 @@
+{"id":"OBM-010","title":"将批准事项加入会议决议表","primary":"docx","difficulty":"medium","input_files":["meeting_minutes.docx"],"deliverables":["meeting_minutes.docx"],"source":"original_synthetic","scenario":"meeting_minutes","size":{"pages_target":6}}

@@ -1,0 +1,11 @@
+{
+  "id": "OBM-014",
+  "title": "合同到期提醒复核",
+  "primary": "xlsx",
+  "difficulty": "medium",
+  "input_files": ["contract_expiry_review.xlsx"],
+  "deliverables": ["contract_expiry_review.xlsx"],
+  "source": "SYN: 原创合成采购合同台账；未使用 GSA 合同记录",
+  "scenario": "固定截止日的在履约合同 90 天到期提醒",
+  "size": "4 worksheets, 1,100 synthetic contract records"
+}

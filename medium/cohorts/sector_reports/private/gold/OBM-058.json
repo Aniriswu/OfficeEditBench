@@ -1,0 +1,33 @@
+{
+  "id": "OBM-058",
+  "file": "flight_incident_review.docx",
+  "type": "docx",
+  "targets": [
+    {
+      "index": 4,
+      "expected": "事件摘要：2013-01-01 的 UA 783 到达晚点为 15 分钟，按晚点归类。",
+      "old": "事件摘要：2013-01-02 的 UA 783 到达晚点为 15 分钟，目前按准点归类。",
+      "key": "summary"
+    },
+    {
+      "index": 14,
+      "expected": "术语：晚点指实际到达比计划到达晚 15 分钟及以上；取消另列。",
+      "old": "术语：晚点指实际到达比计划到达晚 16 分钟及以上；取消另列。",
+      "key": "definition"
+    },
+    {
+      "table": 0,
+      "row": 1,
+      "col": 0,
+      "expected": "2013-01-01",
+      "old": "2013-01-02"
+    },
+    {
+      "table": 0,
+      "row": 1,
+      "col": 2,
+      "expected": "晚点",
+      "old": "准点"
+    }
+  ]
+}

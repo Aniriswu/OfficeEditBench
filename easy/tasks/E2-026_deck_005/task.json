@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "deck_005",
+  "title": "更正季度服务简报封面",
+  "instruction": "封面应明确这份材料对应第三季度。请把封面标题“季度服务简报”改为“第三季度服务简报”，其他内容不动。",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 1,
+      "old": "季度服务简报",
+      "new": "第三季度服务简报",
+      "exact": true
+    }
+  ],
+  "language": "zh",
+  "id": "E2-026_deck_005",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "OBM-005",
+  "source_file": "service_review.pptx",
+  "input_sha256": "39934952ef2f8d724e031e50689b0a71a8f38a6a615c6ce3e0b57f7ba6acf941"
+}

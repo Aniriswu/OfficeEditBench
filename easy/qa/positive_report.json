@@ -1,0 +1,1452 @@
+[
+  {
+    "task_id": "E2-001_order_date",
+    "title": "Convert an order date to a real date",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-002_missing_revenue",
+    "title": "Restore a missing revenue formula",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-003_wrong_revenue",
+    "title": "Correct a revenue formula",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-004_fx_assumption",
+    "title": "Update an exchange-rate assumption",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-005_order_city",
+    "title": "Correct an order city",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-006_dashboard_title",
+    "title": "Correct a dashboard title",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-007_unit_price",
+    "title": "Update one approved unit price",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-008_sales_total",
+    "title": "Repair the sales total formula",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-009_units_correction",
+    "title": "Correct an order quantity",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-010_risk_status",
+    "title": "Update an order risk status",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-011_chinese_sum",
+    "title": "修复中文工作表汇总",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-012_service_date",
+    "title": "规范一条服务工单日期",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-013_tax_rate",
+    "title": "更新常规采购税率",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-014_monthly_net",
+    "title": "补正四个月净销售公式",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-015_approved_price",
+    "title": "录入已批准商品价格",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-016_quote_comparable",
+    "title": "修正一项报价可比性",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-017_completion_metric",
+    "title": "更正两行完成率引用",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-018_energy_kwh",
+    "title": "修正图表用电量单位",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-019_assets_thousands",
+    "title": "修正流动资产单位",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-020_published_power_price",
+    "title": "更新住宅电价假设",
+    "category": "xlsx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-021_cover_quarter",
+    "title": "Correct the review quarter on the cover",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第1页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-022_narrative_copy",
+    "title": "Polish one business-review sentence",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第2页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-023_kpi_fill",
+    "title": "Update the margin card color",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "fill @ 第2页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-024_table_apac",
+    "title": "Update one APAC table value",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "table @ 第4页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-025_action_wording",
+    "title": "Clarify a hiring action",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第5页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-026_deck_005",
+    "title": "更正季度服务简报封面",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第1页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-027_deck_006",
+    "title": "更正服务工单培训封面",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第1页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-028_deck_007",
+    "title": "更正社区设施经费申报封面",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第1页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-029_deck_032",
+    "title": "更正加州月度销售复核封面",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第1页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-030_deck_034",
+    "title": "完善同伴国家比较说明文字",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第3页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-031_deck_035",
+    "title": "完善准点服务复核说明文字",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第3页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-032_deck_037",
+    "title": "更正月度能源汇报封面",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第1页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-033_deck_038",
+    "title": "更正退款复盘封面",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第1页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-034_deck_039",
+    "title": "完善机构对比说明文字",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第3页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-035_deck_041",
+    "title": "完善合同到期复核说明文字",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第3页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-036_deck_043",
+    "title": "更正申报期核对封面",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第1页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-037_deck_046",
+    "title": "完善培训材料说明文字",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第3页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-038_deck_047",
+    "title": "更正实施计划封面",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第1页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-039_deck_051",
+    "title": "更正一线服务工单培训封面",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第1页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-040_deck_052",
+    "title": "更正采购委员会续约例会封面",
+    "category": "pptx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.pptx"
+      },
+      {
+        "name": "幻灯片及对象结构保持",
+        "passed": true,
+        "detail": "页数、对象数及对象顺序"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "text @ 第1页"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-041_doc_041_header",
+    "title": "Clarify the net-sales column unit",
+    "category": "docx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.docx"
+      },
+      {
+        "name": "文档结构保持",
+        "passed": true,
+        "detail": "段落、表格和行列数"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "table"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-042_doc_042_header",
+    "title": "Clarify the approval-status header",
+    "category": "docx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.docx"
+      },
+      {
+        "name": "文档结构保持",
+        "passed": true,
+        "detail": "段落、表格和行列数"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "table"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-043_doc_043_header",
+    "title": "Add the completion-rate unit",
+    "category": "docx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.docx"
+      },
+      {
+        "name": "文档结构保持",
+        "passed": true,
+        "detail": "段落、表格和行列数"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "table"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-044_doc_044_header",
+    "title": "Clarify the initial-response header",
+    "category": "docx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.docx"
+      },
+      {
+        "name": "文档结构保持",
+        "passed": true,
+        "detail": "段落、表格和行列数"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "table"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-045_doc_045_header",
+    "title": "Clarify the incident-review header",
+    "category": "docx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.docx"
+      },
+      {
+        "name": "文档结构保持",
+        "passed": true,
+        "detail": "段落、表格和行列数"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "table"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-046_doc_046_title",
+    "title": "Specify the planning horizon in the title",
+    "category": "docx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.docx"
+      },
+      {
+        "name": "文档结构保持",
+        "passed": true,
+        "detail": "段落、表格和行列数"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "paragraph"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-047_doc_047_title",
+    "title": "Mark the finance review as a draft",
+    "category": "docx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.docx"
+      },
+      {
+        "name": "文档结构保持",
+        "passed": true,
+        "detail": "段落、表格和行列数"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "paragraph"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-048_doc_048_action",
+    "title": "Update a data-review action",
+    "category": "docx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.docx"
+      },
+      {
+        "name": "文档结构保持",
+        "passed": true,
+        "detail": "段落、表格和行列数"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "paragraph"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-049_doc_049_action",
+    "title": "Update a contract handoff action",
+    "category": "docx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.docx"
+      },
+      {
+        "name": "文档结构保持",
+        "passed": true,
+        "detail": "段落、表格和行列数"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "paragraph"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  },
+  {
+    "task_id": "E2-050_doc_050_action",
+    "title": "Update the policy circulation action",
+    "category": "docx",
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.docx"
+      },
+      {
+        "name": "文档结构保持",
+        "passed": true,
+        "detail": "段落、表格和行列数"
+      },
+      {
+        "name": "目标修改正确",
+        "passed": true,
+        "detail": "paragraph"
+      },
+      {
+        "name": "非目标内容保持",
+        "passed": true,
+        "detail": ""
+      }
+    ],
+    "passed": true,
+    "score": 100
+  }
+]

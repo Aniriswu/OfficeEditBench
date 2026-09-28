@@ -1,0 +1,1468 @@
+{
+  "kind": "baseline",
+  "tasks": [
+    {
+      "task_id": "OBM-031",
+      "passed": false,
+      "score": 25.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "sheet_structure",
+          "passed": true,
+          "message": "工作表名称和顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_cells",
+          "passed": true,
+          "message": "非目标单元格的值与公式保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_cells",
+          "passed": false,
+          "message": "1 个目标单元格的类型/批准值正确",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "paragraph_structure",
+          "passed": true,
+          "message": "段落数量保留",
+          "category": "preservation",
+          "weight": 1
+        },
+        {
+          "id": "other_paragraphs",
+          "passed": true,
+          "message": "未涉及章节文字保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "summary_rate",
+          "passed": false,
+          "message": "摘要使用 C150_4 比率",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "cohort_definition",
+          "passed": false,
+          "message": "分母和时间窗口定义正确",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "tables_preserved",
+          "passed": true,
+          "message": "非目标表格保留",
+          "category": "preservation",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-032",
+      "passed": false,
+      "score": 37.5,
+      "semantic_score": 16.67,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "sheet_structure",
+          "passed": true,
+          "message": "工作表名称和顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_cells",
+          "passed": true,
+          "message": "非目标单元格的值与公式保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_cells",
+          "passed": false,
+          "message": "1 个目标单元格的类型/批准值正确",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": false,
+          "message": "第 2 页关键事实/口径正确：['20,075,477']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": false,
+          "message": "第 6 页关键事实/口径正确：['20,075,477']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "editable_chart_6",
+          "passed": true,
+          "message": "第 6 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_6",
+          "passed": false,
+          "message": "第 6 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-033",
+      "passed": false,
+      "score": 25.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "sheet_structure",
+          "passed": true,
+          "message": "工作表名称和顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_cells",
+          "passed": true,
+          "message": "非目标单元格的值与公式保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_cells",
+          "passed": false,
+          "message": "2 个目标单元格的类型/批准值正确",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "contract_keys",
+          "passed": false,
+          "message": "两份续期按合同编号匹配",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "paragraph_structure",
+          "passed": true,
+          "message": "段落数量保留",
+          "category": "preservation",
+          "weight": 1
+        },
+        {
+          "id": "other_paragraphs",
+          "passed": true,
+          "message": "未涉及章节文字保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "list_structure",
+          "passed": true,
+          "message": "续期清单表结构保留",
+          "category": "preservation",
+          "weight": 1
+        },
+        {
+          "id": "approved_dates",
+          "passed": false,
+          "message": "现行清单两份合同到期日正确",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "other_table_rows",
+          "passed": true,
+          "message": "其他表格行保留",
+          "category": "preservation",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-034",
+      "passed": false,
+      "score": 43.75,
+      "semantic_score": 25.0,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "sheet_structure",
+          "passed": true,
+          "message": "工作表名称和顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_cells",
+          "passed": true,
+          "message": "非目标单元格的值与公式保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_cells",
+          "passed": false,
+          "message": "3 个目标单元格的类型/批准值正确",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "editable_formulas",
+          "passed": true,
+          "message": "目标计算仍为公式",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "recalculation_available",
+          "passed": true,
+          "message": "可执行独立公式重算",
+          "category": "semantic",
+          "weight": 1
+        },
+        {
+          "id": "recalculated_averages",
+          "passed": false,
+          "message": "2022/2023 年平均值正确",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "approved_members",
+          "passed": false,
+          "message": "成员列表与批准名单一致",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": false,
+          "message": "第 2 页关键事实/口径正确：['2,040.7', 'AUS', 'BRA', 'CAN']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": false,
+          "message": "第 6 页关键事实/口径正确：['2,040.7']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "editable_chart_6",
+          "passed": true,
+          "message": "第 6 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_6",
+          "passed": false,
+          "message": "第 6 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-035",
+      "passed": false,
+      "score": 55.0,
+      "semantic_score": 40.0,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "sheet_structure",
+          "passed": true,
+          "message": "工作表名称和顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_cells",
+          "passed": true,
+          "message": "非目标单元格的值与公式保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_cells",
+          "passed": true,
+          "message": "1 个目标单元格的类型/批准值正确",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "editable_formulas",
+          "passed": true,
+          "message": "目标计算仍为公式",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "recalculation_available",
+          "passed": true,
+          "message": "可执行独立公式重算",
+          "category": "semantic",
+          "weight": 1
+        },
+        {
+          "id": "recalculated_rate",
+          "passed": false,
+          "message": "分子、分母、准点率重算正确",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": false,
+          "message": "第 2 页关键事实/口径正确：['70.8%']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": false,
+          "message": "第 6 页关键事实/口径正确：['70.8%']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "editable_chart_6",
+          "passed": true,
+          "message": "第 6 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_6",
+          "passed": false,
+          "message": "第 6 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "notes_6",
+          "passed": false,
+          "message": "第 6 页讲者备注同步",
+          "category": "semantic",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-036",
+      "passed": false,
+      "score": 55.0,
+      "semantic_score": 40.0,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "sheet_structure",
+          "passed": true,
+          "message": "工作表名称和顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_cells",
+          "passed": true,
+          "message": "非目标单元格的值与公式保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_cells",
+          "passed": true,
+          "message": "1 个目标单元格的类型/批准值正确",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "editable_formulas",
+          "passed": true,
+          "message": "目标计算仍为公式",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "recalculation_available",
+          "passed": true,
+          "message": "可执行独立公式重算",
+          "category": "semantic",
+          "weight": 1
+        },
+        {
+          "id": "recalculated_millions_yoy",
+          "passed": false,
+          "message": "百万美元及同比重算正确",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "paragraph_structure",
+          "passed": true,
+          "message": "段落数量保留",
+          "category": "preservation",
+          "weight": 1
+        },
+        {
+          "id": "other_paragraphs",
+          "passed": true,
+          "message": "未涉及章节文字保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "summary_millions",
+          "passed": false,
+          "message": "执行摘要使用百万美元",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "yoy_conclusion",
+          "passed": false,
+          "message": "同比解释与正确数量级相符",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "tables_preserved",
+          "passed": true,
+          "message": "非目标表格保留",
+          "category": "preservation",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-037",
+      "passed": false,
+      "score": 38.64,
+      "semantic_score": 18.18,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": false,
+          "message": "第 2 页关键事实/口径正确：['20,075,477']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": false,
+          "message": "第 6 页关键事实/口径正确：['20,075,477']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "editable_chart_6",
+          "passed": true,
+          "message": "第 6 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_6",
+          "passed": false,
+          "message": "第 6 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "notes_6",
+          "passed": false,
+          "message": "第 6 页讲者备注同步",
+          "category": "semantic",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-038",
+      "passed": false,
+      "score": 43.75,
+      "semantic_score": 25.0,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": false,
+          "message": "第 2 页关键事实/口径正确：['6,713.76']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": false,
+          "message": "第 6 页关键事实/口径正确：['6,713.76']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_13_message",
+          "passed": false,
+          "message": "第 13 页关键事实/口径正确：['6,713.76']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "editable_chart_6",
+          "passed": true,
+          "message": "第 6 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_6",
+          "passed": false,
+          "message": "第 6 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "editable_chart_9",
+          "passed": true,
+          "message": "第 9 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_9",
+          "passed": false,
+          "message": "第 9 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-039",
+      "passed": false,
+      "score": 36.54,
+      "semantic_score": 15.38,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": false,
+          "message": "第 2 页关键事实/口径正确：['28.74%', '150%']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_3_message",
+          "passed": false,
+          "message": "第 3 页关键事实/口径正确：['C150_4', '150%']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": false,
+          "message": "第 6 页关键事实/口径正确：['28.74%']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_13_message",
+          "passed": false,
+          "message": "第 13 页关键事实/口径正确：['C150_4', '150%']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "editable_chart_6",
+          "passed": true,
+          "message": "第 6 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_6",
+          "passed": false,
+          "message": "第 6 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-040",
+      "passed": false,
+      "score": 41.67,
+      "semantic_score": 22.22,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": false,
+          "message": "第 2 页关键事实/口径正确：['AUS → BRA → CAN']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": false,
+          "message": "第 6 页关键事实/口径正确：['AUS → BRA → CAN']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "editable_chart_6",
+          "passed": true,
+          "message": "第 6 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_6",
+          "passed": false,
+          "message": "第 6 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-041",
+      "passed": false,
+      "score": 38.64,
+      "semantic_score": 18.18,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": false,
+          "message": "第 2 页关键事实/口径正确：['6 / 5']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": false,
+          "message": "第 6 页关键事实/口径正确：['6 / 5']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "editable_chart_6",
+          "passed": true,
+          "message": "第 6 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_6",
+          "passed": false,
+          "message": "第 6 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "notes_6",
+          "passed": false,
+          "message": "第 6 页讲者备注同步",
+          "category": "semantic",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-042",
+      "passed": false,
+      "score": 41.67,
+      "semantic_score": 22.22,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": false,
+          "message": "第 2 页关键事实/口径正确：['398 / 4']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": false,
+          "message": "第 6 页关键事实/口径正确：['398 / 4']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "editable_chart_6",
+          "passed": true,
+          "message": "第 6 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_6",
+          "passed": false,
+          "message": "第 6 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-043",
+      "passed": false,
+      "score": 59.09,
+      "semantic_score": 45.45,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": false,
+          "message": "第 2 页关键事实/口径正确：['2025 Q3']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": false,
+          "message": "第 6 页关键事实/口径正确：['2025 Q3']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "editable_chart_6",
+          "passed": true,
+          "message": "第 6 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_6",
+          "passed": true,
+          "message": "第 6 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "notes_6",
+          "passed": false,
+          "message": "第 6 页讲者备注同步",
+          "category": "semantic",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-044",
+      "passed": false,
+      "score": 41.67,
+      "semantic_score": 22.22,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": false,
+          "message": "第 2 页关键事实/口径正确：['17,741,159,000', 'kWh']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": false,
+          "message": "第 6 页关键事实/口径正确：['17,741,159,000', 'kWh']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "editable_chart_6",
+          "passed": true,
+          "message": "第 6 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_6",
+          "passed": false,
+          "message": "第 6 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-045",
+      "passed": false,
+      "score": 53.12,
+      "semantic_score": 37.5,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": true,
+          "message": "第 2 页关键事实/口径正确：['缺失']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": true,
+          "message": "第 6 页关键事实/口径正确：['缺失']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "missing_not_zero_2",
+          "passed": false,
+          "message": "第 2 页未把缺失解释为真实零",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "missing_not_zero_6",
+          "passed": false,
+          "message": "第 6 页未把缺失解释为真实零",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "editable_chart_6",
+          "passed": true,
+          "message": "第 6 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_6",
+          "passed": false,
+          "message": "第 6 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "visible_missing_gap",
+          "passed": false,
+          "message": "缺失年在可编辑图表中设置为断点而非零点",
+          "category": "semantic",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-046",
+      "passed": false,
+      "score": 25.0,
+      "semantic_score": 0.0,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "image_alt_6",
+          "passed": false,
+          "message": "第 6 页图片有准确的可访问替代文字",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "image_visible_6",
+          "passed": true,
+          "message": "可见流程图保持",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "image_alt_9",
+          "passed": false,
+          "message": "第 9 页图片有准确的可访问替代文字",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "image_visible_9",
+          "passed": true,
+          "message": "可见流程图保持",
+          "category": "preservation",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-047",
+      "passed": false,
+      "score": 46.43,
+      "semantic_score": 28.57,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": true,
+          "message": "第 2 页关键事实/口径正确：['Q4', 'M-03']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": false,
+          "message": "第 6 页关键事实/口径正确：['Q4']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "native_milestone",
+          "passed": false,
+          "message": "原生里程碑表中的 M-03 季度和日期正确",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "other_milestones",
+          "passed": true,
+          "message": "其他里程碑保留",
+          "category": "preservation",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-048",
+      "passed": false,
+      "score": 41.67,
+      "semantic_score": 22.22,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": false,
+          "message": "第 2 页关键事实/口径正确：['6,389,698']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": false,
+          "message": "第 6 页关键事实/口径正确：['6,389,698']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "editable_chart_6",
+          "passed": true,
+          "message": "第 6 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_6",
+          "passed": false,
+          "message": "第 6 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-049",
+      "passed": false,
+      "score": 41.67,
+      "semantic_score": 22.22,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": false,
+          "message": "第 2 页关键事实/口径正确：['5,875.14']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": false,
+          "message": "第 6 页关键事实/口径正确：['5,875.14']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_13_message",
+          "passed": false,
+          "message": "第 13 页关键事实/口径正确：['5,875.14']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_14_message",
+          "passed": false,
+          "message": "第 14 页关键事实/口径正确：['负数量退货']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "editable_chart_6",
+          "passed": true,
+          "message": "第 6 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_6",
+          "passed": false,
+          "message": "第 6 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "editable_chart_9",
+          "passed": true,
+          "message": "第 9 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_9",
+          "passed": false,
+          "message": "第 9 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "task_id": "OBM-050",
+      "passed": false,
+      "score": 50.0,
+      "semantic_score": 33.33,
+      "preservation_score": 100.0,
+      "results": [
+        {
+          "id": "slide_structure",
+          "passed": true,
+          "message": "页数与顺序保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "other_slides",
+          "passed": true,
+          "message": "非目标页内容保留",
+          "category": "preservation",
+          "weight": 3
+        },
+        {
+          "id": "target_scope",
+          "passed": true,
+          "message": "目标页无关文字与备注保留",
+          "category": "preservation",
+          "weight": 2
+        },
+        {
+          "id": "page_2_message",
+          "passed": false,
+          "message": "第 2 页关键事实/口径正确：['28.74%']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_6_message",
+          "passed": false,
+          "message": "第 6 页关键事实/口径正确：['28.74%']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "page_13_message",
+          "passed": true,
+          "message": "第 13 页关键事实/口径正确：['PS']",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "suppression_note",
+          "passed": false,
+          "message": "PS 抑制值在图注中说明不绘制",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "editable_chart_6",
+          "passed": true,
+          "message": "第 6 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_6",
+          "passed": false,
+          "message": "第 6 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        },
+        {
+          "id": "editable_chart_9",
+          "passed": true,
+          "message": "第 9 页原生图表仍可编辑",
+          "category": "semantic",
+          "weight": 2
+        },
+        {
+          "id": "chart_data_9",
+          "passed": false,
+          "message": "第 9 页分类、系列与批准数值一致",
+          "category": "semantic",
+          "weight": 3
+        }
+      ]
+    }
+  ],
+  "passed": 0,
+  "total": 20
+}

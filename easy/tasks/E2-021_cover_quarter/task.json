@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "cover_quarter",
+  "title": "Correct the review quarter on the cover",
+  "instruction": "The quarter on the cover is wrong. Change the cover title from Q1 Business Review to Q2 Business Review without changing other objects.",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 1,
+      "old": "Q1 Business Review",
+      "new": "Q2 Business Review",
+      "exact": true
+    }
+  ],
+  "language": "en",
+  "id": "E2-021_cover_quarter",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "021_ppt_local_text",
+  "source_file": "input.pptx",
+  "input_sha256": "927794c61014f20b6b26808fefedcc33e620c37dbf9a3c8e9648f649db121ff4"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "OBM-038",
+  "title": "退款后净销售的双图复盘",
+  "modality": "pptx",
+  "inputs": [
+    "retail_review.pptx"
+  ],
+  "deliverables": [
+    "retail_review.pptx"
+  ],
+  "source": "UCI_R+SYN",
+  "metrics": {}
+}

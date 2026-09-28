@@ -1,0 +1,24 @@
+{
+  "category": "docx",
+  "slug": "doc_041_header",
+  "title": "Clarify the net-sales column unit",
+  "instruction": "Finance needs the net-sales column header to state the currency. Change only 'Net sales' to 'Net sales (GBP)' in the table; preserve the body and data rows.",
+  "edits": [
+    {
+      "kind": "table",
+      "table": 0,
+      "row": 0,
+      "col": 2,
+      "old": "Net sales",
+      "new": "Net sales (GBP)"
+    }
+  ],
+  "language": "en",
+  "id": "E2-041_doc_041_header",
+  "difficulty": "easy",
+  "input_file": "input.docx",
+  "output_file": "edited.docx",
+  "source_task": "fixtures",
+  "source_file": "docx_41.docx",
+  "input_sha256": "9aa6fda1263af8ea4b3edd03bf1184eb7aacde5b2f909299ce38852f468a1265"
+}

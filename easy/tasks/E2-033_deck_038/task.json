@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "deck_038",
+  "title": "更正退款复盘封面",
+  "instruction": "经营会议的封面需写清零售业务。请把封面标题“退款复盘”改为“零售退款复盘”，其他内容不动。",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 1,
+      "old": "退款复盘",
+      "new": "零售退款复盘",
+      "exact": true
+    }
+  ],
+  "language": "zh",
+  "id": "E2-033_deck_038",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "OBM-038",
+  "source_file": "retail_review.pptx",
+  "input_sha256": "a034afd24264ea15ccd2c6a27ecc2ee3376865afa0e9e03ec2a22b3ded7aadca"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "OBM-070",
+  "file": "board_minutes.docx",
+  "type": "docx",
+  "targets": [
+    {
+      "index": 4,
+      "expected": "出席情况：本次实际出席 9 人，议案 A-12 获 9 票赞成并通过。",
+      "old": "出席情况：本次实际出席 8 人，议案 A-12 获 8 票赞成并通过。",
+      "key": "summary"
+    },
+    {
+      "table": 0,
+      "row": 1,
+      "col": 1,
+      "expected": "9 / 0 / 0",
+      "old": "8 / 0 / 0"
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "task_id": "OBW4-027",
+  "operations": [
+    {
+      "type": "xlsx_cell",
+      "sheet": "Dashboard",
+      "cell": "B9",
+      "value": 0.065,
+      "description": "更新仪表盘阈值"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Assumptions",
+      "cell": "B2",
+      "value": 0.065,
+      "description": "更新受治理假设"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Assumptions",
+      "cell": "B7",
+      "value": 0.04,
+      "description": "更新差异容忍度"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 2,
+      "shape": "decision_callout",
+      "text": "Decision requested: apply the approved 6.5% threshold and 4.0% exception tolerance.",
+      "description": "更新决策说明",
+      "match": "contains_all",
+      "required_terms": [
+        "6.5%",
+        "4.0%",
+        "approved"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 19,
+      "shape": "scope_note",
+      "text": "Policy approved; refresh exception evidence without changing publication status",
+      "description": "更新范围提示",
+      "match": "contains_all",
+      "required_terms": [
+        "approved",
+        "exception",
+        "without changing",
+        "status"
+      ]
+    },
+    {
+      "type": "docx_replace",
+      "old": "Management evidence book | public data with a synthetic workflow overlay",
+      "new": "Management evidence book | 6.5% approved threshold | 4.0% tolerance | GBP net sales",
+      "count": 1,
+      "description": "更新报告口径",
+      "match": "contains_all",
+      "required_terms": [
+        "6.5%",
+        "4.0%",
+        "GBP net sales"
+      ]
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Source_Register",
+      "cell": "F2",
+      "value": "Public retail transaction records; returns and cancellations governed in reporting views",
+      "description": "更新来源用途说明",
+      "match": "contains_all",
+      "required_terms": [
+        "governed",
+        "reporting"
+      ]
+    },
+    {
+      "type": "ppt_global_shape_text",
+      "shape": "source_line",
+      "text": "Source: online-retail public-data fixture; see workbook Source_Register",
+      "description": "统一演示来源行"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Trend_Analysis",
+      "cell": "B5",
+      "value": 44075.0,
+      "description": "将 France 的批准 Actual 更新为审批材料推导值"
+    },
+    {
+      "type": "ppt_chart_point",
+      "slide": 33,
+      "shape": "trend_chart_33",
+      "series": 0,
+      "point": 1,
+      "value": 44075.0,
+      "description": "将原生图表中 France 对应数据点更新为批准值"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 33,
+      "text": "Approved actual for France reconciled to Trend_Analysis and confirmed by Commercial Operations.",
+      "description": "追加审阅备注",
+      "match": "contains_all",
+      "required_terms": [
+        "France",
+        "Trend_Analysis",
+        "Commercial Operations"
+      ]
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 117,
+      "shape": "summary_table_117",
+      "row": 2,
+      "col": 2,
+      "text": "13,758.8",
+      "description": "更新第二条业务切片实际值"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 117,
+      "shape": "summary_table_117",
+      "row": 2,
+      "col": 3,
+      "text": "1,445",
+      "description": "更新对应差异"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 117,
+      "shape": "summary_table_117",
+      "row": 2,
+      "col": 4,
+      "text": "Commercial Operations",
+      "description": "更新责任人"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 117,
+      "text": "Commercial Operations confirmed the adjustment table after reconciliation to the governed workbook.",
+      "description": "追加讲者备注",
+      "match": "contains_all",
+      "required_terms": [
+        "Commercial Operations",
+        "reconciliation",
+        "workbook"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-027-Issue_Log-approved-actual",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "E",
+      "field": "Observation",
+      "value": "Independent approval set France Actual to 44,075",
+      "description": "在Issue_Log追加approved-actual记录并填写Observation",
+      "match": "contains_all",
+      "required_terms": [
+        "France",
+        "44,075",
+        "Independent"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-027-Issue_Log-approved-actual",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "F",
+      "field": "Decision",
+      "value": "Apply the approved actual and policy as separate changes; do not roll release state",
+      "description": "在Issue_Log追加approved-actual记录并填写Decision",
+      "match": "contains_all",
+      "required_terms": [
+        "separate",
+        "do not",
+        "release"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-027-Issue_Log-approved-actual",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "G",
+      "field": "Owner",
+      "value": "Commercial Operations",
+      "description": "在Issue_Log追加approved-actual记录并填写Owner"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-027-Issue_Log-approved-actual",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "H",
+      "field": "Status",
+      "value": "Closed",
+      "description": "在Issue_Log追加approved-actual记录并填写Status"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-027-Change_Log-dual-change",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "D",
+      "field": "Change summary",
+      "value": "Applied approved actual for France and the threshold policy as independent changes",
+      "description": "在Change_Log追加dual-change记录并填写Change summary",
+      "match": "contains_all",
+      "required_terms": [
+        "France",
+        "threshold",
+        "independent"
+      ]
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Dashboard",
+      "cell": "B10",
+      "description": "保持当前发布版本"
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Assumptions",
+      "cell": "B5",
+      "description": "保持受治理版本假设"
+    },
+    {
+      "type": "ppt_preserve_shape_text",
+      "slide": 2,
+      "shape": "status_box",
+      "text": "READY FOR COMMITTEE REVIEW",
+      "description": "保持演示发布状态不变"
+    },
+    {
+      "type": "ppt_preserve_shape_text",
+      "slide": 128,
+      "shape": "version_tag",
+      "text": "2026.10-R2",
+      "description": "保留末页最后批准版本"
+    },
+    {
+      "type": "docx_preserve_text",
+      "text": "Version 2026.09-R1",
+      "prefix": "Version ",
+      "description": "保留报告版本"
+    },
+    {
+      "type": "docx_preserve_text",
+      "text": "Publication state: working draft",
+      "prefix": "Publication state:",
+      "description": "保留未批准的发布状态"
+    }
+  ]
+}

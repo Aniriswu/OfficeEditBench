@@ -1,0 +1,16 @@
+{
+  "id": "OBM-053",
+  "title": "晚点定义与图表 KPI 一致",
+  "primary": "pptx",
+  "difficulty": "medium",
+  "scenario": "晚点定义与图表 KPI 一致",
+  "input_files": [
+    "flight_quality.pptx",
+    "flight_quality_note.docx"
+  ],
+  "deliverables": [
+    "flight_quality.pptx"
+  ],
+  "source": "nycflights13 2013 CC0 冻结航班摘录；说明稿、图表叙述及业务流程为原创",
+  "size": "15 页 PPT + 6 页 Word 来源材料"
+}

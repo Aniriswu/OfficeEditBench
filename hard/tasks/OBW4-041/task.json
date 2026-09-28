@@ -1,0 +1,51 @@
+{
+  "id": "OBW4-041",
+  "title": "拆分部分批准与驳回事项并保留边界",
+  "scenario": "environmental_compliance",
+  "scenario_label": "环境排放与合规复核",
+  "profile": "partial_approval",
+  "input_files": [
+    "environmental_compliance.xlsx",
+    "environmental_compliance.pptx",
+    "environmental_compliance.docx",
+    "OBW4-041_request_memo.docx",
+    "OBW4-041_approval_record.docx",
+    "OBW4-041_correspondence_extract.docx"
+  ],
+  "source_files": [
+    "OBW4-041_request_memo.docx",
+    "OBW4-041_approval_record.docx",
+    "OBW4-041_correspondence_extract.docx"
+  ],
+  "deliverables": [
+    "environmental_compliance.xlsx",
+    "environmental_compliance.pptx",
+    "environmental_compliance.docx"
+  ],
+  "modalities": [
+    "xlsx",
+    "pptx",
+    "docx"
+  ],
+  "invariants": {
+    "xlsx_sheet_count": 16,
+    "ppt_slide_count": 142,
+    "docx_min_page_breaks": 103
+  },
+  "difficulty": {
+    "scale": "frontier",
+    "multi_file": true,
+    "source_documents": 3,
+    "semantic_checks": 13,
+    "dependency_depth": 5,
+    "parallel_subtasks": true,
+    "clarification_required": false,
+    "pain_points": [
+      "mixed-approval",
+      "preservation",
+      "source-precedence",
+      "audit-log"
+    ]
+  },
+  "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+}

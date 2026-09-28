@@ -1,0 +1,22 @@
+{
+  "category": "xlsx",
+  "slug": "missing_revenue",
+  "title": "Restore a missing revenue formula",
+  "instruction": "The Revenue formula is missing for order SO-103. Calculate it from that row's Units × Price so the result updates if the price changes.",
+  "edits": [
+    {
+      "sheet": "Data",
+      "address": "G4",
+      "value": "=E4*F4",
+      "kind": "formula"
+    }
+  ],
+  "language": "en",
+  "id": "E2-002_missing_revenue",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "003_xlsx_fill_formulas",
+  "source_file": "input.xlsx",
+  "input_sha256": "4d3277f920b11c17164a26186000280ee87af192eebb92e97f33b0e0335c0e20"
+}

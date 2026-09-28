@@ -1,0 +1,118 @@
+{
+  "total": 14,
+  "correct": 14,
+  "tests": [
+    {
+      "task": "OBM-034",
+      "probe": "constant_formula",
+      "expected_pass": false,
+      "actual_pass": false,
+      "failed_checks": [
+        "formula_reacts_to_source"
+      ]
+    },
+    {
+      "task": "OBM-034",
+      "probe": "equivalent_formula",
+      "expected_pass": true,
+      "actual_pass": true,
+      "failed_checks": []
+    },
+    {
+      "task": "OBM-035",
+      "probe": "constant_formula",
+      "expected_pass": false,
+      "actual_pass": false,
+      "failed_checks": [
+        "formula_reacts_to_source"
+      ]
+    },
+    {
+      "task": "OBM-035",
+      "probe": "equivalent_formula",
+      "expected_pass": true,
+      "actual_pass": true,
+      "failed_checks": []
+    },
+    {
+      "task": "OBM-036",
+      "probe": "constant_formula",
+      "expected_pass": false,
+      "actual_pass": false,
+      "failed_checks": [
+        "formula_reacts_to_source"
+      ]
+    },
+    {
+      "task": "OBM-036",
+      "probe": "equivalent_formula",
+      "expected_pass": true,
+      "actual_pass": true,
+      "failed_checks": []
+    },
+    {
+      "task": "OBM-033",
+      "probe": "target_row_wrong_metadata",
+      "expected_pass": false,
+      "actual_pass": false,
+      "failed_checks": [
+        "target_row_metadata"
+      ]
+    },
+    {
+      "task": "OBM-031",
+      "probe": "extra_far_cell",
+      "expected_pass": false,
+      "actual_pass": false,
+      "failed_checks": [
+        "other_cells"
+      ]
+    },
+    {
+      "task": "OBM-045",
+      "probe": "valid_missing_paraphrase",
+      "expected_pass": true,
+      "actual_pass": true,
+      "failed_checks": []
+    },
+    {
+      "task": "OBM-050",
+      "probe": "valid_suppression_paraphrase",
+      "expected_pass": true,
+      "actual_pass": true,
+      "failed_checks": []
+    },
+    {
+      "task": "OBM-046",
+      "probe": "wrong_alt_order",
+      "expected_pass": false,
+      "actual_pass": false,
+      "failed_checks": [
+        "image_alt_6"
+      ]
+    },
+    {
+      "task": "OBM-046",
+      "probe": "valid_alt_synonyms",
+      "expected_pass": true,
+      "actual_pass": true,
+      "failed_checks": []
+    },
+    {
+      "task": "OBM-045",
+      "probe": "stale_embedded_workbook",
+      "expected_pass": false,
+      "actual_pass": false,
+      "failed_checks": [
+        "embedded_chart_data"
+      ]
+    },
+    {
+      "task": "OBM-045",
+      "probe": "input_only_solution",
+      "expected_pass": true,
+      "actual_pass": true,
+      "failed_checks": []
+    }
+  ]
+}

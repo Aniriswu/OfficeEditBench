@@ -1,0 +1,22 @@
+{
+  "category": "xlsx",
+  "slug": "quote_comparable",
+  "title": "修正一项报价可比性",
+  "instruction": "Q-0002 报价的采购品类与供应商提供品类不同。请让 Comparison 页该行的 Comparable? 按两列品类自动判断，相同为 Comparable，不同为 Not comparable。",
+  "edits": [
+    {
+      "sheet": "Comparison",
+      "address": "F6",
+      "value": "=IF(C6=D6,\"Comparable\",\"Not comparable\")",
+      "kind": "formula"
+    }
+  ],
+  "language": "zh",
+  "id": "E2-016_quote_comparable",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "OBM-015",
+  "source_file": "supplier_quote_comparison.xlsx",
+  "input_sha256": "ac1f0b467ae956bc60019305decf5d021f5735c224831c2388c3957201c82d35"
+}

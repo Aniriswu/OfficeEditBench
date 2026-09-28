@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "deck_052",
+  "title": "更正采购委员会续约例会封面",
+  "instruction": "委员会要求封面标明本次会议月份。请把封面标题“采购委员会续约例会”改为“采购委员会续约例会 2026 年 9 月”，其他内容不动。",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 1,
+      "old": "采购委员会续约例会",
+      "new": "采购委员会续约例会 2026 年 9 月",
+      "exact": true
+    }
+  ],
+  "language": "zh",
+  "id": "E2-040_deck_052",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "OBM-052",
+  "source_file": "renewal_committee.pptx",
+  "input_sha256": "84d96551f4da64c26d36f0d2e5490e1222ce5a2f310c41a631b31f21e2298145"
+}

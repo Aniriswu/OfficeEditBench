@@ -1,0 +1,22 @@
+{
+  "category": "xlsx",
+  "slug": "assets_thousands",
+  "title": "修正流动资产单位",
+  "instruction": "Financial_Summary 的流动资产标成“千美元”，当前公式却返回美元。请在原公式基础上除以 1,000，仍保留对 XBRL 的引用。",
+  "edits": [
+    {
+      "sheet": "Financial_Summary",
+      "address": "B5",
+      "value": "=SUMIFS(XBRL!$G$2:$G$1101,XBRL!$A$2:$A$1101,\"ADVANCED MICRO DEVICES INC\",XBRL!$D$2:$D$1101,\"20250930\",XBRL!$E$2:$E$1101,\"AssetsCurrent\",XBRL!$F$2:$F$1101,\"0\")/1000",
+      "kind": "formula"
+    }
+  ],
+  "language": "zh",
+  "id": "E2-019_assets_thousands",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "OBM-021",
+  "source_file": "current_assets_unit_review.xlsx",
+  "input_sha256": "108b2459aa779199be5baa78523178f55dbaa0ab5a0b4eb2f28b9988e25b0e8f"
+}

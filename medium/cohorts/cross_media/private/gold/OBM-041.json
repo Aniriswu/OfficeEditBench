@@ -1,0 +1,13 @@
+{
+  "id": "OBM-041",
+  "title": "续期合同的季度分布",
+  "modality": "pptx",
+  "inputs": [
+    "contract_quarters.pptx"
+  ],
+  "deliverables": [
+    "contract_quarters.pptx"
+  ],
+  "source": "SYN",
+  "metrics": {}
+}

@@ -1,0 +1,23 @@
+{
+  "category": "xlsx",
+  "slug": "order_date",
+  "title": "Convert an order date to a real date",
+  "instruction": "The date for order SO-101 is stored as text. Convert that cell to a real Excel date, 2025-01-03, displayed as yyyy-mm-dd. Leave other orders unchanged.",
+  "edits": [
+    {
+      "sheet": "Data",
+      "address": "B2",
+      "value": "2025-01-03",
+      "kind": "date",
+      "number_format": "yyyy-mm-dd"
+    }
+  ],
+  "language": "en",
+  "id": "E2-001_order_date",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "001_xlsx_normalize_dates",
+  "source_file": "input.xlsx",
+  "input_sha256": "0c9b547b7cf822d736cdc0e4c5a0fd444787c2168b6deb61cb4a5fe406fadbf7"
+}

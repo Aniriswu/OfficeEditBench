@@ -1,0 +1,26 @@
+{
+  "id": "OBM-068",
+  "file": "bilingual_notice.docx",
+  "type": "docx",
+  "targets": [
+    {
+      "index": 4,
+      "expected": "中文公告：周一至周五 09:00–18:00 开放。",
+      "old": "中文公告：周一至周五 09:00–17:00 开放。",
+      "key": "summary"
+    },
+    {
+      "index": 14,
+      "expected": "English notice: Open Monday–Friday, 09:00–18:00.",
+      "old": "English notice: Open Monday–Friday, 09:00–17:00.",
+      "key": "definition"
+    },
+    {
+      "table": 0,
+      "row": 1,
+      "col": 1,
+      "expected": "周一至周五 09:00–18:00",
+      "old": "周一至周五 09:00–17:00"
+    }
+  ]
+}

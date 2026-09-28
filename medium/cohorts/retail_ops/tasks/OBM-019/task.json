@@ -1,0 +1,11 @@
+{
+  "id": "OBM-019",
+  "title": "州销售电量滚动汇总补缺",
+  "primary": "xlsx",
+  "difficulty": "medium",
+  "input_files": ["rolling_sales_repair.xlsx"],
+  "deliverables": ["rolling_sales_repair.xlsx"],
+  "source": "U.S. Energy Information Administration EIA-861M sales_revenue.xlsx downloaded 2026-09-23; U.S. government public-domain data; bounded 2024 sample and hash in source/manifest.json",
+  "scenario": "漏填月份和错位滚动三月窗口",
+  "size": "4 worksheets, 612 state-month records"
+}

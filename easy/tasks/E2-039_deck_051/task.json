@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "deck_051",
+  "title": "更正一线服务工单培训封面",
+  "instruction": "新一轮培训封面需注明秋季班次。请把封面标题“一线服务工单培训”改为“一线服务工单培训 2026 秋季”，其他内容不动。",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 1,
+      "old": "一线服务工单培训",
+      "new": "一线服务工单培训 2026 秋季",
+      "exact": true
+    }
+  ],
+  "language": "zh",
+  "id": "E2-039_deck_051",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "OBM-051",
+  "source_file": "training.pptx",
+  "input_sha256": "26243aba9d8bd635c01441986f4875d32b6bed98cf6ef2646206d0c45bacd234"
+}

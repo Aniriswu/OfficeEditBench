@@ -1,0 +1,22 @@
+{
+  "category": "xlsx",
+  "slug": "wrong_revenue",
+  "title": "Correct a revenue formula",
+  "instruction": "The Revenue formula for order SO-104 uses the previous row's price. Correct it to use that row's Units × Price. Keep the other orders unchanged.",
+  "edits": [
+    {
+      "sheet": "Data",
+      "address": "G5",
+      "value": "=E5*F5",
+      "kind": "formula"
+    }
+  ],
+  "language": "en",
+  "id": "E2-003_wrong_revenue",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "004_xlsx_fix_formula",
+  "source_file": "input.xlsx",
+  "input_sha256": "446c1bba4c834f15b88b3f819e3afcac7162bf4604a56c824dd2cc9ef5c21dc5"
+}

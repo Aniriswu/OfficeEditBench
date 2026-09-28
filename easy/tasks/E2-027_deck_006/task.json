@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "deck_006",
+  "title": "更正服务工单培训封面",
+  "instruction": "培训负责人要求封面明确受众是一线人员。请把封面标题“服务工单培训”改为“一线服务工单培训”，其他内容不动。",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 1,
+      "old": "服务工单培训",
+      "new": "一线服务工单培训",
+      "exact": true
+    }
+  ],
+  "language": "zh",
+  "id": "E2-027_deck_006",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "OBM-006",
+  "source_file": "training.pptx",
+  "input_sha256": "d1fcebadc49407884baf65b27dc79208038bb48566aa755ec49ef1b86c54d238"
+}

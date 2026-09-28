@@ -1,0 +1,20 @@
+{
+  "id": "OBM-032",
+  "title": "州别电力数据与会议柱形图",
+  "modality": "xlsx+pptx",
+  "inputs": [
+    "energy_brief.pptx",
+    "state_sales.xlsx"
+  ],
+  "deliverables": [
+    "state_sales.xlsx",
+    "energy_brief.pptx"
+  ],
+  "source": "EIA_E+SYN",
+  "metrics": {
+    "state": "CA",
+    "month": 1,
+    "correct": 20075477,
+    "old": 20705477
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "id": "OBM-051",
+  "file": "training.pptx",
+  "source_doc": "training_manual.docx",
+  "type": "pptx",
+  "targets": [
+    {
+      "kind": "text",
+      "slide": 2,
+      "shape": 5,
+      "old": "受理 → 证据复核 → 排期 → 现场处理\nResolution → Follow-up → 质量抽查",
+      "expected": "受理 → 证据复核 → 排期 → 现场处理\nFollow-up → Resolution → 质量抽查"
+    },
+    {
+      "kind": "text",
+      "slide": 8,
+      "shape": 3,
+      "old": "Resolution",
+      "expected": "Follow-up"
+    },
+    {
+      "kind": "text",
+      "slide": 8,
+      "shape": 5,
+      "old": "填写结案代码并发送正式通知。\n检查回访与现场证据。",
+      "expected": "联系请求人确认是否解决。\n记录异议或联系尝试。"
+    },
+    {
+      "kind": "text",
+      "slide": 8,
+      "shape": 7,
+      "old": "责任交接：Resolution\n操作记录要可回溯。",
+      "expected": "责任交接：Follow-up\n操作记录要可回溯。"
+    },
+    {
+      "kind": "notes",
+      "slide": 8,
+      "old": "讲者备注：结案页。须先有回访结论再发通知。",
+      "expected": "讲者备注：回访页。回访应在正式结案之前。"
+    },
+    {
+      "kind": "text",
+      "slide": 9,
+      "shape": 3,
+      "old": "Follow-up",
+      "expected": "Resolution"
+    },
+    {
+      "kind": "text",
+      "slide": 9,
+      "shape": 5,
+      "old": "联系请求人确认是否解决。\n记录异议或联系尝试。",
+      "expected": "填写结案代码并发送正式通知。\n检查回访与现场证据。"
+    },
+    {
+      "kind": "text",
+      "slide": 9,
+      "shape": 7,
+      "old": "责任交接：Follow-up\n操作记录要可回溯。",
+      "expected": "责任交接：Resolution\n操作记录要可回溯。"
+    },
+    {
+      "kind": "notes",
+      "slide": 9,
+      "old": "讲者备注：回访页。回访应在正式结案之前。",
+      "expected": "讲者备注：结案页。须先有回访结论再发通知。"
+    }
+  ]
+}

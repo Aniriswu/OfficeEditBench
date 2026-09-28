@@ -1,0 +1,256 @@
+{
+  "task_id": "OBW4-011",
+  "operations": [
+    {
+      "type": "xlsx_formula",
+      "sheet": "Contracts",
+      "cell": "P57",
+      "formula": "=N57",
+      "description": "按业务键 ContractNumber=295711; Revision=3; VendorName=ADA S. MC KINLEY COMMUNITY SERVICES, INC. 修复派生公式"
+    },
+    {
+      "type": "xlsx_formula",
+      "sheet": "Contracts",
+      "cell": "P88",
+      "formula": "=N88",
+      "description": "按业务键 ContractNumber=365945; Revision=0; VendorName=BOARD OF EDUCATION OF THE CITY OF CHICAGO 修复派生公式"
+    },
+    {
+      "type": "xlsx_formula",
+      "sheet": "Contracts",
+      "cell": "P54322",
+      "formula": "=N54322",
+      "description": "按业务键 ContractNumber=73147; Revision=0; VendorName=BOARD OF TRUSTEES OF THE UNIVERSITY OF ILLINOIS 修复派生公式"
+    },
+    {
+      "type": "xlsx_formula",
+      "sheet": "Contracts",
+      "cell": "P233",
+      "formula": "=N233",
+      "description": "按业务键 ContractNumber=183830; Revision=21; VendorName=HASTINGS CENTER OFFICE LLC 修复长尾公式"
+    },
+    {
+      "type": "xlsx_formula",
+      "sheet": "Contracts",
+      "cell": "P377",
+      "formula": "=N377",
+      "description": "按业务键 ContractNumber=321203; Revision=1; VendorName=TRINITY 95TH & COTTAGE GROVE 修复长尾公式"
+    },
+    {
+      "type": "xlsx_formula",
+      "sheet": "Contracts",
+      "cell": "P512",
+      "formula": "=N512",
+      "description": "按业务键 ContractNumber=351655; Revision=1; VendorName=Brave Space Alliance 修复长尾公式"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "E2",
+      "value": "Formula chain repaired and recalculated",
+      "description": "记录异常现象"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "F2",
+      "value": "Validated against adjacent business rule",
+      "description": "记录处理决定"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "H2",
+      "value": "Closed",
+      "description": "关闭问题"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Control_Checks",
+      "cell": "F2",
+      "value": "Pass",
+      "description": "更新控制结果"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Control_Checks",
+      "cell": "H2",
+      "value": "Formula continuity restored; evidence retained",
+      "description": "补充控制证据"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 47,
+      "shape": "scope_note",
+      "text": "Scope confirmed after formula recalculation",
+      "description": "清理第47页范围提示",
+      "match": "contains_all",
+      "required_terms": [
+        "scope",
+        "formula",
+        "recalculation"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 47,
+      "shape": "late_addition",
+      "text": "Dependency validated; approved for the next release gate",
+      "description": "更新迟到的责任人备注"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 97,
+      "shape": "scope_note",
+      "text": "Scope confirmed after formula recalculation",
+      "description": "清理第97页范围提示",
+      "match": "contains_all",
+      "required_terms": [
+        "scope",
+        "formula",
+        "recalculation"
+      ]
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "E5",
+      "value": "Long-tail formula gaps and stale scope labels resolved",
+      "description": "记录处理结果"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "F5",
+      "value": "Recalculated before narrative update",
+      "description": "记录正确处理顺序"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Issue_Log",
+      "cell": "H5",
+      "value": "Closed",
+      "description": "关闭问题"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Dashboard",
+      "cell": "B5",
+      "value": "2026-Q4",
+      "description": "更新仪表盘报告期"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Assumptions",
+      "cell": "B4",
+      "value": "2026-Q4",
+      "description": "同步假设页报告期"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Dashboard",
+      "cell": "B10",
+      "value": "2026.Q4-P3",
+      "description": "更新仪表盘版本"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Assumptions",
+      "cell": "B5",
+      "value": "2026.Q4-P3",
+      "description": "同步版本假设"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Dashboard",
+      "cell": "B11",
+      "value": "Capital Delivery PMO",
+      "description": "更新报告负责人"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-011-Change_Log",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "D",
+      "field": "Change summary",
+      "value": "Closed formula and scope exceptions before releasing 2026.Q4-P3",
+      "description": "在Change_Log新增记录并填写Change summary",
+      "match": "contains_all",
+      "required_terms": [
+        "formula",
+        "scope",
+        "2026.Q4-P3"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-011-Change_Log",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "G",
+      "field": "Version",
+      "value": "2026.Q4-P3",
+      "description": "在Change_Log新增记录并填写Version"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 2,
+      "shape": "status_box",
+      "text": "RELEASE GATE PASSED AFTER CONTROL RECONCILIATION",
+      "description": "更新演示门禁状态",
+      "match": "contains_all",
+      "required_terms": [
+        "RELEASE GATE PASSED",
+        "CONTROL"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 118,
+      "shape": "version_tag",
+      "text": "2026.Q4-P3",
+      "description": "更新末页版本"
+    },
+    {
+      "type": "ppt_global_shape_text",
+      "shape": "footer",
+      "text": "Internal management review | 2026-Q4 | 2026.Q4-P3",
+      "description": "统一演示页脚"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 118,
+      "text": "Release 2026.Q4-P3 followed repair of six formula gaps, closure of stale scope labels and completion of workbook control checks.",
+      "description": "记录版本滚动",
+      "match": "contains_all",
+      "required_terms": [
+        "2026.Q4-P3",
+        "six",
+        "formula",
+        "control checks"
+      ]
+    },
+    {
+      "type": "docx_replace",
+      "old": "Version 2026.09-R1",
+      "new": "Version 2026.Q4-P3",
+      "count": 1,
+      "description": "更新报告发布版本"
+    },
+    {
+      "type": "docx_replace",
+      "old": "working draft",
+      "new": "release gate passed after control reconciliation",
+      "count": 1,
+      "description": "更新报告门禁状态",
+      "match": "contains_all",
+      "required_terms": [
+        "release gate passed",
+        "control"
+      ]
+    }
+  ]
+}

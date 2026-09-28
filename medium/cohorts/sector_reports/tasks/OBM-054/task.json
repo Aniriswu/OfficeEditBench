@@ -1,0 +1,15 @@
+{
+  "id": "OBM-054",
+  "title": "零售月度经营复盘",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "零售月结",
+  "input_files": [
+    "retail_monthly_report.docx"
+  ],
+  "deliverables": [
+    "retail_monthly_report.docx"
+  ],
+  "source": "UCI Online Retail II 冻结摘录；管理叙述为原创",
+  "size": "7 页 Word 工作材料"
+}

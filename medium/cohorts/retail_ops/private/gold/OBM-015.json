@@ -1,0 +1,28 @@
+{
+  "id": "OBM-015",
+  "type": "generic",
+  "file": "supplier_quote_comparison.xlsx",
+  "targets": [
+    {
+      "sheet": "Comparison",
+      "cell": "F5",
+      "expected": "Comparable",
+      "formula_required": true
+    },
+    {
+      "sheet": "Comparison",
+      "cell": "F6",
+      "expected": "Exclude",
+      "formula_required": true
+    }
+  ],
+  "dependents": [
+    {
+      "sheet": "Summary",
+      "cell": "B5",
+      "expected": 1,
+      "formula_required": true
+    }
+  ],
+  "source_sample_sha256": null
+}

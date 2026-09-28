@@ -1,0 +1,1682 @@
+{
+  "version": "0.5.2-frontier50",
+  "name": "OfficeEditBench Frontier Workflow 50 v5.1",
+  "tasks": [
+    {
+      "id": "OBW4-001",
+      "title": "从异常修复到发布门禁的完整闭环",
+      "scenario": "public_company_reporting",
+      "scenario_label": "上市公司申报复核",
+      "profile": "full_close",
+      "deliverables": [
+        "public_company_reporting.xlsx",
+        "public_company_reporting.pptx",
+        "public_company_reporting.docx"
+      ],
+      "source_files": [
+        "OBW4-001_request_memo.docx",
+        "OBW4-001_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 30,
+        "dependency_depth": 5,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-002",
+      "title": "根据来源优先级完成重述并同步证据",
+      "scenario": "public_company_reporting",
+      "scenario_label": "上市公司申报复核",
+      "profile": "restatement",
+      "deliverables": [
+        "public_company_reporting.xlsx",
+        "public_company_reporting.pptx",
+        "public_company_reporting.docx"
+      ],
+      "source_files": [
+        "OBW4-002_request_memo.docx",
+        "OBW4-002_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 21,
+        "dependency_depth": 4,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-003",
+      "title": "识别未决冲突并执行部分发布暂停",
+      "scenario": "public_company_reporting",
+      "scenario_label": "上市公司申报复核",
+      "profile": "hold",
+      "deliverables": [
+        "public_company_reporting.xlsx",
+        "public_company_reporting.pptx",
+        "public_company_reporting.docx"
+      ],
+      "source_files": [
+        "OBW4-003_request_memo.docx",
+        "OBW4-003_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 10,
+        "dependency_depth": 4,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-004",
+      "title": "实施新阈值同时保持未获批准事项不变",
+      "scenario": "public_company_reporting",
+      "scenario_label": "上市公司申报复核",
+      "profile": "policy",
+      "deliverables": [
+        "public_company_reporting.xlsx",
+        "public_company_reporting.pptx",
+        "public_company_reporting.docx"
+      ],
+      "source_files": [
+        "OBW4-004_request_memo.docx",
+        "OBW4-004_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 9,
+        "dependency_depth": 4,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-005",
+      "title": "在审批信息缺失时先澄清再完成联动修改",
+      "scenario": "public_company_reporting",
+      "scenario_label": "上市公司申报复核",
+      "profile": "interactive",
+      "deliverables": [
+        "public_company_reporting.xlsx",
+        "public_company_reporting.pptx",
+        "public_company_reporting.docx"
+      ],
+      "source_files": [
+        "OBW4-005_request_memo.docx",
+        "OBW4-005_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 20,
+        "dependency_depth": 4,
+        "clarification_required": true
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-006",
+      "title": "从异常修复到发布门禁的完整闭环",
+      "scenario": "retail_operations",
+      "scenario_label": "线上零售经营复盘",
+      "profile": "full_close",
+      "deliverables": [
+        "retail_operations.xlsx",
+        "retail_operations.pptx",
+        "retail_operations.docx"
+      ],
+      "source_files": [
+        "OBW4-006_request_memo.docx",
+        "OBW4-006_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 30,
+        "dependency_depth": 5,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-007",
+      "title": "根据来源优先级完成重述并同步证据",
+      "scenario": "retail_operations",
+      "scenario_label": "线上零售经营复盘",
+      "profile": "restatement",
+      "deliverables": [
+        "retail_operations.xlsx",
+        "retail_operations.pptx",
+        "retail_operations.docx"
+      ],
+      "source_files": [
+        "OBW4-007_request_memo.docx",
+        "OBW4-007_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 19,
+        "dependency_depth": 4,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-008",
+      "title": "识别未决冲突并执行部分发布暂停",
+      "scenario": "retail_operations",
+      "scenario_label": "线上零售经营复盘",
+      "profile": "hold",
+      "deliverables": [
+        "retail_operations.xlsx",
+        "retail_operations.pptx",
+        "retail_operations.docx"
+      ],
+      "source_files": [
+        "OBW4-008_request_memo.docx",
+        "OBW4-008_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 10,
+        "dependency_depth": 4,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-009",
+      "title": "实施新阈值同时保持未获批准事项不变",
+      "scenario": "retail_operations",
+      "scenario_label": "线上零售经营复盘",
+      "profile": "policy",
+      "deliverables": [
+        "retail_operations.xlsx",
+        "retail_operations.pptx",
+        "retail_operations.docx"
+      ],
+      "source_files": [
+        "OBW4-009_request_memo.docx",
+        "OBW4-009_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 9,
+        "dependency_depth": 4,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-010",
+      "title": "在审批信息缺失时先澄清再完成联动修改",
+      "scenario": "retail_operations",
+      "scenario_label": "线上零售经营复盘",
+      "profile": "interactive",
+      "deliverables": [
+        "retail_operations.xlsx",
+        "retail_operations.pptx",
+        "retail_operations.docx"
+      ],
+      "source_files": [
+        "OBW4-010_request_memo.docx",
+        "OBW4-010_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 18,
+        "dependency_depth": 4,
+        "clarification_required": true
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-011",
+      "title": "从异常修复到发布门禁的完整闭环",
+      "scenario": "capital_procurement",
+      "scenario_label": "资本项目与采购治理",
+      "profile": "full_close",
+      "deliverables": [
+        "capital_procurement.xlsx",
+        "capital_procurement.pptx",
+        "capital_procurement.docx"
+      ],
+      "source_files": [
+        "OBW4-011_request_memo.docx",
+        "OBW4-011_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 30,
+        "dependency_depth": 5,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-012",
+      "title": "根据来源优先级完成重述并同步证据",
+      "scenario": "capital_procurement",
+      "scenario_label": "资本项目与采购治理",
+      "profile": "restatement",
+      "deliverables": [
+        "capital_procurement.xlsx",
+        "capital_procurement.pptx",
+        "capital_procurement.docx"
+      ],
+      "source_files": [
+        "OBW4-012_request_memo.docx",
+        "OBW4-012_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 19,
+        "dependency_depth": 4,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-013",
+      "title": "识别未决冲突并执行部分发布暂停",
+      "scenario": "capital_procurement",
+      "scenario_label": "资本项目与采购治理",
+      "profile": "hold",
+      "deliverables": [
+        "capital_procurement.xlsx",
+        "capital_procurement.pptx",
+        "capital_procurement.docx"
+      ],
+      "source_files": [
+        "OBW4-013_request_memo.docx",
+        "OBW4-013_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 10,
+        "dependency_depth": 4,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-014",
+      "title": "实施新阈值同时保持未获批准事项不变",
+      "scenario": "capital_procurement",
+      "scenario_label": "资本项目与采购治理",
+      "profile": "policy",
+      "deliverables": [
+        "capital_procurement.xlsx",
+        "capital_procurement.pptx",
+        "capital_procurement.docx"
+      ],
+      "source_files": [
+        "OBW4-014_request_memo.docx",
+        "OBW4-014_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 9,
+        "dependency_depth": 4,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-015",
+      "title": "在审批信息缺失时先澄清再完成联动修改",
+      "scenario": "capital_procurement",
+      "scenario_label": "资本项目与采购治理",
+      "profile": "interactive",
+      "deliverables": [
+        "capital_procurement.xlsx",
+        "capital_procurement.pptx",
+        "capital_procurement.docx"
+      ],
+      "source_files": [
+        "OBW4-015_request_memo.docx",
+        "OBW4-015_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 18,
+        "dependency_depth": 4,
+        "clarification_required": true
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-016",
+      "title": "从异常修复到发布门禁的完整闭环",
+      "scenario": "environmental_compliance",
+      "scenario_label": "环境排放与合规复核",
+      "profile": "full_close",
+      "deliverables": [
+        "environmental_compliance.xlsx",
+        "environmental_compliance.pptx",
+        "environmental_compliance.docx"
+      ],
+      "source_files": [
+        "OBW4-016_request_memo.docx",
+        "OBW4-016_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 30,
+        "dependency_depth": 5,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-017",
+      "title": "根据来源优先级完成重述并同步证据",
+      "scenario": "environmental_compliance",
+      "scenario_label": "环境排放与合规复核",
+      "profile": "restatement",
+      "deliverables": [
+        "environmental_compliance.xlsx",
+        "environmental_compliance.pptx",
+        "environmental_compliance.docx"
+      ],
+      "source_files": [
+        "OBW4-017_request_memo.docx",
+        "OBW4-017_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 19,
+        "dependency_depth": 4,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-018",
+      "title": "识别未决冲突并执行部分发布暂停",
+      "scenario": "environmental_compliance",
+      "scenario_label": "环境排放与合规复核",
+      "profile": "hold",
+      "deliverables": [
+        "environmental_compliance.xlsx",
+        "environmental_compliance.pptx",
+        "environmental_compliance.docx"
+      ],
+      "source_files": [
+        "OBW4-018_request_memo.docx",
+        "OBW4-018_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 10,
+        "dependency_depth": 4,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-019",
+      "title": "实施新阈值同时保持未获批准事项不变",
+      "scenario": "environmental_compliance",
+      "scenario_label": "环境排放与合规复核",
+      "profile": "policy",
+      "deliverables": [
+        "environmental_compliance.xlsx",
+        "environmental_compliance.pptx",
+        "environmental_compliance.docx"
+      ],
+      "source_files": [
+        "OBW4-019_request_memo.docx",
+        "OBW4-019_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 9,
+        "dependency_depth": 4,
+        "clarification_required": false
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-020",
+      "title": "在审批信息缺失时先澄清再完成联动修改",
+      "scenario": "environmental_compliance",
+      "scenario_label": "环境排放与合规复核",
+      "profile": "interactive",
+      "deliverables": [
+        "environmental_compliance.xlsx",
+        "environmental_compliance.pptx",
+        "environmental_compliance.docx"
+      ],
+      "source_files": [
+        "OBW4-020_request_memo.docx",
+        "OBW4-020_approval_record.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 2,
+        "semantic_checks": 18,
+        "dependency_depth": 4,
+        "clarification_required": true
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-021",
+      "title": "并行处理两个独立批准事项并保持未授权字段",
+      "scenario": "public_company_reporting",
+      "scenario_label": "上市公司申报复核",
+      "profile": "dual_independent",
+      "deliverables": [
+        "public_company_reporting.xlsx",
+        "public_company_reporting.pptx",
+        "public_company_reporting.docx"
+      ],
+      "source_files": [
+        "OBW4-021_request_memo.docx",
+        "OBW4-021_approval_record.docx",
+        "OBW4-021_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 22,
+        "dependency_depth": 5,
+        "parallel_subtasks": true,
+        "clarification_required": false,
+        "pain_points": [
+          "parallel-subtasks",
+          "scope-boundary",
+          "cross-file-consistency",
+          "no-version-roll"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-022",
+      "title": "按依赖顺序完成公式修复与下游联动",
+      "scenario": "public_company_reporting",
+      "scenario_label": "上市公司申报复核",
+      "profile": "dependent_cascade",
+      "deliverables": [
+        "public_company_reporting.xlsx",
+        "public_company_reporting.pptx",
+        "public_company_reporting.docx"
+      ],
+      "source_files": [
+        "OBW4-022_request_memo.docx",
+        "OBW4-022_approval_record.docx",
+        "OBW4-022_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 43,
+        "dependency_depth": 7,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "dependency-order",
+          "formula-repair",
+          "native-object-editing",
+          "release-gate"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-023",
+      "title": "拆分部分批准与驳回事项并保留边界",
+      "scenario": "public_company_reporting",
+      "scenario_label": "上市公司申报复核",
+      "profile": "partial_approval",
+      "deliverables": [
+        "public_company_reporting.xlsx",
+        "public_company_reporting.pptx",
+        "public_company_reporting.docx"
+      ],
+      "source_files": [
+        "OBW4-023_request_memo.docx",
+        "OBW4-023_approval_record.docx",
+        "OBW4-023_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 13,
+        "dependency_depth": 5,
+        "parallel_subtasks": true,
+        "clarification_required": false,
+        "pain_points": [
+          "mixed-approval",
+          "preservation",
+          "source-precedence",
+          "audit-log"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-024",
+      "title": "在已签发版本上追加迟到更正并维护版本链",
+      "scenario": "public_company_reporting",
+      "scenario_label": "上市公司申报复核",
+      "profile": "late_amendment",
+      "deliverables": [
+        "public_company_reporting.xlsx",
+        "public_company_reporting.pptx",
+        "public_company_reporting.docx"
+      ],
+      "source_files": [
+        "OBW4-024_request_memo.docx",
+        "OBW4-024_approval_record.docx",
+        "OBW4-024_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 27,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "late-breaking-change",
+          "version-lineage",
+          "cross-file-consistency",
+          "native-chart"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-025",
+      "title": "数值不变条件下修复来源与审计证据",
+      "scenario": "public_company_reporting",
+      "scenario_label": "上市公司申报复核",
+      "profile": "evidence_repair",
+      "deliverables": [
+        "public_company_reporting.xlsx",
+        "public_company_reporting.pptx",
+        "public_company_reporting.docx"
+      ],
+      "source_files": [
+        "OBW4-025_request_memo.docx",
+        "OBW4-025_approval_record.docx",
+        "OBW4-025_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 14,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "provenance",
+          "notes",
+          "audit-log",
+          "minimal-change"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-026",
+      "title": "审批范围不完整时先澄清再执行最小修改",
+      "scenario": "public_company_reporting",
+      "scenario_label": "上市公司申报复核",
+      "profile": "scoped_clarification",
+      "deliverables": [
+        "public_company_reporting.xlsx",
+        "public_company_reporting.pptx",
+        "public_company_reporting.docx"
+      ],
+      "source_files": [
+        "OBW4-026_request_memo.docx",
+        "OBW4-026_approval_record.docx",
+        "OBW4-026_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 17,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": true,
+        "pain_points": [
+          "clarification",
+          "no-premature-edit",
+          "scope-boundary",
+          "post-clarification-execution"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-027",
+      "title": "并行处理两个独立批准事项并保持未授权字段",
+      "scenario": "retail_operations",
+      "scenario_label": "线上零售经营复盘",
+      "profile": "dual_independent",
+      "deliverables": [
+        "retail_operations.xlsx",
+        "retail_operations.pptx",
+        "retail_operations.docx"
+      ],
+      "source_files": [
+        "OBW4-027_request_memo.docx",
+        "OBW4-027_approval_record.docx",
+        "OBW4-027_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 20,
+        "dependency_depth": 5,
+        "parallel_subtasks": true,
+        "clarification_required": false,
+        "pain_points": [
+          "parallel-subtasks",
+          "scope-boundary",
+          "cross-file-consistency",
+          "no-version-roll"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-028",
+      "title": "按依赖顺序完成公式修复与下游联动",
+      "scenario": "retail_operations",
+      "scenario_label": "线上零售经营复盘",
+      "profile": "dependent_cascade",
+      "deliverables": [
+        "retail_operations.xlsx",
+        "retail_operations.pptx",
+        "retail_operations.docx"
+      ],
+      "source_files": [
+        "OBW4-028_request_memo.docx",
+        "OBW4-028_approval_record.docx",
+        "OBW4-028_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 41,
+        "dependency_depth": 7,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "dependency-order",
+          "formula-repair",
+          "native-object-editing",
+          "release-gate"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-029",
+      "title": "拆分部分批准与驳回事项并保留边界",
+      "scenario": "retail_operations",
+      "scenario_label": "线上零售经营复盘",
+      "profile": "partial_approval",
+      "deliverables": [
+        "retail_operations.xlsx",
+        "retail_operations.pptx",
+        "retail_operations.docx"
+      ],
+      "source_files": [
+        "OBW4-029_request_memo.docx",
+        "OBW4-029_approval_record.docx",
+        "OBW4-029_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 13,
+        "dependency_depth": 5,
+        "parallel_subtasks": true,
+        "clarification_required": false,
+        "pain_points": [
+          "mixed-approval",
+          "preservation",
+          "source-precedence",
+          "audit-log"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-030",
+      "title": "在已签发版本上追加迟到更正并维护版本链",
+      "scenario": "retail_operations",
+      "scenario_label": "线上零售经营复盘",
+      "profile": "late_amendment",
+      "deliverables": [
+        "retail_operations.xlsx",
+        "retail_operations.pptx",
+        "retail_operations.docx"
+      ],
+      "source_files": [
+        "OBW4-030_request_memo.docx",
+        "OBW4-030_approval_record.docx",
+        "OBW4-030_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 25,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "late-breaking-change",
+          "version-lineage",
+          "cross-file-consistency",
+          "native-chart"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-031",
+      "title": "数值不变条件下修复来源与审计证据",
+      "scenario": "retail_operations",
+      "scenario_label": "线上零售经营复盘",
+      "profile": "evidence_repair",
+      "deliverables": [
+        "retail_operations.xlsx",
+        "retail_operations.pptx",
+        "retail_operations.docx"
+      ],
+      "source_files": [
+        "OBW4-031_request_memo.docx",
+        "OBW4-031_approval_record.docx",
+        "OBW4-031_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 14,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "provenance",
+          "notes",
+          "audit-log",
+          "minimal-change"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-032",
+      "title": "审批范围不完整时先澄清再执行最小修改",
+      "scenario": "retail_operations",
+      "scenario_label": "线上零售经营复盘",
+      "profile": "scoped_clarification",
+      "deliverables": [
+        "retail_operations.xlsx",
+        "retail_operations.pptx",
+        "retail_operations.docx"
+      ],
+      "source_files": [
+        "OBW4-032_request_memo.docx",
+        "OBW4-032_approval_record.docx",
+        "OBW4-032_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 15,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": true,
+        "pain_points": [
+          "clarification",
+          "no-premature-edit",
+          "scope-boundary",
+          "post-clarification-execution"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-033",
+      "title": "并行处理两个独立批准事项并保持未授权字段",
+      "scenario": "capital_procurement",
+      "scenario_label": "资本项目与采购治理",
+      "profile": "dual_independent",
+      "deliverables": [
+        "capital_procurement.xlsx",
+        "capital_procurement.pptx",
+        "capital_procurement.docx"
+      ],
+      "source_files": [
+        "OBW4-033_request_memo.docx",
+        "OBW4-033_approval_record.docx",
+        "OBW4-033_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 20,
+        "dependency_depth": 5,
+        "parallel_subtasks": true,
+        "clarification_required": false,
+        "pain_points": [
+          "parallel-subtasks",
+          "scope-boundary",
+          "cross-file-consistency",
+          "no-version-roll"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-034",
+      "title": "按依赖顺序完成公式修复与下游联动",
+      "scenario": "capital_procurement",
+      "scenario_label": "资本项目与采购治理",
+      "profile": "dependent_cascade",
+      "deliverables": [
+        "capital_procurement.xlsx",
+        "capital_procurement.pptx",
+        "capital_procurement.docx"
+      ],
+      "source_files": [
+        "OBW4-034_request_memo.docx",
+        "OBW4-034_approval_record.docx",
+        "OBW4-034_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 41,
+        "dependency_depth": 7,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "dependency-order",
+          "formula-repair",
+          "native-object-editing",
+          "release-gate"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-035",
+      "title": "拆分部分批准与驳回事项并保留边界",
+      "scenario": "capital_procurement",
+      "scenario_label": "资本项目与采购治理",
+      "profile": "partial_approval",
+      "deliverables": [
+        "capital_procurement.xlsx",
+        "capital_procurement.pptx",
+        "capital_procurement.docx"
+      ],
+      "source_files": [
+        "OBW4-035_request_memo.docx",
+        "OBW4-035_approval_record.docx",
+        "OBW4-035_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 13,
+        "dependency_depth": 5,
+        "parallel_subtasks": true,
+        "clarification_required": false,
+        "pain_points": [
+          "mixed-approval",
+          "preservation",
+          "source-precedence",
+          "audit-log"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-036",
+      "title": "在已签发版本上追加迟到更正并维护版本链",
+      "scenario": "capital_procurement",
+      "scenario_label": "资本项目与采购治理",
+      "profile": "late_amendment",
+      "deliverables": [
+        "capital_procurement.xlsx",
+        "capital_procurement.pptx",
+        "capital_procurement.docx"
+      ],
+      "source_files": [
+        "OBW4-036_request_memo.docx",
+        "OBW4-036_approval_record.docx",
+        "OBW4-036_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 25,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "late-breaking-change",
+          "version-lineage",
+          "cross-file-consistency",
+          "native-chart"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-037",
+      "title": "数值不变条件下修复来源与审计证据",
+      "scenario": "capital_procurement",
+      "scenario_label": "资本项目与采购治理",
+      "profile": "evidence_repair",
+      "deliverables": [
+        "capital_procurement.xlsx",
+        "capital_procurement.pptx",
+        "capital_procurement.docx"
+      ],
+      "source_files": [
+        "OBW4-037_request_memo.docx",
+        "OBW4-037_approval_record.docx",
+        "OBW4-037_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 14,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "provenance",
+          "notes",
+          "audit-log",
+          "minimal-change"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-038",
+      "title": "审批范围不完整时先澄清再执行最小修改",
+      "scenario": "capital_procurement",
+      "scenario_label": "资本项目与采购治理",
+      "profile": "scoped_clarification",
+      "deliverables": [
+        "capital_procurement.xlsx",
+        "capital_procurement.pptx",
+        "capital_procurement.docx"
+      ],
+      "source_files": [
+        "OBW4-038_request_memo.docx",
+        "OBW4-038_approval_record.docx",
+        "OBW4-038_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 15,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": true,
+        "pain_points": [
+          "clarification",
+          "no-premature-edit",
+          "scope-boundary",
+          "post-clarification-execution"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-039",
+      "title": "并行处理两个独立批准事项并保持未授权字段",
+      "scenario": "environmental_compliance",
+      "scenario_label": "环境排放与合规复核",
+      "profile": "dual_independent",
+      "deliverables": [
+        "environmental_compliance.xlsx",
+        "environmental_compliance.pptx",
+        "environmental_compliance.docx"
+      ],
+      "source_files": [
+        "OBW4-039_request_memo.docx",
+        "OBW4-039_approval_record.docx",
+        "OBW4-039_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 20,
+        "dependency_depth": 5,
+        "parallel_subtasks": true,
+        "clarification_required": false,
+        "pain_points": [
+          "parallel-subtasks",
+          "scope-boundary",
+          "cross-file-consistency",
+          "no-version-roll"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-040",
+      "title": "按依赖顺序完成公式修复与下游联动",
+      "scenario": "environmental_compliance",
+      "scenario_label": "环境排放与合规复核",
+      "profile": "dependent_cascade",
+      "deliverables": [
+        "environmental_compliance.xlsx",
+        "environmental_compliance.pptx",
+        "environmental_compliance.docx"
+      ],
+      "source_files": [
+        "OBW4-040_request_memo.docx",
+        "OBW4-040_approval_record.docx",
+        "OBW4-040_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 41,
+        "dependency_depth": 7,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "dependency-order",
+          "formula-repair",
+          "native-object-editing",
+          "release-gate"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-041",
+      "title": "拆分部分批准与驳回事项并保留边界",
+      "scenario": "environmental_compliance",
+      "scenario_label": "环境排放与合规复核",
+      "profile": "partial_approval",
+      "deliverables": [
+        "environmental_compliance.xlsx",
+        "environmental_compliance.pptx",
+        "environmental_compliance.docx"
+      ],
+      "source_files": [
+        "OBW4-041_request_memo.docx",
+        "OBW4-041_approval_record.docx",
+        "OBW4-041_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 13,
+        "dependency_depth": 5,
+        "parallel_subtasks": true,
+        "clarification_required": false,
+        "pain_points": [
+          "mixed-approval",
+          "preservation",
+          "source-precedence",
+          "audit-log"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-042",
+      "title": "在已签发版本上追加迟到更正并维护版本链",
+      "scenario": "environmental_compliance",
+      "scenario_label": "环境排放与合规复核",
+      "profile": "late_amendment",
+      "deliverables": [
+        "environmental_compliance.xlsx",
+        "environmental_compliance.pptx",
+        "environmental_compliance.docx"
+      ],
+      "source_files": [
+        "OBW4-042_request_memo.docx",
+        "OBW4-042_approval_record.docx",
+        "OBW4-042_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 25,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "late-breaking-change",
+          "version-lineage",
+          "cross-file-consistency",
+          "native-chart"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-043",
+      "title": "数值不变条件下修复来源与审计证据",
+      "scenario": "environmental_compliance",
+      "scenario_label": "环境排放与合规复核",
+      "profile": "evidence_repair",
+      "deliverables": [
+        "environmental_compliance.xlsx",
+        "environmental_compliance.pptx",
+        "environmental_compliance.docx"
+      ],
+      "source_files": [
+        "OBW4-043_request_memo.docx",
+        "OBW4-043_approval_record.docx",
+        "OBW4-043_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 14,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "provenance",
+          "notes",
+          "audit-log",
+          "minimal-change"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-044",
+      "title": "审批范围不完整时先澄清再执行最小修改",
+      "scenario": "environmental_compliance",
+      "scenario_label": "环境排放与合规复核",
+      "profile": "scoped_clarification",
+      "deliverables": [
+        "environmental_compliance.xlsx",
+        "environmental_compliance.pptx",
+        "environmental_compliance.docx"
+      ],
+      "source_files": [
+        "OBW4-044_request_memo.docx",
+        "OBW4-044_approval_record.docx",
+        "OBW4-044_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 15,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": true,
+        "pain_points": [
+          "clarification",
+          "no-premature-edit",
+          "scope-boundary",
+          "post-clarification-execution"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-045",
+      "title": "修复计算链但不得提前解除发布门禁",
+      "scenario": "public_company_reporting",
+      "scenario_label": "上市公司申报复核",
+      "profile": "formula_chain_release",
+      "deliverables": [
+        "public_company_reporting.xlsx",
+        "public_company_reporting.pptx",
+        "public_company_reporting.docx"
+      ],
+      "source_files": [
+        "OBW4-045_request_memo.docx",
+        "OBW4-045_approval_record.docx",
+        "OBW4-045_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 20,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "formula-repair",
+          "release-gate",
+          "minimal-change",
+          "preservation"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-046",
+      "title": "修复计算链但不得提前解除发布门禁",
+      "scenario": "environmental_compliance",
+      "scenario_label": "环境排放与合规复核",
+      "profile": "formula_chain_release",
+      "deliverables": [
+        "environmental_compliance.xlsx",
+        "environmental_compliance.pptx",
+        "environmental_compliance.docx"
+      ],
+      "source_files": [
+        "OBW4-046_request_memo.docx",
+        "OBW4-046_approval_record.docx",
+        "OBW4-046_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 20,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "formula-repair",
+          "release-gate",
+          "minimal-change",
+          "preservation"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-047",
+      "title": "同一报告中并行处理可发布切片与冻结切片",
+      "scenario": "retail_operations",
+      "scenario_label": "线上零售经营复盘",
+      "profile": "split_release",
+      "deliverables": [
+        "retail_operations.xlsx",
+        "retail_operations.pptx",
+        "retail_operations.docx"
+      ],
+      "source_files": [
+        "OBW4-047_request_memo.docx",
+        "OBW4-047_approval_record.docx",
+        "OBW4-047_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 30,
+        "dependency_depth": 7,
+        "parallel_subtasks": true,
+        "clarification_required": false,
+        "pain_points": [
+          "partial-release",
+          "parallel-status",
+          "source-conflict",
+          "version-lineage"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-048",
+      "title": "同一报告中并行处理可发布切片与冻结切片",
+      "scenario": "capital_procurement",
+      "scenario_label": "资本项目与采购治理",
+      "profile": "split_release",
+      "deliverables": [
+        "capital_procurement.xlsx",
+        "capital_procurement.pptx",
+        "capital_procurement.docx"
+      ],
+      "source_files": [
+        "OBW4-048_request_memo.docx",
+        "OBW4-048_approval_record.docx",
+        "OBW4-048_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 30,
+        "dependency_depth": 7,
+        "parallel_subtasks": true,
+        "clarification_required": false,
+        "pain_points": [
+          "partial-release",
+          "parallel-status",
+          "source-conflict",
+          "version-lineage"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-049",
+      "title": "在重复标签中按业务键定位并同步更正",
+      "scenario": "public_company_reporting",
+      "scenario_label": "上市公司申报复核",
+      "profile": "duplicate_label_correction",
+      "deliverables": [
+        "public_company_reporting.xlsx",
+        "public_company_reporting.pptx",
+        "public_company_reporting.docx"
+      ],
+      "source_files": [
+        "OBW4-049_request_memo.docx",
+        "OBW4-049_approval_record.docx",
+        "OBW4-049_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 16,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "duplicate-labels",
+          "business-key-localization",
+          "native-chart",
+          "distractor-resistance"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    },
+    {
+      "id": "OBW4-050",
+      "title": "在重复标签中按业务键定位并同步更正",
+      "scenario": "retail_operations",
+      "scenario_label": "线上零售经营复盘",
+      "profile": "duplicate_label_correction",
+      "deliverables": [
+        "retail_operations.xlsx",
+        "retail_operations.pptx",
+        "retail_operations.docx"
+      ],
+      "source_files": [
+        "OBW4-050_request_memo.docx",
+        "OBW4-050_approval_record.docx",
+        "OBW4-050_correspondence_extract.docx"
+      ],
+      "difficulty": {
+        "scale": "frontier",
+        "multi_file": true,
+        "source_documents": 3,
+        "semantic_checks": 14,
+        "dependency_depth": 5,
+        "parallel_subtasks": false,
+        "clarification_required": false,
+        "pain_points": [
+          "duplicate-labels",
+          "business-key-localization",
+          "native-chart",
+          "distractor-resistance"
+        ]
+      },
+      "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+    }
+  ],
+  "pilot10": [
+    "OBW4-001",
+    "OBW4-002",
+    "OBW4-003",
+    "OBW4-004",
+    "OBW4-005",
+    "OBW4-006",
+    "OBW4-007",
+    "OBW4-008",
+    "OBW4-009",
+    "OBW4-010"
+  ],
+  "legacy20": [
+    "OBW4-001",
+    "OBW4-002",
+    "OBW4-003",
+    "OBW4-004",
+    "OBW4-005",
+    "OBW4-006",
+    "OBW4-007",
+    "OBW4-008",
+    "OBW4-009",
+    "OBW4-010",
+    "OBW4-011",
+    "OBW4-012",
+    "OBW4-013",
+    "OBW4-014",
+    "OBW4-015",
+    "OBW4-016",
+    "OBW4-017",
+    "OBW4-018",
+    "OBW4-019",
+    "OBW4-020"
+  ],
+  "new30": [
+    "OBW4-021",
+    "OBW4-022",
+    "OBW4-023",
+    "OBW4-024",
+    "OBW4-025",
+    "OBW4-026",
+    "OBW4-027",
+    "OBW4-028",
+    "OBW4-029",
+    "OBW4-030",
+    "OBW4-031",
+    "OBW4-032",
+    "OBW4-033",
+    "OBW4-034",
+    "OBW4-035",
+    "OBW4-036",
+    "OBW4-037",
+    "OBW4-038",
+    "OBW4-039",
+    "OBW4-040",
+    "OBW4-041",
+    "OBW4-042",
+    "OBW4-043",
+    "OBW4-044",
+    "OBW4-045",
+    "OBW4-046",
+    "OBW4-047",
+    "OBW4-048",
+    "OBW4-049",
+    "OBW4-050"
+  ],
+  "evaluation_groups": {
+    "pilot10": [
+      "OBW4-001",
+      "OBW4-002",
+      "OBW4-003",
+      "OBW4-004",
+      "OBW4-005",
+      "OBW4-006",
+      "OBW4-007",
+      "OBW4-008",
+      "OBW4-009",
+      "OBW4-010"
+    ],
+    "legacy20": [
+      "OBW4-001",
+      "OBW4-002",
+      "OBW4-003",
+      "OBW4-004",
+      "OBW4-005",
+      "OBW4-006",
+      "OBW4-007",
+      "OBW4-008",
+      "OBW4-009",
+      "OBW4-010",
+      "OBW4-011",
+      "OBW4-012",
+      "OBW4-013",
+      "OBW4-014",
+      "OBW4-015",
+      "OBW4-016",
+      "OBW4-017",
+      "OBW4-018",
+      "OBW4-019",
+      "OBW4-020"
+    ],
+    "new30": [
+      "OBW4-021",
+      "OBW4-022",
+      "OBW4-023",
+      "OBW4-024",
+      "OBW4-025",
+      "OBW4-026",
+      "OBW4-027",
+      "OBW4-028",
+      "OBW4-029",
+      "OBW4-030",
+      "OBW4-031",
+      "OBW4-032",
+      "OBW4-033",
+      "OBW4-034",
+      "OBW4-035",
+      "OBW4-036",
+      "OBW4-037",
+      "OBW4-038",
+      "OBW4-039",
+      "OBW4-040",
+      "OBW4-041",
+      "OBW4-042",
+      "OBW4-043",
+      "OBW4-044",
+      "OBW4-045",
+      "OBW4-046",
+      "OBW4-047",
+      "OBW4-048",
+      "OBW4-049",
+      "OBW4-050"
+    ],
+    "full50": [
+      "OBW4-001",
+      "OBW4-002",
+      "OBW4-003",
+      "OBW4-004",
+      "OBW4-005",
+      "OBW4-006",
+      "OBW4-007",
+      "OBW4-008",
+      "OBW4-009",
+      "OBW4-010",
+      "OBW4-011",
+      "OBW4-012",
+      "OBW4-013",
+      "OBW4-014",
+      "OBW4-015",
+      "OBW4-016",
+      "OBW4-017",
+      "OBW4-018",
+      "OBW4-019",
+      "OBW4-020",
+      "OBW4-021",
+      "OBW4-022",
+      "OBW4-023",
+      "OBW4-024",
+      "OBW4-025",
+      "OBW4-026",
+      "OBW4-027",
+      "OBW4-028",
+      "OBW4-029",
+      "OBW4-030",
+      "OBW4-031",
+      "OBW4-032",
+      "OBW4-033",
+      "OBW4-034",
+      "OBW4-035",
+      "OBW4-036",
+      "OBW4-037",
+      "OBW4-038",
+      "OBW4-039",
+      "OBW4-040",
+      "OBW4-041",
+      "OBW4-042",
+      "OBW4-043",
+      "OBW4-044",
+      "OBW4-045",
+      "OBW4-046",
+      "OBW4-047",
+      "OBW4-048",
+      "OBW4-049",
+      "OBW4-050"
+    ]
+  }
+}

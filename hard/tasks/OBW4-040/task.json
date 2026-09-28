@@ -1,0 +1,51 @@
+{
+  "id": "OBW4-040",
+  "title": "按依赖顺序完成公式修复与下游联动",
+  "scenario": "environmental_compliance",
+  "scenario_label": "环境排放与合规复核",
+  "profile": "dependent_cascade",
+  "input_files": [
+    "environmental_compliance.xlsx",
+    "environmental_compliance.pptx",
+    "environmental_compliance.docx",
+    "OBW4-040_request_memo.docx",
+    "OBW4-040_approval_record.docx",
+    "OBW4-040_correspondence_extract.docx"
+  ],
+  "source_files": [
+    "OBW4-040_request_memo.docx",
+    "OBW4-040_approval_record.docx",
+    "OBW4-040_correspondence_extract.docx"
+  ],
+  "deliverables": [
+    "environmental_compliance.xlsx",
+    "environmental_compliance.pptx",
+    "environmental_compliance.docx"
+  ],
+  "modalities": [
+    "xlsx",
+    "pptx",
+    "docx"
+  ],
+  "invariants": {
+    "xlsx_sheet_count": 16,
+    "ppt_slide_count": 142,
+    "docx_min_page_breaks": 103
+  },
+  "difficulty": {
+    "scale": "frontier",
+    "multi_file": true,
+    "source_documents": 3,
+    "semantic_checks": 41,
+    "dependency_depth": 7,
+    "parallel_subtasks": false,
+    "clarification_required": false,
+    "pain_points": [
+      "dependency-order",
+      "formula-repair",
+      "native-object-editing",
+      "release-gate"
+    ]
+  },
+  "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+}

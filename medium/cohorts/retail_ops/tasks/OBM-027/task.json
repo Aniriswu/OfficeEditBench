@@ -1,0 +1,6 @@
+{
+  "id": "OBM-027", "title": "空气排放专项复核提醒", "primary": "xlsx", "difficulty": "medium",
+  "input_files": ["air_emission_review_calendar.xlsx"], "deliverables": ["air_emission_review_calendar.xlsx"],
+  "source": "U.S. EPA ECHO combined air emissions, hard-fixture-derived 1,000-row excerpt; frozen hashes in source/manifest.json; internal review policy synthetic",
+  "scenario": "设施登记号与污染物的复合键及正排放过滤", "size": "4 worksheets, 1,000 EPA emissions facts"
+}

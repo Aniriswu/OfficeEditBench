@@ -1,0 +1,20 @@
+{
+  "positive": {
+    "count": 50,
+    "passed": 50,
+    "average_score": 100.0,
+    "unexpected": []
+  },
+  "baseline": {
+    "count": 50,
+    "passed": 0,
+    "average_score": 29.8,
+    "unexpected": []
+  },
+  "collateral_mutant": {
+    "count": 50,
+    "passed": 0,
+    "average_score": 90.0,
+    "unexpected": []
+  }
+}

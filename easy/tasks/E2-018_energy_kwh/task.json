@@ -1,0 +1,34 @@
+{
+  "category": "xlsx",
+  "slug": "energy_kwh",
+  "title": "修正图表用电量单位",
+  "instruction": "Conversion 页的 ChartTotalKWh 三行目前直接引用 MWh。请让每行公式把本行 MWh 乘以 1,000；原始 State_Monthly 不动。",
+  "edits": [
+    {
+      "sheet": "Conversion",
+      "address": "D5",
+      "value": "=C5*1000",
+      "kind": "formula"
+    },
+    {
+      "sheet": "Conversion",
+      "address": "D6",
+      "value": "=C6*1000",
+      "kind": "formula"
+    },
+    {
+      "sheet": "Conversion",
+      "address": "D7",
+      "value": "=C7*1000",
+      "kind": "formula"
+    }
+  ],
+  "language": "zh",
+  "id": "E2-018_energy_kwh",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "OBM-018",
+  "source_file": "state_energy_conversion.xlsx",
+  "input_sha256": "ab227d1bcdf6cba106cdecbb9944e889e475603e7a54e8871ec61d924bbc619d"
+}

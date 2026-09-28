@@ -1,0 +1,18 @@
+{
+  "id": "OBM-048",
+  "title": "从源工作簿同步两州电量",
+  "modality": "pptx+xlsx",
+  "inputs": [
+    "energy_source.xlsx",
+    "state_energy_brief.pptx"
+  ],
+  "deliverables": [
+    "state_energy_brief.pptx"
+  ],
+  "source": "EIA_E+SYN",
+  "metrics": {
+    "ca": 17741159,
+    "ny": 11351461,
+    "month": "2024-02"
+  }
+}

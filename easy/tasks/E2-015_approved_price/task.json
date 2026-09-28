@@ -1,0 +1,22 @@
+{
+  "category": "xlsx",
+  "slug": "approved_price",
+  "title": "录入已批准商品价格",
+  "instruction": "Approval_Record 确认商品 85123A 的批准价为 £3.35。请更新 Price_Approval 中该商品的批准价，历史交易价格不动。",
+  "edits": [
+    {
+      "sheet": "Price_Approval",
+      "address": "B5",
+      "value": 3.35,
+      "kind": "value"
+    }
+  ],
+  "language": "zh",
+  "id": "E2-015_approved_price",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "OBM-012",
+  "source_file": "price_exception_review.xlsx",
+  "input_sha256": "5675cca3af2b0820c221ef1c2deece76ba113cc900e2e782026f9466aa48e3de"
+}

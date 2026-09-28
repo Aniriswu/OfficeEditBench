@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "deck_035",
+  "title": "完善准点服务复核说明文字",
+  "instruction": "第 3 页准点定义要改为便于朗读的文字，阈值含义不变。请把“到港延误 <15 分钟计为准点。”改为“到港延误少于 15 分钟计为准点。”，保留原文本框和版式。",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 3,
+      "old": "到港延误 <15 分钟计为准点。",
+      "new": "到港延误少于 15 分钟计为准点。",
+      "exact": false
+    }
+  ],
+  "language": "zh",
+  "id": "E2-031_deck_035",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "OBM-035",
+  "source_file": "flight_quality_brief.pptx",
+  "input_sha256": "7efc6c8fe805935e5a77ff8b4894cefbcf93b26065b88788057da734c6614df4"
+}

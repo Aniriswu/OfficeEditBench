@@ -1,0 +1,16 @@
+{
+  "id": "OBM-050",
+  "title": "机构完成率与被抑制值",
+  "primary": "pptx",
+  "difficulty": "medium",
+  "input_files": [
+    "institution_brief.pptx",
+    "institution_source.xlsx"
+  ],
+  "deliverables": [
+    "institution_brief.pptx"
+  ],
+  "source": "ED_C+SYN",
+  "scenario": "pptx+xlsx",
+  "status": "ready"
+}

@@ -1,0 +1,22 @@
+{
+  "category": "xlsx",
+  "slug": "fx_assumption",
+  "title": "Update an exchange-rate assumption",
+  "instruction": "Finance has approved a CNY/USD rate of 7.00 for this version. Update only the assumption value and keep the Summary formulas linked to it.",
+  "edits": [
+    {
+      "sheet": "Assumptions",
+      "address": "B3",
+      "value": 7.0,
+      "kind": "value"
+    }
+  ],
+  "language": "en",
+  "id": "E2-004_fx_assumption",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "005_xlsx_update_assumption",
+  "source_file": "input.xlsx",
+  "input_sha256": "ad1dd697f240d55dd59f6fe51f9bdf2418d92be0a1dffc0c559c998b7f597614"
+}

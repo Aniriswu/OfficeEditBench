@@ -1,0 +1,46 @@
+{
+  "id": "OBM-025",
+  "type": "generic",
+  "file": "latest_available_gdp.xlsx",
+  "targets": [
+    {
+      "sheet": "Brief_Extract",
+      "cell": "B5",
+      "expected": 2022,
+      "formula_required": true
+    },
+    {
+      "sheet": "Brief_Extract",
+      "cell": "B6",
+      "expected": 2022,
+      "formula_required": true
+    },
+    {
+      "sheet": "Brief_Extract",
+      "cell": "B7",
+      "expected": 2024,
+      "formula_required": true
+    }
+  ],
+  "dependents": [
+    {
+      "sheet": "Brief_Extract",
+      "cell": "C5",
+      "expected": 23737634644.3994,
+      "formula_required": true
+    },
+    {
+      "sheet": "Brief_Extract",
+      "cell": "C6",
+      "expected": 6910000000,
+      "formula_required": true
+    },
+    {
+      "sheet": "Brief_Extract",
+      "cell": "C7",
+      "expected": 2185821610689.31,
+      "formula_required": true
+    }
+  ],
+  "source_sample_sha256": "8e99adc3a3c38170c57af3eaae67527169515d9d636d88eef71bf5801af9c116"
+}

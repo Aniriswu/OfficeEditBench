@@ -1,0 +1,15 @@
+{
+  "id": "OBM-068",
+  "title": "社区服务双语通知",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "社区服务",
+  "input_files": [
+    "bilingual_notice.docx"
+  ],
+  "deliverables": [
+    "bilingual_notice.docx"
+  ],
+  "source": "原创合成双语公众通知及示例报名链接",
+  "size": "7 页 Word 工作材料"
+}

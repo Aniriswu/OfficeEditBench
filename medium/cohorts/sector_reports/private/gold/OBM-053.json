@@ -1,0 +1,38 @@
+{
+  "id": "OBM-053",
+  "file": "flight_quality.pptx",
+  "source_doc": "flight_quality_note.docx",
+  "type": "pptx",
+  "targets": [
+    {
+      "kind": "text",
+      "slide": 2,
+      "shape": 5,
+      "old": "晚点 8 条 / 12 条样本\n准点 4 条；取消 4 条",
+      "expected": "晚点 4 条 / 12 条样本\n准点 4 条；取消 4 条"
+    },
+    {
+      "kind": "text",
+      "slide": 3,
+      "shape": 5,
+      "old": "到达晚点 16 分钟及以上记为晚点。\n取消航班单独列示。",
+      "expected": "到达晚点 15 分钟及以上记为晚点。\n取消航班单独列示。"
+    },
+    {
+      "kind": "text",
+      "slide": 7,
+      "shape": 4,
+      "old": "晚点 8 条；准点 4 条；取消 4 条。",
+      "expected": "晚点 4 条；准点 4 条；取消 4 条。"
+    },
+    {
+      "kind": "chart",
+      "slide": 7,
+      "shape": 8,
+      "series": 0,
+      "point": 0,
+      "old": 8.0,
+      "expected": 4.0
+    }
+  ]
+}

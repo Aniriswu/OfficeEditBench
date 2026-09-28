@@ -1,0 +1,14 @@
+{
+  "id": "OBM-012",
+  "type": "approved_price",
+  "file": "price_exception_review.xlsx",
+  "sheet": "Price_Approval",
+  "target": "B5",
+  "approved_price": 3.35,
+  "dependent": {
+    "sheet": "Audit",
+    "cell": "E5",
+    "expected": 0.8
+  },
+  "source_sample_sha256": "be68e2c248a6f126d575a7db9b90acc9a8789b83befb212bd0f2bd5d61bd688b"
+}

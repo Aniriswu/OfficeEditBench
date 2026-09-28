@@ -1,0 +1,13 @@
+{
+  "id": "OBM-037",
+  "title": "一月电力签发值、图与备注",
+  "modality": "pptx",
+  "inputs": [
+    "energy_monthly.pptx"
+  ],
+  "deliverables": [
+    "energy_monthly.pptx"
+  ],
+  "source": "EIA_E+SYN",
+  "metrics": {}
+}

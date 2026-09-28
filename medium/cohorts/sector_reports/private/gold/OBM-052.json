@@ -1,0 +1,42 @@
+{
+  "id": "OBM-052",
+  "file": "renewal_committee.pptx",
+  "source_doc": "renewal_memo.docx",
+  "type": "pptx",
+  "targets": [
+    {
+      "kind": "text",
+      "slide": 2,
+      "shape": 5,
+      "old": "C-0042：待批，到期 2026-12-31\nC-0108：讨论中，原到期 2026-12-31",
+      "expected": "C-0042：已续约，到期 2027-06-30\nC-0108：不续约，原到期 2026-12-31"
+    },
+    {
+      "kind": "table",
+      "slide": 5,
+      "shape": 8,
+      "row": 1,
+      "col": 1,
+      "old": "待批",
+      "expected": "已续约"
+    },
+    {
+      "kind": "table",
+      "slide": 5,
+      "shape": 8,
+      "row": 1,
+      "col": 2,
+      "old": "2026-12-31",
+      "expected": "2027-06-30"
+    },
+    {
+      "kind": "table",
+      "slide": 5,
+      "shape": 8,
+      "row": 2,
+      "col": 1,
+      "old": "讨论中",
+      "expected": "不续约"
+    }
+  ]
+}

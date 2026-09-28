@@ -1,0 +1,51 @@
+{
+  "id": "OBW4-044",
+  "title": "审批范围不完整时先澄清再执行最小修改",
+  "scenario": "environmental_compliance",
+  "scenario_label": "环境排放与合规复核",
+  "profile": "scoped_clarification",
+  "input_files": [
+    "environmental_compliance.xlsx",
+    "environmental_compliance.pptx",
+    "environmental_compliance.docx",
+    "OBW4-044_request_memo.docx",
+    "OBW4-044_approval_record.docx",
+    "OBW4-044_correspondence_extract.docx"
+  ],
+  "source_files": [
+    "OBW4-044_request_memo.docx",
+    "OBW4-044_approval_record.docx",
+    "OBW4-044_correspondence_extract.docx"
+  ],
+  "deliverables": [
+    "environmental_compliance.xlsx",
+    "environmental_compliance.pptx",
+    "environmental_compliance.docx"
+  ],
+  "modalities": [
+    "xlsx",
+    "pptx",
+    "docx"
+  ],
+  "invariants": {
+    "xlsx_sheet_count": 16,
+    "ppt_slide_count": 142,
+    "docx_min_page_breaks": 103
+  },
+  "difficulty": {
+    "scale": "frontier",
+    "multi_file": true,
+    "source_documents": 3,
+    "semantic_checks": 15,
+    "dependency_depth": 5,
+    "parallel_subtasks": false,
+    "clarification_required": true,
+    "pain_points": [
+      "clarification",
+      "no-premature-edit",
+      "scope-boundary",
+      "post-clarification-execution"
+    ]
+  },
+  "evaluation_protocol": "first-attempt-strict-with-partial-scores"
+}

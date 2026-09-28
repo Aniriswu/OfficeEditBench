@@ -1,0 +1,6 @@
+{
+  "id": "OBM-023", "title": "航司内部展示名合并", "primary": "xlsx", "difficulty": "medium",
+  "input_files": ["carrier_alias_summary.xlsx"], "deliverables": ["carrier_alias_summary.xlsx"],
+  "source": "nycflights13 2013 NYC flights CC0 R package, derived from BTS; internal display-name aliases synthetic; snapshot and hashes in source/manifest.json",
+  "scenario": "跨展示名按稳定业务代码聚合真实航班", "size": "4 worksheets, 1,500 real flight records"
+}

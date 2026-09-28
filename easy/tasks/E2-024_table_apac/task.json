@@ -1,0 +1,25 @@
+{
+  "category": "pptx",
+  "slug": "table_apac",
+  "title": "Update one APAC table value",
+  "instruction": "The regional lead confirms APAC's Q2 value is 128 in the editable table on slide 4. Change only that table cell and keep the table editable.",
+  "edits": [
+    {
+      "kind": "table",
+      "slide": 4,
+      "shape": "performance_table",
+      "row": 3,
+      "col": 2,
+      "old": "118",
+      "new": "128"
+    }
+  ],
+  "language": "en",
+  "id": "E2-024_table_apac",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "030_ppt_table_cell",
+  "source_file": "input.pptx",
+  "input_sha256": "5410a9363e4e7fb06dd73df91e741d2d363463df4f2c3d49068a70a42c5f3825"
+}

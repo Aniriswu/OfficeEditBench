@@ -1,0 +1,13 @@
+{
+  "id": "OBM-039",
+  "title": "两所机构完成率与脚注",
+  "modality": "pptx",
+  "inputs": [
+    "institution_comparison.pptx"
+  ],
+  "deliverables": [
+    "institution_comparison.pptx"
+  ],
+  "source": "ED_C+SYN",
+  "metrics": {}
+}

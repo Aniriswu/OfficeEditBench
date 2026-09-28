@@ -1,0 +1,332 @@
+{
+  "task_id": "OBW4-047",
+  "operations": [
+    {
+      "type": "xlsx_cell",
+      "sheet": "Trend_Analysis",
+      "cell": "B5",
+      "value": 44075.0,
+      "description": "将 France 的批准 Actual 更新为审批材料推导值"
+    },
+    {
+      "type": "ppt_chart_point",
+      "slide": 33,
+      "shape": "trend_chart_33",
+      "series": 0,
+      "point": 1,
+      "value": 44075.0,
+      "description": "将原生图表中 France 对应数据点更新为批准值"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 33,
+      "text": "Approved actual for France reconciled to Trend_Analysis and confirmed by Commercial Operations.",
+      "description": "追加审阅备注",
+      "match": "contains_all",
+      "required_terms": [
+        "France",
+        "Trend_Analysis",
+        "Commercial Operations"
+      ]
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 117,
+      "shape": "summary_table_117",
+      "row": 2,
+      "col": 2,
+      "text": "13,758.8",
+      "description": "更新第二条业务切片实际值"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 117,
+      "shape": "summary_table_117",
+      "row": 2,
+      "col": 3,
+      "text": "1,445",
+      "description": "更新对应差异"
+    },
+    {
+      "type": "ppt_table_cell",
+      "slide": 117,
+      "shape": "summary_table_117",
+      "row": 2,
+      "col": 4,
+      "text": "Commercial Operations",
+      "description": "更新责任人"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 117,
+      "text": "Commercial Operations confirmed the adjustment table after reconciliation to the governed workbook.",
+      "description": "追加讲者备注",
+      "match": "contains_all",
+      "required_terms": [
+        "Commercial Operations",
+        "reconciliation",
+        "workbook"
+      ]
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Dashboard",
+      "cell": "B10",
+      "value": "2026.11-C3A3",
+      "description": "更新部分发布版本"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Assumptions",
+      "cell": "B5",
+      "value": "2026.11-C3A3",
+      "description": "同步部分发布版本"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Control_Checks",
+      "cell": "F3",
+      "value": "Partial hold",
+      "description": "标记并行部分冻结"
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Control_Checks",
+      "cell": "H3",
+      "value": "Approved slice may proceed; unresolved slice remains blocked by source conflict",
+      "description": "记录拆分发布控制",
+      "match": "contains_all",
+      "required_terms": [
+        "Approved slice",
+        "unresolved slice",
+        "blocked"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-047-Issue_Log-approved-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "E",
+      "field": "Observation",
+      "value": "Approved slice France reconciles to 44,075",
+      "description": "在Issue_Log追加approved-slice记录并填写Observation",
+      "match": "contains_all",
+      "required_terms": [
+        "France",
+        "44,075",
+        "Approved slice"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-047-Issue_Log-approved-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "F",
+      "field": "Decision",
+      "value": "Release the approved slice with native chart and table updates",
+      "description": "在Issue_Log追加approved-slice记录并填写Decision",
+      "match": "contains_all",
+      "required_terms": [
+        "Release",
+        "approved slice",
+        "chart"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-047-Issue_Log-approved-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "G",
+      "field": "Owner",
+      "value": "Commercial Operations",
+      "description": "在Issue_Log追加approved-slice记录并填写Owner"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-047-Issue_Log-approved-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "H",
+      "field": "Status",
+      "value": "Closed",
+      "description": "在Issue_Log追加approved-slice记录并填写Status"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-047-Issue_Log-blocked-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "E",
+      "field": "Observation",
+      "value": "Adjacent business slice has an unresolved source conflict above tolerance",
+      "description": "在Issue_Log追加blocked-slice记录并填写Observation",
+      "match": "contains_all",
+      "required_terms": [
+        "Adjacent",
+        "unresolved",
+        "source conflict"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-047-Issue_Log-blocked-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "F",
+      "field": "Decision",
+      "value": "Keep the adjacent slice on hold and exclude it from released commentary",
+      "description": "在Issue_Log追加blocked-slice记录并填写Decision",
+      "match": "contains_all",
+      "required_terms": [
+        "on hold",
+        "exclude",
+        "commentary"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-047-Issue_Log-blocked-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "G",
+      "field": "Owner",
+      "value": "Commercial Operations",
+      "description": "在Issue_Log追加blocked-slice记录并填写Owner"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-047-Issue_Log-blocked-slice",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "H",
+      "field": "Status",
+      "value": "Open",
+      "description": "在Issue_Log追加blocked-slice记录并填写Status"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-047-Change_Log-partial-release",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "D",
+      "field": "Change summary",
+      "value": "Released approved France slice and retained the adjacent slice on hold",
+      "description": "在Change_Log追加partial-release记录并填写Change summary",
+      "match": "contains_all",
+      "required_terms": [
+        "France",
+        "released",
+        "on hold"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-047-Change_Log-partial-release",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "G",
+      "field": "Version",
+      "value": "2026.11-C3A3",
+      "description": "在Change_Log追加partial-release记录并填写Version"
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 2,
+      "shape": "status_box",
+      "text": "PARTIAL RELEASE; ADJACENT SLICE ON HOLD",
+      "description": "更新演示状态",
+      "match": "contains_all",
+      "required_terms": [
+        "PARTIAL RELEASE",
+        "ON HOLD"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 2,
+      "shape": "decision_callout",
+      "text": "Release France; retain the adjacent slice on hold pending source-owner evidence.",
+      "description": "更新决策请求",
+      "match": "contains_all",
+      "required_terms": [
+        "France",
+        "on hold",
+        "source"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 128,
+      "shape": "version_tag",
+      "text": "2026.11-C3A3",
+      "description": "更新末页版本"
+    },
+    {
+      "type": "ppt_global_shape_text",
+      "shape": "footer",
+      "text": "Internal management review | 2026-11 | 2026.11-C3A3",
+      "description": "统一演示页脚"
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 128,
+      "text": "Partial release 2026.11-C3A3: France approved; adjacent slice remains on hold under Commercial Operations.",
+      "description": "记录版本滚动",
+      "match": "contains_all",
+      "required_terms": [
+        "2026.11-C3A3",
+        "Commercial Operations"
+      ]
+    },
+    {
+      "type": "docx_replace",
+      "old": "Version 2026.09-R1",
+      "new": "Version 2026.11-C3A3",
+      "count": 1,
+      "description": "更新报告版本"
+    },
+    {
+      "type": "docx_replace",
+      "old": "working draft",
+      "new": "partial release; adjacent slice on hold",
+      "count": 1,
+      "description": "更新报告状态",
+      "match": "contains_all",
+      "required_terms": [
+        "partial",
+        "release;"
+      ]
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Source_Register",
+      "cell": "F2",
+      "value": "Governed public source with split release control; France approved and adjacent slice unresolved",
+      "description": "更新来源用途说明",
+      "match": "contains_all",
+      "required_terms": [
+        "governed",
+        "source"
+      ]
+    },
+    {
+      "type": "ppt_global_shape_text",
+      "shape": "source_line",
+      "text": "Governed source: online-retail public-data fixture; see workbook Source_Register",
+      "description": "统一演示来源行"
+    }
+  ]
+}

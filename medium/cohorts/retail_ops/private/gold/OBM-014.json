@@ -1,0 +1,57 @@
+{
+  "id": "OBM-014",
+  "type": "generic",
+  "file": "contract_expiry_review.xlsx",
+  "targets": [
+    {
+      "sheet": "Alerts",
+      "cell": "E5",
+      "expected": "Review",
+      "formula_required": true
+    },
+    {
+      "sheet": "Alerts",
+      "cell": "E6",
+      "expected": "Review",
+      "formula_required": true
+    },
+    {
+      "sheet": "Alerts",
+      "cell": "E7",
+      "expected": "",
+      "formula_required": true
+    },
+    {
+      "sheet": "Alerts",
+      "cell": "E8",
+      "expected": "",
+      "formula_required": true
+    },
+    {
+      "sheet": "Alerts",
+      "cell": "E9",
+      "expected": "",
+      "formula_required": true
+    },
+    {
+      "sheet": "Alerts",
+      "cell": "E10",
+      "expected": "Review",
+      "formula_required": true
+    },
+    {
+      "sheet": "Alerts",
+      "cell": "E11",
+      "expected": "",
+      "formula_required": true
+    },
+    {
+      "sheet": "Alerts",
+      "cell": "E12",
+      "expected": "Review",
+      "formula_required": true
+    }
+  ],
+  "dependents": [],
+  "source_sample_sha256": null
+}

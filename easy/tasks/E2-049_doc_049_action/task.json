@@ -1,0 +1,22 @@
+{
+  "category": "docx",
+  "slug": "doc_049_action",
+  "title": "Update a contract handoff action",
+  "instruction": "The contracts manager must attach the signed schedule to the execution copy. In the Action paragraph, change 'approved schedule' to 'signed schedule' without changing the payment terms.",
+  "edits": [
+    {
+      "kind": "paragraph",
+      "index": 7,
+      "old": "Owner: Contracts manager. Next step: attach the approved schedule to the execution copy.",
+      "new": "Owner: Contracts manager. Next step: attach the signed schedule to the execution copy."
+    }
+  ],
+  "language": "en",
+  "id": "E2-049_doc_049_action",
+  "difficulty": "easy",
+  "input_file": "input.docx",
+  "output_file": "edited.docx",
+  "source_task": "fixtures",
+  "source_file": "docx_49.docx",
+  "input_sha256": "8de2c45c1f61219e522fb82d16763bbda07aee226ffce5d87275758a58ce4d04"
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "task_id": "E2-001_order_date",
+    "passed": false,
+    "score": 30,
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": false,
+        "detail": "Data!B2: 期望 '2025-01-03'，实际 '2025-01-03'"
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ]
+  },
+  {
+    "task_id": "E2-002_missing_revenue",
+    "passed": false,
+    "score": 30,
+    "checks": [
+      {
+        "name": "可读的交付文件",
+        "passed": true,
+        "detail": "edited.xlsx"
+      },
+      {
+        "name": "工作簿结构保持",
+        "passed": true,
+        "detail": "工作表、隐藏项、合并区域、冻结窗格及原生图表数量"
+      },
+      {
+        "name": "目标修改正确且类型适当",
+        "passed": false,
+        "detail": "Data!G4: 期望 '=E4*F4'，实际 7000"
+      },
+      {
+        "name": "非目标单元格保持",
+        "passed": true,
+        "detail": ""
+      }
+    ]
+  }
+]

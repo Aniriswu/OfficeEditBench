@@ -1,0 +1,15 @@
+{
+  "id": "OBM-060",
+  "title": "季度财务管理报告",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "财务报告",
+  "input_files": [
+    "management_financial_review.docx"
+  ],
+  "deliverables": [
+    "management_financial_review.docx"
+  ],
+  "source": "SEC XBRL 冻结摘录；管理报告文本为原创",
+  "size": "7 页 Word 工作材料"
+}

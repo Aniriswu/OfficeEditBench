@@ -1,0 +1,21 @@
+{
+  "id": "OBM-060",
+  "file": "management_financial_review.docx",
+  "type": "docx",
+  "targets": [
+    {
+      "index": 14,
+      "style_expected": "Heading 2",
+      "style_old": "Normal",
+      "expected": "研发费用复核",
+      "old": "研发费用复核"
+    },
+    {
+      "index": 26,
+      "style_expected": "Heading 2",
+      "style_old": "Normal",
+      "expected": "营运资本观察",
+      "old": "营运资本观察"
+    }
+  ]
+}

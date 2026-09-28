@@ -1,0 +1,16 @@
+{
+  "id": "OBM-051",
+  "title": "培训流程与议程同步",
+  "primary": "pptx",
+  "difficulty": "medium",
+  "scenario": "培训流程与议程同步",
+  "input_files": [
+    "training.pptx",
+    "training_manual.docx"
+  ],
+  "deliverables": [
+    "training.pptx"
+  ],
+  "source": "原创合成培训或合同材料；未复用外部文件正文",
+  "size": "15 页 PPT + 6 页 Word 来源材料"
+}

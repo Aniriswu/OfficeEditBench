@@ -1,0 +1,11 @@
+{
+  "id": "OBM-015",
+  "title": "供应商报价可比性核对",
+  "primary": "xlsx",
+  "difficulty": "medium",
+  "input_files": ["supplier_quote_comparison.xlsx"],
+  "deliverables": ["supplier_quote_comparison.xlsx"],
+  "source": "SYN: 原创合成供应商和报价台账；未使用 GSA 合同记录",
+  "scenario": "按品类排除不应参与比价的报价",
+  "size": "4 worksheets, 900 synthetic quote records"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "OBM-056",
+  "file": "completion_outcomes.docx",
+  "type": "docx",
+  "targets": [
+    {
+      "index": 4,
+      "expected": "比较说明：Alabama A & M University 的 C150_4 为 28.74%，不能证明项目效果。",
+      "old": "比较说明：Alabama A & M University 的 C150_4 为 29.62%，不能证明项目效果。",
+      "key": "summary"
+    },
+    {
+      "index": 14,
+      "expected": "指标定义：C150_4 表示 150% 标准时间内完成率。",
+      "old": "指标定义：C150_4 表示 200% 标准时间内完成率。",
+      "key": "definition"
+    },
+    {
+      "table": 0,
+      "row": 1,
+      "col": 2,
+      "expected": "28.74%",
+      "old": "29.62%"
+    }
+  ]
+}

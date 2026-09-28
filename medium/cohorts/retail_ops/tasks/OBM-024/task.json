@@ -1,0 +1,6 @@
+{
+  "id": "OBM-024", "title": "年度 GDP 同比增长率补齐", "primary": "xlsx", "difficulty": "medium",
+  "input_files": ["gdp_growth_review.xlsx"], "deliverables": ["gdp_growth_review.xlsx"],
+  "source": "World Bank Indicators API, NY.GDP.MKTP.CD, 2015–2024 snapshot downloaded 2026-09-23; CC BY 4.0; frozen hashes in source/manifest.json",
+  "scenario": "相邻年份同比及缺失年份不可比", "size": "4 worksheets, 1,000 country-year records"
+}

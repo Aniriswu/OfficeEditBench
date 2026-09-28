@@ -1,0 +1,226 @@
+{
+  "task_id": "OBW4-031",
+  "operations": [
+    {
+      "type": "ppt_chart_title",
+      "slide": 33,
+      "shape": "trend_chart_33",
+      "text": "Approved actual with governed source evidence",
+      "description": "更新图表标题",
+      "match": "contains_all",
+      "required_terms": [
+        "approved",
+        "governed",
+        "source"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 33,
+      "shape": "slide_title",
+      "text": "线上零售经营复盘: evidence repaired for France",
+      "description": "更新幻灯片标题",
+      "match": "contains_all",
+      "required_terms": [
+        "evidence",
+        "France"
+      ]
+    },
+    {
+      "type": "ppt_shape_text",
+      "slide": 117,
+      "shape": "slide_title",
+      "text": "线上零售经营复盘: evidence lineage confirmed",
+      "description": "更新页标题",
+      "match": "contains_all",
+      "required_terms": [
+        "evidence",
+        "lineage"
+      ]
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 33,
+      "text": "Evidence-only repair: Commercial Operations confirmed governed source lineage for France; no reported value changed.",
+      "description": "追加审阅备注",
+      "match": "contains_all",
+      "required_terms": [
+        "Commercial Operations",
+        "France",
+        "no reported value changed"
+      ]
+    },
+    {
+      "type": "ppt_notes_append",
+      "slide": 117,
+      "text": "Evidence-only repair: Commercial Operations confirmed governed source lineage for France; no reported value changed.",
+      "description": "追加讲者备注",
+      "match": "contains_all",
+      "required_terms": [
+        "Commercial Operations",
+        "France",
+        "no reported value changed"
+      ]
+    },
+    {
+      "type": "xlsx_cell",
+      "sheet": "Source_Register",
+      "cell": "F2",
+      "value": "Governed public source reconciled to approval register; source owner Commercial Operations confirmed lineage",
+      "description": "更新来源用途说明",
+      "match": "contains_all",
+      "required_terms": [
+        "governed",
+        "source"
+      ]
+    },
+    {
+      "type": "ppt_global_shape_text",
+      "shape": "source_line",
+      "text": "Governed source: online-retail public-data fixture; see workbook Source_Register",
+      "description": "统一演示来源行"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-031-Issue_Log-evidence",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "E",
+      "field": "Observation",
+      "value": "Reported value for France is correct but provenance is incomplete",
+      "description": "在Issue_Log追加evidence记录并填写Observation",
+      "match": "contains_all",
+      "required_terms": [
+        "France",
+        "correct",
+        "provenance"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-031-Issue_Log-evidence",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "F",
+      "field": "Decision",
+      "value": "Repair source register, presentation notes and audit trail without changing values",
+      "description": "在Issue_Log追加evidence记录并填写Decision",
+      "match": "contains_all",
+      "required_terms": [
+        "source register",
+        "notes",
+        "without changing values"
+      ]
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-031-Issue_Log-evidence",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "G",
+      "field": "Owner",
+      "value": "Commercial Operations",
+      "description": "在Issue_Log追加evidence记录并填写Owner"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Issue_Log",
+      "record_group": "OBW4-031-Issue_Log-evidence",
+      "key_field": "Issue ID",
+      "key_prefix": "ISS",
+      "column": "H",
+      "field": "Status",
+      "value": "Closed",
+      "description": "在Issue_Log追加evidence记录并填写Status"
+    },
+    {
+      "type": "xlsx_append_log_field",
+      "sheet": "Change_Log",
+      "record_group": "OBW4-031-Change_Log-evidence",
+      "key_field": "Change ID",
+      "key_prefix": "CHG",
+      "column": "D",
+      "field": "Change summary",
+      "value": "Repaired governed evidence for France; reported values unchanged",
+      "description": "在Change_Log追加evidence记录并填写Change summary",
+      "match": "contains_all",
+      "required_terms": [
+        "evidence",
+        "France",
+        "unchanged"
+      ]
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Trend_Analysis",
+      "cell": "B5",
+      "description": "保留未获批准的趋势实际值"
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Dashboard",
+      "cell": "B10",
+      "description": "保持当前发布版本"
+    },
+    {
+      "type": "xlsx_preserve_cell",
+      "sheet": "Assumptions",
+      "cell": "B5",
+      "description": "保持受治理版本假设"
+    },
+    {
+      "type": "ppt_preserve_shape_text",
+      "slide": 2,
+      "shape": "status_box",
+      "text": "READY FOR COMMITTEE REVIEW",
+      "description": "保持演示发布状态不变"
+    },
+    {
+      "type": "ppt_preserve_shape_text",
+      "slide": 128,
+      "shape": "version_tag",
+      "text": "2026.10-R2",
+      "description": "保留末页最后批准版本"
+    },
+    {
+      "type": "docx_preserve_text",
+      "text": "Version 2026.09-R1",
+      "prefix": "Version ",
+      "description": "保留报告版本"
+    },
+    {
+      "type": "docx_replace",
+      "old": "Management evidence book | public data with a synthetic workflow overlay",
+      "new": "Management evidence book | governed source lineage confirmed by Commercial Operations | values unchanged",
+      "count": 1,
+      "description": "更新报告来源口径",
+      "match": "contains_all",
+      "required_terms": [
+        "source lineage",
+        "Commercial Operations",
+        "unchanged"
+      ]
+    },
+    {
+      "type": "docx_control_field",
+      "field": "Review state",
+      "old": "Working draft",
+      "value": "evidence repaired; internal review",
+      "description": "记录证据修复的审阅状态",
+      "match": "contains_all",
+      "required_terms": [
+        "evidence",
+        "review"
+      ]
+    },
+    {
+      "type": "docx_preserve_text",
+      "text": "Publication state: working draft",
+      "prefix": "Publication state:",
+      "description": "保留未批准的发布状态"
+    }
+  ]
+}

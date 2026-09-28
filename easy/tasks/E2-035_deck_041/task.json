@@ -1,0 +1,23 @@
+{
+  "category": "pptx",
+  "slug": "deck_041",
+  "title": "完善合同到期复核说明文字",
+  "instruction": "第 3 页统计口径需说清楚使用的是获批到期日。请把“到期柱按当前批准日期分组。”改为“到期柱按当前获批的到期日分组。”，保留原文本框和版式。",
+  "edits": [
+    {
+      "kind": "text",
+      "slide": 3,
+      "old": "到期柱按当前批准日期分组。",
+      "new": "到期柱按当前获批的到期日分组。",
+      "exact": false
+    }
+  ],
+  "language": "zh",
+  "id": "E2-035_deck_041",
+  "difficulty": "easy",
+  "input_file": "input.pptx",
+  "output_file": "edited.pptx",
+  "source_task": "OBM-041",
+  "source_file": "contract_quarters.pptx",
+  "input_sha256": "093372c99d9adb2f5b5904f3fe88c2a695960ffb94252802ab0879fc6407877d"
+}

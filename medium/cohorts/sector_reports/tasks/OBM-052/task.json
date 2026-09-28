@@ -1,0 +1,16 @@
+{
+  "id": "OBM-052",
+  "title": "续约决定同步到例会表",
+  "primary": "pptx",
+  "difficulty": "medium",
+  "scenario": "续约决定同步到例会表",
+  "input_files": [
+    "renewal_committee.pptx",
+    "renewal_memo.docx"
+  ],
+  "deliverables": [
+    "renewal_committee.pptx"
+  ],
+  "source": "原创合成培训或合同材料；未复用外部文件正文",
+  "size": "13 页 PPT + 6 页 Word 来源材料"
+}

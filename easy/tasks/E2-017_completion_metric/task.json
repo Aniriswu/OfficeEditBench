@@ -1,0 +1,28 @@
+{
+  "category": "xlsx",
+  "slug": "completion_metric",
+  "title": "更正两行完成率引用",
+  "instruction": "比较页说明采用 C150_4（150% 正常时间完成率），但 BriefMetric 两行仍引用 C200_4。请让两行都引用各自同一行的 C150_4，保留源数据。",
+  "edits": [
+    {
+      "sheet": "Comparison",
+      "address": "E5",
+      "value": "=C5",
+      "kind": "formula"
+    },
+    {
+      "sheet": "Comparison",
+      "address": "E6",
+      "value": "=C6",
+      "kind": "formula"
+    }
+  ],
+  "language": "zh",
+  "id": "E2-017_completion_metric",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "OBM-016",
+  "source_file": "completion_rate_comparison.xlsx",
+  "input_sha256": "3b2524a68e38f074b888b54582b13716e81b2e2756ed95b34646d91badc99169"
+}

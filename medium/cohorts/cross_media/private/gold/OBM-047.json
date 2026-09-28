@@ -1,0 +1,13 @@
+{
+  "id": "OBM-047",
+  "title": "延期里程碑同步表与议程",
+  "modality": "pptx",
+  "inputs": [
+    "milestone_plan.pptx"
+  ],
+  "deliverables": [
+    "milestone_plan.pptx"
+  ],
+  "source": "SYN",
+  "metrics": {}
+}

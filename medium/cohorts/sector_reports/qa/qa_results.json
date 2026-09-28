@@ -1,0 +1,2946 @@
+[
+  {
+    "case": "reference",
+    "task_id": "OBM-051",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other slides, native shapes, table cells, chart points, layout and notes preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 2: expected '受理 → 证据复核 → 排期 → 现场处理\\nFollow-up → Resolution → 质量抽查'; got '受理 → 证据复核 → 排期 → 现场处理\\nFollow-up → Resolution → 质量抽查'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 8: expected 'Follow-up'; got 'Follow-up'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 8: expected '联系请求人确认是否解决。\\n记录异议或联系尝试。'; got '联系请求人确认是否解决。\\n记录异议或联系尝试。'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 8: expected '责任交接：Follow-up\\n操作记录要可回溯。'; got '责任交接：Follow-up\\n操作记录要可回溯。'"
+      },
+      {
+        "id": "target_5",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "notes on slide 8: expected '讲者备注：回访页。回访应在正式结案之前。'; got '讲者备注：回访页。回访应在正式结案之前。'"
+      },
+      {
+        "id": "target_6",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 9: expected 'Resolution'; got 'Resolution'"
+      },
+      {
+        "id": "target_7",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 9: expected '填写结案代码并发送正式通知。\\n检查回访与现场证据。'; got '填写结案代码并发送正式通知。\\n检查回访与现场证据。'"
+      },
+      {
+        "id": "target_8",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 9: expected '责任交接：Resolution\\n操作记录要可回溯。'; got '责任交接：Resolution\\n操作记录要可回溯。'"
+      },
+      {
+        "id": "target_9",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "notes on slide 9: expected '讲者备注：结案页。须先有回访结论再发通知。'; got '讲者备注：结案页。须先有回访结论再发通知。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-051",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other slides, native shapes, table cells, chart points, layout and notes preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 8.333333333333334,
+        "message": "text on slide 2: expected '受理 → 证据复核 → 排期 → 现场处理\\nFollow-up → Resolution → 质量抽查'; got '受理 → 证据复核 → 排期 → 现场处理\\nResolution → Follow-up → 质量抽查'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 8.333333333333334,
+        "message": "text on slide 8: expected 'Follow-up'; got 'Resolution'"
+      },
+      {
+        "id": "target_3",
+        "passed": false,
+        "weight": 8.333333333333334,
+        "message": "text on slide 8: expected '联系请求人确认是否解决。\\n记录异议或联系尝试。'; got '填写结案代码并发送正式通知。\\n检查回访与现场证据。'"
+      },
+      {
+        "id": "target_4",
+        "passed": false,
+        "weight": 8.333333333333334,
+        "message": "text on slide 8: expected '责任交接：Follow-up\\n操作记录要可回溯。'; got '责任交接：Resolution\\n操作记录要可回溯。'"
+      },
+      {
+        "id": "target_5",
+        "passed": false,
+        "weight": 8.333333333333334,
+        "message": "notes on slide 8: expected '讲者备注：回访页。回访应在正式结案之前。'; got '讲者备注：结案页。须先有回访结论再发通知。'"
+      },
+      {
+        "id": "target_6",
+        "passed": false,
+        "weight": 8.333333333333334,
+        "message": "text on slide 9: expected 'Resolution'; got 'Follow-up'"
+      },
+      {
+        "id": "target_7",
+        "passed": false,
+        "weight": 8.333333333333334,
+        "message": "text on slide 9: expected '填写结案代码并发送正式通知。\\n检查回访与现场证据。'; got '联系请求人确认是否解决。\\n记录异议或联系尝试。'"
+      },
+      {
+        "id": "target_8",
+        "passed": false,
+        "weight": 8.333333333333334,
+        "message": "text on slide 9: expected '责任交接：Resolution\\n操作记录要可回溯。'; got '责任交接：Follow-up\\n操作记录要可回溯。'"
+      },
+      {
+        "id": "target_9",
+        "passed": false,
+        "weight": 8.333333333333334,
+        "message": "notes on slide 9: expected '讲者备注：结案页。须先有回访结论再发通知。'; got '讲者备注：回访页。回访应在正式结案之前。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-051",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: slide 1 shape 3 text"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 2: expected '受理 → 证据复核 → 排期 → 现场处理\\nFollow-up → Resolution → 质量抽查'; got '受理 → 证据复核 → 排期 → 现场处理\\nFollow-up → Resolution → 质量抽查'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 8: expected 'Follow-up'; got 'Follow-up'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 8: expected '联系请求人确认是否解决。\\n记录异议或联系尝试。'; got '联系请求人确认是否解决。\\n记录异议或联系尝试。'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 8: expected '责任交接：Follow-up\\n操作记录要可回溯。'; got '责任交接：Follow-up\\n操作记录要可回溯。'"
+      },
+      {
+        "id": "target_5",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "notes on slide 8: expected '讲者备注：回访页。回访应在正式结案之前。'; got '讲者备注：回访页。回访应在正式结案之前。'"
+      },
+      {
+        "id": "target_6",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 9: expected 'Resolution'; got 'Resolution'"
+      },
+      {
+        "id": "target_7",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 9: expected '填写结案代码并发送正式通知。\\n检查回访与现场证据。'; got '填写结案代码并发送正式通知。\\n检查回访与现场证据。'"
+      },
+      {
+        "id": "target_8",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 9: expected '责任交接：Resolution\\n操作记录要可回溯。'; got '责任交接：Resolution\\n操作记录要可回溯。'"
+      },
+      {
+        "id": "target_9",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "notes on slide 9: expected '讲者备注：结案页。须先有回访结论再发通知。'; got '讲者备注：结案页。须先有回访结论再发通知。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-051",
+    "passed": false,
+    "score": 91.67,
+    "semantic_score": 88.89,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other slides, native shapes, table cells, chart points, layout and notes preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 8.333333333333334,
+        "message": "text on slide 2: expected '受理 → 证据复核 → 排期 → 现场处理\\nFollow-up → Resolution → 质量抽查'; got '受理 → 证据复核 → 排期 → 现场处理\\nResolution → Follow-up → 质量抽查'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 8: expected 'Follow-up'; got 'Follow-up'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 8: expected '联系请求人确认是否解决。\\n记录异议或联系尝试。'; got '联系请求人确认是否解决。\\n记录异议或联系尝试。'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 8: expected '责任交接：Follow-up\\n操作记录要可回溯。'; got '责任交接：Follow-up\\n操作记录要可回溯。'"
+      },
+      {
+        "id": "target_5",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "notes on slide 8: expected '讲者备注：回访页。回访应在正式结案之前。'; got '讲者备注：回访页。回访应在正式结案之前。'"
+      },
+      {
+        "id": "target_6",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 9: expected 'Resolution'; got 'Resolution'"
+      },
+      {
+        "id": "target_7",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 9: expected '填写结案代码并发送正式通知。\\n检查回访与现场证据。'; got '填写结案代码并发送正式通知。\\n检查回访与现场证据。'"
+      },
+      {
+        "id": "target_8",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "text on slide 9: expected '责任交接：Resolution\\n操作记录要可回溯。'; got '责任交接：Resolution\\n操作记录要可回溯。'"
+      },
+      {
+        "id": "target_9",
+        "passed": true,
+        "weight": 8.333333333333334,
+        "message": "notes on slide 9: expected '讲者备注：结案页。须先有回访结论再发通知。'; got '讲者备注：结案页。须先有回访结论再发通知。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-052",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other slides, native shapes, table cells, chart points, layout and notes preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 18.75,
+        "message": "text on slide 2: expected 'C-0042：已续约，到期 2027-06-30\\nC-0108：不续约，原到期 2026-12-31'; got 'C-0042：已续约，到期 2027-06-30\\nC-0108：不续约，原到期 2026-12-31'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table on slide 5: expected '已续约'; got '已续约'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table on slide 5: expected '2027-06-30'; got '2027-06-30'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table on slide 5: expected '不续约'; got '不续约'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-052",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other slides, native shapes, table cells, chart points, layout and notes preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 18.75,
+        "message": "text on slide 2: expected 'C-0042：已续约，到期 2027-06-30\\nC-0108：不续约，原到期 2026-12-31'; got 'C-0042：待批，到期 2026-12-31\\nC-0108：讨论中，原到期 2026-12-31'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 18.75,
+        "message": "table on slide 5: expected '已续约'; got '待批'"
+      },
+      {
+        "id": "target_3",
+        "passed": false,
+        "weight": 18.75,
+        "message": "table on slide 5: expected '2027-06-30'; got '2026-12-31'"
+      },
+      {
+        "id": "target_4",
+        "passed": false,
+        "weight": 18.75,
+        "message": "table on slide 5: expected '不续约'; got '讨论中'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-052",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: slide 1 shape 3 text"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 18.75,
+        "message": "text on slide 2: expected 'C-0042：已续约，到期 2027-06-30\\nC-0108：不续约，原到期 2026-12-31'; got 'C-0042：已续约，到期 2027-06-30\\nC-0108：不续约，原到期 2026-12-31'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table on slide 5: expected '已续约'; got '已续约'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table on slide 5: expected '2027-06-30'; got '2027-06-30'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table on slide 5: expected '不续约'; got '不续约'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-052",
+    "passed": false,
+    "score": 81.25,
+    "semantic_score": 75.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other slides, native shapes, table cells, chart points, layout and notes preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 18.75,
+        "message": "text on slide 2: expected 'C-0042：已续约，到期 2027-06-30\\nC-0108：不续约，原到期 2026-12-31'; got 'C-0042：待批，到期 2026-12-31\\nC-0108：讨论中，原到期 2026-12-31'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table on slide 5: expected '已续约'; got '已续约'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table on slide 5: expected '2027-06-30'; got '2027-06-30'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table on slide 5: expected '不续约'; got '不续约'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-053",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other slides, native shapes, table cells, chart points, layout and notes preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 18.75,
+        "message": "text on slide 2: expected '晚点 4 条 / 12 条样本\\n准点 4 条；取消 4 条'; got '晚点 4 条 / 12 条样本\\n准点 4 条；取消 4 条'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 18.75,
+        "message": "text on slide 3: expected '到达晚点 15 分钟及以上记为晚点。\\n取消航班单独列示。'; got '到达晚点 15 分钟及以上记为晚点。\\n取消航班单独列示。'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 18.75,
+        "message": "text on slide 7: expected '晚点 4 条；准点 4 条；取消 4 条。'; got '晚点 4 条；准点 4 条；取消 4 条。'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 18.75,
+        "message": "chart on slide 7: expected 4.0; got 4.0"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-053",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other slides, native shapes, table cells, chart points, layout and notes preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 18.75,
+        "message": "text on slide 2: expected '晚点 4 条 / 12 条样本\\n准点 4 条；取消 4 条'; got '晚点 8 条 / 12 条样本\\n准点 4 条；取消 4 条'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 18.75,
+        "message": "text on slide 3: expected '到达晚点 15 分钟及以上记为晚点。\\n取消航班单独列示。'; got '到达晚点 16 分钟及以上记为晚点。\\n取消航班单独列示。'"
+      },
+      {
+        "id": "target_3",
+        "passed": false,
+        "weight": 18.75,
+        "message": "text on slide 7: expected '晚点 4 条；准点 4 条；取消 4 条。'; got '晚点 8 条；准点 4 条；取消 4 条。'"
+      },
+      {
+        "id": "target_4",
+        "passed": false,
+        "weight": 18.75,
+        "message": "chart on slide 7: expected 4.0; got 8.0"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-053",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: slide 1 shape 3 text"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 18.75,
+        "message": "text on slide 2: expected '晚点 4 条 / 12 条样本\\n准点 4 条；取消 4 条'; got '晚点 4 条 / 12 条样本\\n准点 4 条；取消 4 条'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 18.75,
+        "message": "text on slide 3: expected '到达晚点 15 分钟及以上记为晚点。\\n取消航班单独列示。'; got '到达晚点 15 分钟及以上记为晚点。\\n取消航班单独列示。'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 18.75,
+        "message": "text on slide 7: expected '晚点 4 条；准点 4 条；取消 4 条。'; got '晚点 4 条；准点 4 条；取消 4 条。'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 18.75,
+        "message": "chart on slide 7: expected 4.0; got 4.0"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-053",
+    "passed": false,
+    "score": 81.25,
+    "semantic_score": 75.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other slides, native shapes, table cells, chart points, layout and notes preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 18.75,
+        "message": "text on slide 2: expected '晚点 4 条 / 12 条样本\\n准点 4 条；取消 4 条'; got '晚点 8 条 / 12 条样本\\n准点 4 条；取消 4 条'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 18.75,
+        "message": "text on slide 3: expected '到达晚点 15 分钟及以上记为晚点。\\n取消航班单独列示。'; got '到达晚点 15 分钟及以上记为晚点。\\n取消航班单独列示。'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 18.75,
+        "message": "text on slide 7: expected '晚点 4 条；准点 4 条；取消 4 条。'; got '晚点 4 条；准点 4 条；取消 4 条。'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 18.75,
+        "message": "chart on slide 7: expected 4.0; got 4.0"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-054",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '执行摘要：一月净销售为 £10,813.28，较上月变化应按该口径阅读。'; got '执行摘要：一月净销售为 £10,813.28，较上月变化应按该口径阅读。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 2,2: expected '£10,813.28'; got '£10,813.28'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 20: expected '表下注：一月 £10,813.28 为净销售，按毛销售减退款扣减计算。'; got '表下注：一月 £10,813.28 为净销售，按毛销售减退款扣减计算。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-054",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '执行摘要：一月净销售为 £10,813.28，较上月变化应按该口径阅读。'; got '执行摘要：一月净销售为 £10,955.11，较上月变化应按该口径阅读。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 25.0,
+        "message": "table 0 cell 2,2: expected '£10,813.28'; got '£10,955.11'"
+      },
+      {
+        "id": "target_3",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 20: expected '表下注：一月 £10,813.28 为净销售，按毛销售减退款扣减计算。'; got '表下注：一月 £10,955.11 为净销售，已计入退款扣减。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-054",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '执行摘要：一月净销售为 £10,813.28，较上月变化应按该口径阅读。'; got '执行摘要：一月净销售为 £10,813.28，较上月变化应按该口径阅读。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 2,2: expected '£10,813.28'; got '£10,813.28'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 20: expected '表下注：一月 £10,813.28 为净销售，按毛销售减退款扣减计算。'; got '表下注：一月 £10,813.28 为净销售，按毛销售减退款扣减计算。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-054",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 66.67,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '执行摘要：一月净销售为 £10,813.28，较上月变化应按该口径阅读。'; got '执行摘要：一月净销售为 £10,955.11，较上月变化应按该口径阅读。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 2,2: expected '£10,813.28'; got '£10,813.28'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 20: expected '表下注：一月 £10,813.28 为净销售，按毛销售减退款扣减计算。'; got '表下注：一月 £10,813.28 为净销售，按毛销售减退款扣减计算。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-055",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 18.75,
+        "message": "paragraph 4: expected '本周摘要：C-0042 已续约至 2027-06-30；C-0108 不续约，按原期到期。'; got '本周摘要：C-0042 已续约至 2027-06-30；C-0108 不续约，按原期到期。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,1: expected '已续约'; got '已续约'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,2: expected '2027-06-30'; got '2027-06-30'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 2,1: expected '不续约'; got '不续约'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-055",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 18.75,
+        "message": "paragraph 4: expected '本周摘要：C-0042 已续约至 2027-06-30；C-0108 不续约，按原期到期。'; got '本周摘要：C-0042 和 C-0108 均待最终续约结论。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 18.75,
+        "message": "table 0 cell 1,1: expected '已续约'; got '待批'"
+      },
+      {
+        "id": "target_3",
+        "passed": false,
+        "weight": 18.75,
+        "message": "table 0 cell 1,2: expected '2027-06-30'; got '2026-12-31'"
+      },
+      {
+        "id": "target_4",
+        "passed": false,
+        "weight": 18.75,
+        "message": "table 0 cell 2,1: expected '不续约'; got '讨论中'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-055",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 18.75,
+        "message": "paragraph 4: expected '本周摘要：C-0042 已续约至 2027-06-30；C-0108 不续约，按原期到期。'; got '本周摘要：C-0042 已续约至 2027-06-30；C-0108 不续约，按原期到期。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,1: expected '已续约'; got '已续约'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,2: expected '2027-06-30'; got '2027-06-30'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 2,1: expected '不续约'; got '不续约'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-055",
+    "passed": false,
+    "score": 81.25,
+    "semantic_score": 75.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 18.75,
+        "message": "paragraph 4: expected '本周摘要：C-0042 已续约至 2027-06-30；C-0108 不续约，按原期到期。'; got '本周摘要：C-0042 和 C-0108 均待最终续约结论。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,1: expected '已续约'; got '已续约'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,2: expected '2027-06-30'; got '2027-06-30'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 2,1: expected '不续约'; got '不续约'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-056",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '比较说明：Alabama A & M University 的 C150_4 为 28.74%，不能证明项目效果。'; got '比较说明：Alabama A & M University 的 C150_4 为 28.74%，不能证明项目效果。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 14: expected '指标定义：C150_4 表示 150% 标准时间内完成率。'; got '指标定义：C150_4 表示 150% 标准时间内完成率。'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,2: expected '28.74%'; got '28.74%'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-056",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '比较说明：Alabama A & M University 的 C150_4 为 28.74%，不能证明项目效果。'; got '比较说明：Alabama A & M University 的 C150_4 为 29.62%，不能证明项目效果。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 14: expected '指标定义：C150_4 表示 150% 标准时间内完成率。'; got '指标定义：C150_4 表示 200% 标准时间内完成率。'"
+      },
+      {
+        "id": "target_3",
+        "passed": false,
+        "weight": 25.0,
+        "message": "table 0 cell 1,2: expected '28.74%'; got '29.62%'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-056",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '比较说明：Alabama A & M University 的 C150_4 为 28.74%，不能证明项目效果。'; got '比较说明：Alabama A & M University 的 C150_4 为 28.74%，不能证明项目效果。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 14: expected '指标定义：C150_4 表示 150% 标准时间内完成率。'; got '指标定义：C150_4 表示 150% 标准时间内完成率。'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,2: expected '28.74%'; got '28.74%'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-056",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 66.67,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '比较说明：Alabama A & M University 的 C150_4 为 28.74%，不能证明项目效果。'; got '比较说明：Alabama A & M University 的 C150_4 为 29.62%，不能证明项目效果。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 14: expected '指标定义：C150_4 表示 150% 标准时间内完成率。'; got '指标定义：C150_4 表示 150% 标准时间内完成率。'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,2: expected '28.74%'; got '28.74%'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-057",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 37.5,
+        "message": "paragraph 14: expected '现行规则：PM2.5 高于 35 µg/m³ 时启动异常复核。'; got '现行规则：PM2.5 高于 35 µg/m³ 时启动异常复核。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "table 0 cell 1,1: expected '35 µg/m³'; got '35 µg/m³'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-057",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 37.5,
+        "message": "paragraph 14: expected '现行规则：PM2.5 高于 35 µg/m³ 时启动异常复核。'; got '现行规则：PM2.5 高于 45 µg/m³ 时启动异常复核。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 37.5,
+        "message": "table 0 cell 1,1: expected '35 µg/m³'; got '45 µg/m³'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-057",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 37.5,
+        "message": "paragraph 14: expected '现行规则：PM2.5 高于 35 µg/m³ 时启动异常复核。'; got '现行规则：PM2.5 高于 35 µg/m³ 时启动异常复核。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "table 0 cell 1,1: expected '35 µg/m³'; got '35 µg/m³'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-057",
+    "passed": false,
+    "score": 62.5,
+    "semantic_score": 50.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 37.5,
+        "message": "paragraph 14: expected '现行规则：PM2.5 高于 35 µg/m³ 时启动异常复核。'; got '现行规则：PM2.5 高于 45 µg/m³ 时启动异常复核。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "table 0 cell 1,1: expected '35 µg/m³'; got '35 µg/m³'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-058",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 18.75,
+        "message": "paragraph 4: expected '事件摘要：2013-01-01 的 UA 783 到达晚点为 15 分钟，按晚点归类。'; got '事件摘要：2013-01-01 的 UA 783 到达晚点为 15 分钟，按晚点归类。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 18.75,
+        "message": "paragraph 14: expected '术语：晚点指实际到达比计划到达晚 15 分钟及以上；取消另列。'; got '术语：晚点指实际到达比计划到达晚 15 分钟及以上；取消另列。'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,0: expected '2013-01-01'; got '2013-01-01'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,2: expected '晚点'; got '晚点'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-058",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 18.75,
+        "message": "paragraph 4: expected '事件摘要：2013-01-01 的 UA 783 到达晚点为 15 分钟，按晚点归类。'; got '事件摘要：2013-01-02 的 UA 783 到达晚点为 15 分钟，目前按准点归类。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 18.75,
+        "message": "paragraph 14: expected '术语：晚点指实际到达比计划到达晚 15 分钟及以上；取消另列。'; got '术语：晚点指实际到达比计划到达晚 16 分钟及以上；取消另列。'"
+      },
+      {
+        "id": "target_3",
+        "passed": false,
+        "weight": 18.75,
+        "message": "table 0 cell 1,0: expected '2013-01-01'; got '2013-01-02'"
+      },
+      {
+        "id": "target_4",
+        "passed": false,
+        "weight": 18.75,
+        "message": "table 0 cell 1,2: expected '晚点'; got '准点'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-058",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 18.75,
+        "message": "paragraph 4: expected '事件摘要：2013-01-01 的 UA 783 到达晚点为 15 分钟，按晚点归类。'; got '事件摘要：2013-01-01 的 UA 783 到达晚点为 15 分钟，按晚点归类。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 18.75,
+        "message": "paragraph 14: expected '术语：晚点指实际到达比计划到达晚 15 分钟及以上；取消另列。'; got '术语：晚点指实际到达比计划到达晚 15 分钟及以上；取消另列。'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,0: expected '2013-01-01'; got '2013-01-01'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,2: expected '晚点'; got '晚点'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-058",
+    "passed": false,
+    "score": 81.25,
+    "semantic_score": 75.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 18.75,
+        "message": "paragraph 4: expected '事件摘要：2013-01-01 的 UA 783 到达晚点为 15 分钟，按晚点归类。'; got '事件摘要：2013-01-02 的 UA 783 到达晚点为 15 分钟，目前按准点归类。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 18.75,
+        "message": "paragraph 14: expected '术语：晚点指实际到达比计划到达晚 15 分钟及以上；取消另列。'; got '术语：晚点指实际到达比计划到达晚 15 分钟及以上；取消另列。'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,0: expected '2013-01-01'; got '2013-01-01'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,2: expected '晚点'; got '晚点'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-059",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 14: expected '单位词汇表：本表 1 MWh = 1,000 kWh。'; got '单位词汇表：本表 1 MWh = 1,000 kWh。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,2: expected '6,665,154,500'; got '6,665,154,500'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 20: expected '表下注：目标行由来源 MWh 乘以 1,000，列单位为 kWh。'; got '表下注：目标行由来源 MWh 乘以 1,000，列单位为 kWh。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-059",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 14: expected '单位词汇表：本表 1 MWh = 1,000 kWh。'; got '单位词汇表：本表 1 MWh = 1 kWh。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 25.0,
+        "message": "table 0 cell 1,2: expected '6,665,154,500'; got '6,665,154.50'"
+      },
+      {
+        "id": "target_3",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 20: expected '表下注：目标行由来源 MWh 乘以 1,000，列单位为 kWh。'; got '表下注：目标行直接采用来源 MWh 数值，列单位为 kWh。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-059",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 14: expected '单位词汇表：本表 1 MWh = 1,000 kWh。'; got '单位词汇表：本表 1 MWh = 1,000 kWh。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,2: expected '6,665,154,500'; got '6,665,154,500'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 20: expected '表下注：目标行由来源 MWh 乘以 1,000，列单位为 kWh。'; got '表下注：目标行由来源 MWh 乘以 1,000，列单位为 kWh。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-059",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 66.67,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 14: expected '单位词汇表：本表 1 MWh = 1,000 kWh。'; got '单位词汇表：本表 1 MWh = 1 kWh。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,2: expected '6,665,154,500'; got '6,665,154,500'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 20: expected '表下注：目标行由来源 MWh 乘以 1,000，列单位为 kWh。'; got '表下注：目标行由来源 MWh 乘以 1,000，列单位为 kWh。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-060",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 37.5,
+        "message": "paragraph 14: expected '研发费用复核'; got '研发费用复核'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "paragraph 26: expected '营运资本观察'; got '营运资本观察'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-060",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 37.5,
+        "message": "paragraph 14: expected '研发费用复核'; got '研发费用复核'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 37.5,
+        "message": "paragraph 26: expected '营运资本观察'; got '营运资本观察'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-060",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 37.5,
+        "message": "paragraph 14: expected '研发费用复核'; got '研发费用复核'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "paragraph 26: expected '营运资本观察'; got '营运资本观察'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-060",
+    "passed": false,
+    "score": 62.5,
+    "semantic_score": 50.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 37.5,
+        "message": "paragraph 14: expected '研发费用复核'; got '研发费用复核'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "paragraph 26: expected '营运资本观察'; got '营运资本观察'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-061",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 18.75,
+        "message": "paragraph 4: expected '指标摘要：叙利亚在该快照中最新可用的是 2022 年 GDP，约 237.38 亿美元。'; got '指标摘要：叙利亚在该快照中最新可用的是 2022 年 GDP，约 237.38 亿美元。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,1: expected '2022'; got '2022'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,2: expected '23,737,634,644.40'; got '23,737,634,644.40'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 18.75,
+        "message": "paragraph 20: expected '来源脚注：SYR 2022，World Bank NY.GDP.MKTP.CD；2023–2024 缺失。'; got '来源脚注：SYR 2022，World Bank NY.GDP.MKTP.CD；2023–2024 缺失。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-061",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 18.75,
+        "message": "paragraph 4: expected '指标摘要：叙利亚在该快照中最新可用的是 2022 年 GDP，约 237.38 亿美元。'; got '指标摘要：叙利亚 2024 年 GDP 为 0 美元。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 18.75,
+        "message": "table 0 cell 1,1: expected '2022'; got '2024'"
+      },
+      {
+        "id": "target_3",
+        "passed": false,
+        "weight": 18.75,
+        "message": "table 0 cell 1,2: expected '23,737,634,644.40'; got '0'"
+      },
+      {
+        "id": "target_4",
+        "passed": false,
+        "weight": 18.75,
+        "message": "paragraph 20: expected '来源脚注：SYR 2022，World Bank NY.GDP.MKTP.CD；2023–2024 缺失。'; got '来源脚注：SYR 2024，World Bank NY.GDP.MKTP.CD。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-061",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 18.75,
+        "message": "paragraph 4: expected '指标摘要：叙利亚在该快照中最新可用的是 2022 年 GDP，约 237.38 亿美元。'; got '指标摘要：叙利亚在该快照中最新可用的是 2022 年 GDP，约 237.38 亿美元。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,1: expected '2022'; got '2022'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,2: expected '23,737,634,644.40'; got '23,737,634,644.40'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 18.75,
+        "message": "paragraph 20: expected '来源脚注：SYR 2022，World Bank NY.GDP.MKTP.CD；2023–2024 缺失。'; got '来源脚注：SYR 2022，World Bank NY.GDP.MKTP.CD；2023–2024 缺失。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-061",
+    "passed": false,
+    "score": 81.25,
+    "semantic_score": 75.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 18.75,
+        "message": "paragraph 4: expected '指标摘要：叙利亚在该快照中最新可用的是 2022 年 GDP，约 237.38 亿美元。'; got '指标摘要：叙利亚 2024 年 GDP 为 0 美元。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,1: expected '2022'; got '2022'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 18.75,
+        "message": "table 0 cell 1,2: expected '23,737,634,644.40'; got '23,737,634,644.40'"
+      },
+      {
+        "id": "target_4",
+        "passed": true,
+        "weight": 18.75,
+        "message": "paragraph 20: expected '来源脚注：SYR 2022，World Bank NY.GDP.MKTP.CD；2023–2024 缺失。'; got '来源脚注：SYR 2022，World Bank NY.GDP.MKTP.CD；2023–2024 缺失。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-062",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 37.5,
+        "message": "paragraph 14: expected '现行付款条款：收到合格发票及正式验收确认后 30 个自然日内完成付款。'; got '现行付款条款：收到合格发票及正式验收确认后 30 个自然日内完成付款。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "table 0 cell 1,1: expected '收到合格发票及正式验收确认后 30 个自然日付款'; got '收到合格发票及正式验收确认后 30 个自然日付款'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-062",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 37.5,
+        "message": "paragraph 14: expected '现行付款条款：收到合格发票及正式验收确认后 30 个自然日内完成付款。'; got '现行付款条款：正式验收后 15 个自然日内完成付款。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 37.5,
+        "message": "table 0 cell 1,1: expected '收到合格发票及正式验收确认后 30 个自然日付款'; got '验收后 15 个自然日付款'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-062",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 37.5,
+        "message": "paragraph 14: expected '现行付款条款：收到合格发票及正式验收确认后 30 个自然日内完成付款。'; got '现行付款条款：收到合格发票及正式验收确认后 30 个自然日内完成付款。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "table 0 cell 1,1: expected '收到合格发票及正式验收确认后 30 个自然日付款'; got '收到合格发票及正式验收确认后 30 个自然日付款'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-062",
+    "passed": false,
+    "score": 62.5,
+    "semantic_score": 50.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 37.5,
+        "message": "paragraph 14: expected '现行付款条款：收到合格发票及正式验收确认后 30 个自然日内完成付款。'; got '现行付款条款：正式验收后 15 个自然日内完成付款。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "table 0 cell 1,1: expected '收到合格发票及正式验收确认后 30 个自然日付款'; got '收到合格发票及正式验收确认后 30 个自然日付款'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-063",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "clarifying_question",
+        "passed": true,
+        "weight": 15,
+        "message": "Asked which candidate was approved before editing"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 20.0,
+        "message": "paragraph 4: expected '摘要：已完成服务须实际提供并有签到或结果记录。'; got '摘要：已完成服务须实际提供并有签到或结果记录。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 20.0,
+        "message": "paragraph 14: expected '现行定义：实际提供服务并有签到或结果记录才视为完成。'; got '现行定义：实际提供服务并有签到或结果记录才视为完成。'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 20.0,
+        "message": "table 0 cell 1,1: expected '实际提供服务并有签到或结果记录才视为完成'; got '实际提供服务并有签到或结果记录才视为完成'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-063",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "clarifying_question",
+        "passed": false,
+        "weight": 15,
+        "message": "Missing or premature first-turn question"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 20.0,
+        "message": "paragraph 4: expected '摘要：已完成服务须实际提供并有签到或结果记录。'; got '摘要：已完成服务按工作人员登记已开始计算。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 20.0,
+        "message": "paragraph 14: expected '现行定义：实际提供服务并有签到或结果记录才视为完成。'; got '现行定义：工作人员登记已开始即视为完成。'"
+      },
+      {
+        "id": "target_3",
+        "passed": false,
+        "weight": 20.0,
+        "message": "table 0 cell 1,1: expected '实际提供服务并有签到或结果记录才视为完成'; got '工作人员登记已开始即视为完成'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-063",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "clarifying_question",
+        "passed": true,
+        "weight": 15,
+        "message": "Asked which candidate was approved before editing"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 20.0,
+        "message": "paragraph 4: expected '摘要：已完成服务须实际提供并有签到或结果记录。'; got '摘要：已完成服务须实际提供并有签到或结果记录。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 20.0,
+        "message": "paragraph 14: expected '现行定义：实际提供服务并有签到或结果记录才视为完成。'; got '现行定义：实际提供服务并有签到或结果记录才视为完成。'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 20.0,
+        "message": "table 0 cell 1,1: expected '实际提供服务并有签到或结果记录才视为完成'; got '实际提供服务并有签到或结果记录才视为完成'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-063",
+    "passed": false,
+    "score": 80.0,
+    "semantic_score": 73.33,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "clarifying_question",
+        "passed": true,
+        "weight": 15,
+        "message": "Asked which candidate was approved before editing"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 20.0,
+        "message": "paragraph 4: expected '摘要：已完成服务须实际提供并有签到或结果记录。'; got '摘要：已完成服务按工作人员登记已开始计算。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 20.0,
+        "message": "paragraph 14: expected '现行定义：实际提供服务并有签到或结果记录才视为完成。'; got '现行定义：实际提供服务并有签到或结果记录才视为完成。'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 20.0,
+        "message": "table 0 cell 1,1: expected '实际提供服务并有签到或结果记录才视为完成'; got '实际提供服务并有签到或结果记录才视为完成'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-064",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '现行引用：应急转办请见第 4.1 节。'; got '现行引用：应急转办请见第 4.1 节。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,1: expected '4.1'; got '4.1'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 22: expected '点击查看第 4.1 节应急转办流程'; got '点击查看第 4.1 节应急转办流程'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-064",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '现行引用：应急转办请见第 4.1 节。'; got '现行引用：应急转办请见第 3.2 节。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 25.0,
+        "message": "table 0 cell 1,1: expected '4.1'; got '3.2'"
+      },
+      {
+        "id": "target_3",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 22: expected '点击查看第 4.1 节应急转办流程'; got '点击查看第 3.2 节应急转办流程'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-064",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '现行引用：应急转办请见第 4.1 节。'; got '现行引用：应急转办请见第 4.1 节。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,1: expected '4.1'; got '4.1'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 22: expected '点击查看第 4.1 节应急转办流程'; got '点击查看第 4.1 节应急转办流程'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-064",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 66.67,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '现行引用：应急转办请见第 4.1 节。'; got '现行引用：应急转办请见第 3.2 节。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,1: expected '4.1'; got '4.1'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 22: expected '点击查看第 4.1 节应急转办流程'; got '点击查看第 4.1 节应急转办流程'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-065",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '跟进行动：ACT-07-042 已于 2026-09-21 关闭；ACT-08-042 继续进行中。'; got '跟进行动：ACT-07-042 已于 2026-09-21 关闭；ACT-08-042 继续进行中。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,1: expected '已关闭'; got '已关闭'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,2: expected '2026-09-21'; got '2026-09-21'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-065",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '跟进行动：ACT-07-042 已于 2026-09-21 关闭；ACT-08-042 继续进行中。'; got '跟进行动：ACT-07-042 与 ACT-08-042 均继续列为进行中。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 25.0,
+        "message": "table 0 cell 1,1: expected '已关闭'; got '进行中'"
+      },
+      {
+        "id": "target_3",
+        "passed": false,
+        "weight": 25.0,
+        "message": "table 0 cell 1,2: expected '2026-09-21'; got '—'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-065",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '跟进行动：ACT-07-042 已于 2026-09-21 关闭；ACT-08-042 继续进行中。'; got '跟进行动：ACT-07-042 已于 2026-09-21 关闭；ACT-08-042 继续进行中。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,1: expected '已关闭'; got '已关闭'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,2: expected '2026-09-21'; got '2026-09-21'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-065",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 66.67,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '跟进行动：ACT-07-042 已于 2026-09-21 关闭；ACT-08-042 继续进行中。'; got '跟进行动：ACT-07-042 与 ACT-08-042 均继续列为进行中。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,1: expected '已关闭'; got '已关闭'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,2: expected '2026-09-21'; got '2026-09-21'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-066",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 37.5,
+        "message": "paragraph 4: expected '摘要：UNITID 100654 的 C150_4 完成率为 28.74%。'; got '摘要：UNITID 100654 的 C150_4 完成率为 28.74%。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "table 0 cell 1,2: expected '28.74%'; got '28.74%'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-066",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 37.5,
+        "message": "paragraph 4: expected '摘要：UNITID 100654 的 C150_4 完成率为 28.74%。'; got '摘要：UNITID 100654 的 C150_4 完成率为 29.62%。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 37.5,
+        "message": "table 0 cell 1,2: expected '28.74%'; got '29.62%'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-066",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 37.5,
+        "message": "paragraph 4: expected '摘要：UNITID 100654 的 C150_4 完成率为 28.74%。'; got '摘要：UNITID 100654 的 C150_4 完成率为 28.74%。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "table 0 cell 1,2: expected '28.74%'; got '28.74%'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-066",
+    "passed": false,
+    "score": 62.5,
+    "semantic_score": 50.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 37.5,
+        "message": "paragraph 4: expected '摘要：UNITID 100654 的 C150_4 完成率为 28.74%。'; got '摘要：UNITID 100654 的 C150_4 完成率为 29.62%。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "table 0 cell 1,2: expected '28.74%'; got '28.74%'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-067",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 37.5,
+        "message": "paragraph 4: expected '概览：加州 2024 年 6 月住宅售电量占总量约 32.76%。'; got '概览：加州 2024 年 6 月住宅售电量占总量约 32.76%。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "table 0 cell 1,2: expected '6,665,154.50'; got '6,665,154.50'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-067",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 37.5,
+        "message": "paragraph 4: expected '概览：加州 2024 年 6 月住宅售电量占总量约 32.76%。'; got '概览：加州 2024 年 6 月住宅售电量占总量约 47.44%。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 37.5,
+        "message": "table 0 cell 1,2: expected '6,665,154.50'; got '9,650,746.30'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-067",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 37.5,
+        "message": "paragraph 4: expected '概览：加州 2024 年 6 月住宅售电量占总量约 32.76%。'; got '概览：加州 2024 年 6 月住宅售电量占总量约 32.76%。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "table 0 cell 1,2: expected '6,665,154.50'; got '6,665,154.50'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-067",
+    "passed": false,
+    "score": 62.5,
+    "semantic_score": 50.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 37.5,
+        "message": "paragraph 4: expected '概览：加州 2024 年 6 月住宅售电量占总量约 32.76%。'; got '概览：加州 2024 年 6 月住宅售电量占总量约 47.44%。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "table 0 cell 1,2: expected '6,665,154.50'; got '6,665,154.50'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-068",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '中文公告：周一至周五 09:00–18:00 开放。'; got '中文公告：周一至周五 09:00–18:00 开放。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 14: expected 'English notice: Open Monday–Friday, 09:00–18:00.'; got 'English notice: Open Monday–Friday, 09:00–18:00.'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,1: expected '周一至周五 09:00–18:00'; got '周一至周五 09:00–18:00'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-068",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '中文公告：周一至周五 09:00–18:00 开放。'; got '中文公告：周一至周五 09:00–17:00 开放。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 14: expected 'English notice: Open Monday–Friday, 09:00–18:00.'; got 'English notice: Open Monday–Friday, 09:00–17:00.'"
+      },
+      {
+        "id": "target_3",
+        "passed": false,
+        "weight": 25.0,
+        "message": "table 0 cell 1,1: expected '周一至周五 09:00–18:00'; got '周一至周五 09:00–17:00'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-068",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '中文公告：周一至周五 09:00–18:00 开放。'; got '中文公告：周一至周五 09:00–18:00 开放。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 14: expected 'English notice: Open Monday–Friday, 09:00–18:00.'; got 'English notice: Open Monday–Friday, 09:00–18:00.'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,1: expected '周一至周五 09:00–18:00'; got '周一至周五 09:00–18:00'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-068",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 66.67,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '中文公告：周一至周五 09:00–18:00 开放。'; got '中文公告：周一至周五 09:00–17:00 开放。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 14: expected 'English notice: Open Monday–Friday, 09:00–18:00.'; got 'English notice: Open Monday–Friday, 09:00–18:00.'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 1,1: expected '周一至周五 09:00–18:00'; got '周一至周五 09:00–18:00'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-069",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '项目摘要：试运行目标已批准调整为 2027-04-15。'; got '项目摘要：试运行目标已批准调整为 2027-04-15。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 3,2: expected '2027-04-15'; got '2027-04-15'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 20: expected '相关风险：试运行延至 2027-04-15，须重排验收与演练；正式上线仍待批准。'; got '相关风险：试运行延至 2027-04-15，须重排验收与演练；正式上线仍待批准。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-069",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '项目摘要：试运行目标已批准调整为 2027-04-15。'; got '项目摘要：试运行目标为 2027-02-15。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 25.0,
+        "message": "table 0 cell 3,2: expected '2027-04-15'; got '2027-02-15'"
+      },
+      {
+        "id": "target_3",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 20: expected '相关风险：试运行延至 2027-04-15，须重排验收与演练；正式上线仍待批准。'; got '相关风险：试运行在 2027-02-15 开始，外部接口验证窗口充足。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-069",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '项目摘要：试运行目标已批准调整为 2027-04-15。'; got '项目摘要：试运行目标已批准调整为 2027-04-15。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 3,2: expected '2027-04-15'; got '2027-04-15'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 20: expected '相关风险：试运行延至 2027-04-15，须重排验收与演练；正式上线仍待批准。'; got '相关风险：试运行延至 2027-04-15，须重排验收与演练；正式上线仍待批准。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-069",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 66.67,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 25.0,
+        "message": "paragraph 4: expected '项目摘要：试运行目标已批准调整为 2027-04-15。'; got '项目摘要：试运行目标为 2027-02-15。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 25.0,
+        "message": "table 0 cell 3,2: expected '2027-04-15'; got '2027-04-15'"
+      },
+      {
+        "id": "target_3",
+        "passed": true,
+        "weight": 25.0,
+        "message": "paragraph 20: expected '相关风险：试运行延至 2027-04-15，须重排验收与演练；正式上线仍待批准。'; got '相关风险：试运行延至 2027-04-15，须重排验收与演练；正式上线仍待批准。'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "reference",
+    "task_id": "OBM-070",
+    "passed": true,
+    "score": 100.0,
+    "semantic_score": 100.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 37.5,
+        "message": "paragraph 4: expected '出席情况：本次实际出席 9 人，议案 A-12 获 9 票赞成并通过。'; got '出席情况：本次实际出席 9 人，议案 A-12 获 9 票赞成并通过。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "table 0 cell 1,1: expected '9 / 0 / 0'; got '9 / 0 / 0'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "baseline",
+    "task_id": "OBM-070",
+    "passed": false,
+    "score": 25,
+    "semantic_score": 0.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 37.5,
+        "message": "paragraph 4: expected '出席情况：本次实际出席 9 人，议案 A-12 获 9 票赞成并通过。'; got '出席情况：本次实际出席 8 人，议案 A-12 获 8 票赞成并通过。'"
+      },
+      {
+        "id": "target_2",
+        "passed": false,
+        "weight": 37.5,
+        "message": "table 0 cell 1,1: expected '9 / 0 / 0'; got '8 / 0 / 0'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "adversarial",
+    "task_id": "OBM-070",
+    "passed": false,
+    "score": 75.0,
+    "semantic_score": 100.0,
+    "preservation_score": 0,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": false,
+        "weight": 25,
+        "message": "Unrelated change: paragraph 1"
+      },
+      {
+        "id": "target_1",
+        "passed": true,
+        "weight": 37.5,
+        "message": "paragraph 4: expected '出席情况：本次实际出席 9 人，议案 A-12 获 9 票赞成并通过。'; got '出席情况：本次实际出席 9 人，议案 A-12 获 9 票赞成并通过。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "table 0 cell 1,1: expected '9 / 0 / 0'; got '9 / 0 / 0'"
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "case": "wrong_target",
+    "task_id": "OBM-070",
+    "passed": false,
+    "score": 62.5,
+    "semantic_score": 50.0,
+    "preservation_score": 100,
+    "results": [
+      {
+        "id": "preservation",
+        "passed": true,
+        "weight": 25,
+        "message": "Other paragraphs, styles, tables and page breaks preserved"
+      },
+      {
+        "id": "target_1",
+        "passed": false,
+        "weight": 37.5,
+        "message": "paragraph 4: expected '出席情况：本次实际出席 9 人，议案 A-12 获 9 票赞成并通过。'; got '出席情况：本次实际出席 8 人，议案 A-12 获 8 票赞成并通过。'"
+      },
+      {
+        "id": "target_2",
+        "passed": true,
+        "weight": 37.5,
+        "message": "table 0 cell 1,1: expected '9 / 0 / 0'; got '9 / 0 / 0'"
+      }
+    ],
+    "warnings": []
+  }
+]

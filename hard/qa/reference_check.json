@@ -1,0 +1,361 @@
+{
+  "static": {
+    "passed": true,
+    "errors": [],
+    "tasks": 50
+  },
+  "references": [
+    {
+      "task_id": "OBW4-001",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-002",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-003",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-004",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-005",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-006",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-007",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-008",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-009",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-010",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-011",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-012",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-013",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-014",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-015",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-016",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-017",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-018",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-019",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-020",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-021",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-022",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-023",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-024",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-025",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-026",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-027",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-028",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-029",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-030",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-031",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-032",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-033",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-034",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-035",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-036",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-037",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-038",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-039",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-040",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-041",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-042",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-043",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-044",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-045",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-046",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-047",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-048",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-049",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    },
+    {
+      "task_id": "OBW4-050",
+      "passed": true,
+      "score": 100.0,
+      "semantic_score": 100.0,
+      "preservation_score": 100.0
+    }
+  ],
+  "passed": true,
+  "errors": []
+}

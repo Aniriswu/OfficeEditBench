@@ -1,0 +1,22 @@
+{
+  "category": "xlsx",
+  "slug": "units_correction",
+  "title": "Correct an order quantity",
+  "instruction": "The actual Units for order SO-103 is 44. Change only that quantity; retain the frozen panes and hidden sheet, rows, and columns.",
+  "edits": [
+    {
+      "sheet": "Data",
+      "address": "E4",
+      "value": 44,
+      "kind": "value"
+    }
+  ],
+  "language": "en",
+  "id": "E2-009_units_correction",
+  "difficulty": "easy",
+  "input_file": "input.xlsx",
+  "output_file": "edited.xlsx",
+  "source_task": "016_xlsx_freeze_hidden",
+  "source_file": "input.xlsx",
+  "input_sha256": "499dbe3348512fe34fa8416092958e9e9879bf4f9338e1ad99137a69e9741b19"
+}

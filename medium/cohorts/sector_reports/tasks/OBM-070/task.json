@@ -1,0 +1,15 @@
+{
+  "id": "OBM-070",
+  "title": "董事会会议纪要",
+  "primary": "docx",
+  "difficulty": "medium",
+  "scenario": "董事会秘书",
+  "input_files": [
+    "board_minutes.docx"
+  ],
+  "deliverables": [
+    "board_minutes.docx"
+  ],
+  "source": "原创合成出席名单、表决记录和行动台账",
+  "size": "7 页 Word 工作材料"
+}
